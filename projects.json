@@ -82,6 +82,14 @@
       "status": "preview",
       "externalUrl": null,
       "summary": "Compare how outlets cover the same story, with quoted bias evidence and primary-source facts."
+    },
+    {
+      "name": "Common Ground in Christ",
+      "slug": "religion",
+      "icon": "icons/religion.svg",
+      "status": "preview",
+      "externalUrl": null,
+      "summary": "What the world's faiths share, in the light of Jesus Christ."
     }
   ],
   "liveSites": [
