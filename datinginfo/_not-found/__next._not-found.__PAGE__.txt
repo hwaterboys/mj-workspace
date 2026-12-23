@@ -1,0 +1,26 @@
+2:"$Sreact.fragment"
+3:"/datinginfo/_next/static/chunks/0lc9z_39x9wzx.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+a:I[22016,["$3"],""]
+b:I[97367,["$3"],"OutletBoundary"]
+c:"$Sreact.suspense"
+f:"ViewportBoundary"
+10:I[97367,["$3"],"$f"]
+11:"MetadataBoundary"
+12:I[97367,["$3"],"$11"]
+13:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"mx-auto w-full px-5 sm:px-8 max-w-3xl py-28 text-center","children":[["$","p",null,{"className":"font-display text-6xl text-clay","children":"404"}],["$","h1",null,{"className":"mt-4 text-3xl font-semibold","children":"This isn't the right place."}],["$","p",null,{"className":"mt-3 text-ink-soft","children":"The page you're looking for doesn't exist or has moved."}],["$","div",null,{"className":"mt-8 flex justify-center gap-3","children":[["$","$La",null,{"href":"/","className":"inline-flex items-center justify-center gap-2 rounded-full font-semibold transition-all duration-200 px-5 py-2.5 text-sm bg-clay text-white shadow-soft hover:bg-clay-deep hover:shadow-lift","children":"Go home"}],["$","$La",null,{"href":"/start","className":"inline-flex items-center justify-center gap-2 rounded-full font-semibold transition-all duration-200 px-5 py-2.5 text-sm bg-white text-plum ring-1 ring-line hover:ring-plum/40 hover:bg-cream","children":"Find your place"}]]}]]}],null,["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":"$@e","v":null,"s":"$8"}}]]
+1:[["children",{"s":"/_not-found","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L10",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#fbf6f0"}]]}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"TheRightPlace: Where to meet someone who shares your values"}],["$","meta","1",{"name":"description","content":"TheRightPlace helps adults who want a lasting relationship figure out where someone who shares their values is most likely to be, which places to skip, and how to show up genuinely. Relationships only, never hookups."}],["$","meta","2",{"name":"application-name","content":"TheRightPlace"}],["$","link","3",{"rel":"canonical","href":"https://mjworkspace.com/datinginfo/"}],["$","meta","4",{"name":"format-detection","content":"telephone=no, address=no, email=no"}],["$","meta","5",{"property":"og:title","content":"TheRightPlace: Where to meet someone who shares your values"}],["$","meta","6",{"property":"og:description","content":"TheRightPlace helps adults who want a lasting relationship figure out where someone who shares their values is most likely to be, which places to skip, and how to show up genuinely. Relationships only, never hookups."}],["$","meta","7",{"property":"og:url","content":"https://mjworkspace.com/datinginfo/"}],["$","meta","8",{"property":"og:site_name","content":"TheRightPlace"}],["$","meta","9",{"property":"og:type","content":"website"}],["$","meta","10",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","11",{"name":"twitter:title","content":"TheRightPlace: Where to meet someone who shares your values"}],["$","meta","12",{"name":"twitter:description","content":"TheRightPlace helps adults who want a lasting relationship figure out where someone who shares their values is most likely to be, which places to skip, and how to show up genuinely. Relationships only, never hookups."}],["$","link","13",{"rel":"icon","href":"/datinginfo/icon.svg?icon.0jkyl1gm90_68.svg","sizes":"any","type":"image/svg+xml"}],["$","$L13","14",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@14","v":null,"s":"$8"}},"a":"$@15","u":"$@16","b":"ugBty3ksoCwKtmUbE0HgB"}
+d:null
+16:true
+8:300
+8:C
+15:0
+6:"$undefined"
+14:"$undefined"
+e:"$undefined"

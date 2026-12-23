@@ -52,12 +52,12 @@
       "summary": "Enter your birth year or birthdate to see the history of every year you’ve lived."
     },
     {
-      "name": "Dating Information Website",
+      "name": "TheRightPlace",
       "slug": "datinginfo",
       "icon": "icons/datinginfo.svg",
       "status": "preview",
       "externalUrl": null,
-      "summary": "Clear, practical information about dating."
+      "summary": "Relationship-focused guidance on where to meet someone who shares your values."
     },
     {
       "name": "SubScope",

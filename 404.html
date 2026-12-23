@@ -51,6 +51,25 @@
         return;
       }
 
+      if (lower === "datinginfo" && !looksLikeAsset(path)) {
+        // Unknown /datinginfo/* page: show TheRightPlace's own not-found page.
+        document.documentElement.setAttribute("data-spa-fallback", "1");
+        fetch("/datinginfo/404.html", { credentials: "same-origin" })
+          .then(function (res) {
+            if (!res.ok) throw new Error("TheRightPlace not-found page missing");
+            return res.text();
+          })
+          .then(function (html) {
+            document.open();
+            document.write(html);
+            document.close();
+          })
+          .catch(function () {
+            document.documentElement.removeAttribute("data-spa-fallback");
+          });
+        return;
+      }
+
       if (lower === "authenticallyyou" && !looksLikeAsset(path)) {
         document.documentElement.setAttribute("data-spa-fallback", "1");
         fetch("/authenticallyyou/__spa.html", { credentials: "same-origin" })
