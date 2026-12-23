@@ -20,12 +20,12 @@
       "summary": "A coaching site for sessions, notes, and next steps."
     },
     {
-      "name": "Travel Website",
+      "name": "CityTrip (travel guide)",
       "slug": "travel",
       "icon": "icons/travel.svg",
       "status": "preview",
       "externalUrl": null,
-      "summary": "Trip ideas, itineraries, and places worth the journey."
+      "summary": "Free US city travel guides with maps, photos, prices, and a trip planner for 25 cities."
     },
     {
       "name": "Best Deals",
@@ -47,9 +47,9 @@
       "name": "Your History",
       "slug": "yourhistory",
       "icon": "icons/yourhistory.svg",
-      "status": "preview",
+      "status": "live",
       "externalUrl": null,
-      "summary": "A place to gather stories, dates, and family history."
+      "summary": "Enter your birth year or birthdate to see the history of every year you’ve lived."
     },
     {
       "name": "Dating Information Website",
@@ -60,12 +60,12 @@
       "summary": "Clear, practical information about dating."
     },
     {
-      "name": "Subscription Hike Tracker",
+      "name": "SubScope",
       "slug": "subscriptionhiketracker",
       "icon": "icons/subscriptionhiketracker.svg",
       "status": "preview",
       "externalUrl": null,
-      "summary": "Track subscription price increases before they add up."
+      "summary": "Subscription price hikes, TradeOff prescription costs, and labeled sample deals."
     },
     {
       "name": "Authentically You",
@@ -74,6 +74,22 @@
       "status": "preview",
       "externalUrl": null,
       "summary": "A site about showing up as yourself."
+    },
+    {
+      "name": "Between the Lies",
+      "slug": "betweenthelies",
+      "icon": "icons/betweenthelies.svg",
+      "status": "preview",
+      "externalUrl": null,
+      "summary": "Compare how outlets cover the same story, with quoted bias evidence and primary-source facts."
+    },
+    {
+      "name": "Common Ground in Christ",
+      "slug": "religion",
+      "icon": "icons/religion.svg",
+      "status": "preview",
+      "externalUrl": null,
+      "summary": "What the world's faiths share, in the light of Jesus Christ."
     }
   ],
   "liveSites": [

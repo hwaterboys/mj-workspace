@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 800 500" role="img" aria-label="Compact SUV sample illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1f2a22"/>
+      <stop offset="100%" stop-color="#3e5a44"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="700" cy="-20" r="220" fill="#d4a017" opacity="0.18"/>
+  <circle cx="40" cy="480" r="160" fill="#d4a017" opacity="0.12"/>
+  
+  <path d="M140 340 L220 260 L520 260 L680 340 L700 390 L120 390 Z" fill="rgba(255,255,255,0.16)"/>
+  <circle cx="260" cy="390" r="38" fill="rgba(255,255,255,0.25)"/>
+  <circle cx="560" cy="390" r="38" fill="rgba(255,255,255,0.25)"/>
+  <rect x="260" y="270" width="120" height="60" rx="8" fill="rgba(255,255,255,0.12)"/>
+
+  <text x="48" y="70" fill="#f3e7c0" font-family="Georgia, 'Times New Roman', serif" font-size="18" letter-spacing="4" opacity="0.85">SAMPLE DEAL</text>
+  <text x="48" y="430" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="600">Compact SUV</text>
+  <text x="48" y="468" fill="#f3e7c0" font-family="system-ui, sans-serif" font-size="20" opacity="0.9">36-month lease</text>
+</svg>

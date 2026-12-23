@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://mjworkspace.com/religion
+Sitemap: https://mjworkspace.com/religion/sitemap.xml

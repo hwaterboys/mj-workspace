@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>SubScope — Disney+ changes</title>
+  <subtitle>Subscription price hikes, new paywalls and features moved to premium. Every entry is sourced.</subtitle>
+  <id>https://mjworkspace.com/subscriptionhiketracker/subscriptions/disney-plus/feed.xml</id>
+  <link rel="self" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/disney-plus/feed.xml"/>
+  <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/disney-plus"/>
+  <updated>2025-09-23T00:00:00.000Z</updated>
+  <author><name>SubScope</name></author>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/disney-plus#disney-2025-09-hike</id>
+    <category term="subscriptions"/>
+    <title>Disney+: Third October price hike in three years (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/disney-plus#disney-2025-09-hike"/>
+    <link rel="related" href="https://variety.com/2025/digital/news/disney-plus-hulu-price-increases-october-2025-1236527241/"/>
+    <published>2025-09-23T00:00:00Z</published>
+    <updated>2025-09-23T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Disney+ with ads: $9.99/mo → &lt;b&gt;$11.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Disney+ Premium (no ads): $15.99/mo → &lt;b&gt;$18.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Disney+ Premium (annual): $159.99/yr → &lt;b&gt;$189.99/yr&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Most Disney bundles also rose $2 to $3 per month.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://variety.com/2025/digital/news/disney-plus-hulu-price-increases-october-2025-1236527241/&quot;&gt;Variety&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/disney-plus#disney-2024-08-hike</id>
+    <category term="subscriptions"/>
+    <title>Disney+: Both Disney+ tiers up $2 (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/disney-plus#disney-2024-08-hike"/>
+    <link rel="related" href="https://variety.com/2024/digital/news/price-increase-disney-plus-hulu-espn-plus-2024-1236096956/"/>
+    <published>2024-08-06T00:00:00Z</published>
+    <updated>2024-08-06T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Disney+ with ads: $7.99/mo → &lt;b&gt;$9.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Disney+ Premium (no ads): $13.99/mo → &lt;b&gt;$15.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Part of increases across Disney+, Hulu and ESPN+ standalone plans and most bundles.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://variety.com/2024/digital/news/price-increase-disney-plus-hulu-espn-plus-2024-1236096956/&quot;&gt;Variety&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/disney-plus#disney-2023-08-hike</id>
+    <category term="subscriptions"/>
+    <title>Disney+: Ad-free Premium jumps $3 (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/disney-plus#disney-2023-08-hike"/>
+    <link rel="related" href="https://www.cnn.com/2023/08/09/business/disney-reports-quarterly-earnings"/>
+    <published>2023-08-09T00:00:00Z</published>
+    <updated>2023-08-09T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Disney+ Premium (no ads): $10.99/mo → &lt;b&gt;$13.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Disney+ with ads: $7.99/mo → &lt;b&gt;$7.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Second hike to the ad-free tier in under a year; the ad-supported tier was left unchanged to push subscribers toward ads.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.cnn.com/2023/08/09/business/disney-reports-quarterly-earnings&quot;&gt;CNN Business&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/disney-plus#disney-2022-08-ads</id>
+    <category term="subscriptions"/>
+    <title>Disney+: Ads arrive at the old price; ad-free jumps 38% (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/disney-plus#disney-2022-08-ads"/>
+    <link rel="related" href="https://www.cnbc.com/2022/08/10/disney-raises-price-on-ad-free-disney-38percent-as-part-of-new-pricing-structure.html"/>
+    <published>2022-08-10T00:00:00Z</published>
+    <updated>2022-08-10T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Disney+ Premium (no ads): $7.99/mo → &lt;b&gt;$10.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Disney+ with ads: — → &lt;b&gt;$7.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Disney+ launched an ad-supported Basic plan at the price ad-free used to cost, and raised ad-free Premium by $3. Basic also lacked downloads at launch.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.cnbc.com/2022/08/10/disney-raises-price-on-ad-free-disney-38percent-as-part-of-new-pricing-structure.html&quot;&gt;CNBC&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

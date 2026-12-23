@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 800 500" role="img" aria-label="Paper Stock-Up sample illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3a4048"/>
+      <stop offset="100%" stop-color="#6a7888"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="700" cy="-20" r="220" fill="#e8e4da" opacity="0.18"/>
+  <circle cx="40" cy="480" r="160" fill="#e8e4da" opacity="0.12"/>
+  
+  <rect x="200" y="220" width="170" height="170" rx="8" fill="rgba(255,255,255,0.14)"/>
+  <rect x="300" y="160" width="170" height="170" rx="8" fill="rgba(255,255,255,0.20)"/>
+  <rect x="430" y="230" width="170" height="170" rx="8" fill="rgba(255,255,255,0.12)"/>
+
+  <text x="48" y="70" fill="#fbf8f2" font-family="Georgia, 'Times New Roman', serif" font-size="18" letter-spacing="4" opacity="0.85">SAMPLE DEAL</text>
+  <text x="48" y="430" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="600">Paper Stock-Up</text>
+  <text x="48" y="468" fill="#fbf8f2" font-family="system-ui, sans-serif" font-size="20" opacity="0.9">Household bundle</text>
+</svg>

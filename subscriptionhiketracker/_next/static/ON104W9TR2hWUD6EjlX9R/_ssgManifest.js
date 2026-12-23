@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fapps\u002F[slug]","\u002Fapps\u002F[slug]\u002Ffeed.xml","\u002Fdeals\u002Fcategory\u002F[slug]","\u002Fdeals\u002Fitem\u002F[slug]","\u002Fmemberships\u002F[slug]","\u002Fmemberships\u002F[slug]\u002Ffeed.xml","\u002Fsubscriptions\u002F[slug]","\u002Fsubscriptions\u002F[slug]\u002Ffeed.xml"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()

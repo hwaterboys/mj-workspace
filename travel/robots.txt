@@ -1,0 +1,7 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+Disallow: /email-preview
+
+Host: https://mjworkspace.com/travel
+Sitemap: https://mjworkspace.com/travel/sitemap.xml

@@ -146,6 +146,19 @@ Constraints:
 
 `generate.js` will not overwrite a project `index.html` unless that file is still the generated placeholder.
 
+## Rebuild SubScope
+
+SubScope lives in `/subscriptionhiketracker`. Source and rebuild steps are in `_src/subscope/README.md`.
+
+```bash
+cd _src/subscope
+npm install
+npm run build
+rm -rf ../../subscriptionhiketracker
+mkdir -p ../../subscriptionhiketracker
+cp -a out/. ../../subscriptionhiketracker/
+```
+
 When a project later moves to its own domain, you can change its config entry from `projects` to `liveSites` and set `externalUrl`. Then run `npm run generate`.
 
 ## Current projects
@@ -159,8 +172,9 @@ In progress:
 - `Cars Website` → `/cars`
 - `Your History` → `/yourhistory`
 - `Dating Information Website` → `/datinginfo`
-- `Subscription Hike Tracker` → `/subscriptionhiketracker`
+- `SubScope` (Subscription Hike Tracker) → `/subscriptionhiketracker`
 - `Authentically You` → `/authenticallyyou`
+- `Between the Lies` → `/betweenthelies`
 
 Live:
 

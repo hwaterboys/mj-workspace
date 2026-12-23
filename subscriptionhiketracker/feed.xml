@@ -1,0 +1,703 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>SubScope — all recorded price changes</title>
+  <subtitle>Subscription price hikes, new paywalls and features moved to premium. Every entry is sourced.</subtitle>
+  <id>https://mjworkspace.com/subscriptionhiketracker/feed.xml</id>
+  <link rel="self" href="https://mjworkspace.com/subscriptionhiketracker/feed.xml"/>
+  <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/"/>
+  <updated>2026-03-26T00:00:00.000Z</updated>
+  <author><name>SubScope</name></author>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/netflix#netflix-2026-03-hike</id>
+    <category term="subscriptions"/>
+    <title>Netflix: Every plan up again, including extra members (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/netflix#netflix-2026-03-hike"/>
+    <link rel="related" href="https://www.cbsnews.com/news/netflix-price-increase-2026-subscription-fees/"/>
+    <published>2026-03-26T00:00:00Z</published>
+    <updated>2026-03-26T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Standard with ads: $7.99/mo → &lt;b&gt;$8.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Standard: $17.99/mo → &lt;b&gt;$19.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium: $24.99/mo → &lt;b&gt;$26.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Extra member (no ads): $8.99/mo → &lt;b&gt;$9.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Second hike in about 14 months. Extra members with ads went from $6.99 to $7.99. New prices applied to new members right away; existing members were notified in the following weeks.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.cbsnews.com/news/netflix-price-increase-2026-subscription-fees/&quot;&gt;CBS News&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/prime-video#prime-video-2026-03-ultra</id>
+    <category term="subscriptions"/>
+    <title>Amazon Prime Video: Ad-free add-on up to $4.99, renamed &quot;Ultra&quot; (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/prime-video#prime-video-2026-03-ultra"/>
+    <link rel="related" href="https://www.cnbc.com/2026/03/13/amazon-to-hike-price-of-ad-free-prime-video-tier-by-2-a-month.html"/>
+    <published>2026-03-13T00:00:00Z</published>
+    <updated>2026-03-13T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Ad-free add-on: +$2.99/mo → &lt;b&gt;+$4.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The ad-free option was renamed Prime Video Ultra and adds 4K, Dolby Atmos, five streams and 100 downloads.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.cnbc.com/2026/03/13/amazon-to-hike-price-of-ad-free-prime-video-tier-by-2-a-month.html&quot;&gt;CNBC&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/prime-video#prime-video-2026-03-4k</id>
+    <category term="subscriptions"/>
+    <title>Amazon Prime Video: 4K/UHD pulled from the included ads tier (Moved to premium)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/prime-video#prime-video-2026-03-4k"/>
+    <link rel="related" href="https://arstechnica.com/gadgets/2026/03/amazon-will-increase-ad-free-prime-video-prices-by-2-per-month-on-april-10/"/>
+    <published>2026-03-13T00:00:00Z</published>
+    <updated>2026-03-13T00:00:00Z</updated>
+    <category term="moved_to_premium" label="Moved to premium"/>
+    <content type="html">&lt;p&gt;Prime members on the included ad-supported tier lost 4K support on April 10, 2026; it now needs the $4.99/mo Ultra add-on.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://arstechnica.com/gadgets/2026/03/amazon-will-increase-ad-free-prime-video-prices-by-2-per-month-on-april-10/&quot;&gt;Ars Technica&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/spotify#spotify-2026-01-hike</id>
+    <category term="subscriptions"/>
+    <title>Spotify: Third US increase since 2023 (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/spotify#spotify-2026-01-hike"/>
+    <link rel="related" href="https://www.theverge.com/news/862465/spotify-premium-us-price-increase-2026"/>
+    <published>2026-01-15T00:00:00Z</published>
+    <updated>2026-01-15T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Premium Individual: $11.99/mo → &lt;b&gt;$12.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium Student: $5.99/mo → &lt;b&gt;$6.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium Duo: $16.99/mo → &lt;b&gt;$18.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium Family: $19.99/mo → &lt;b&gt;$21.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Applies from each subscriber's billing date starting February 2026.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.theverge.com/news/862465/spotify-premium-us-price-increase-2026&quot;&gt;The Verge&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/national-parks-pass#national-parks-2025-11-nonresident</id>
+    <category term="memberships"/>
+    <title>America the Beautiful Pass (National Parks): Annual pass triples for non-US residents (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/memberships/national-parks-pass#national-parks-2025-11-nonresident"/>
+    <link rel="related" href="https://www.nps.gov/orgs/1207/department-of-the-interior-announces-modernized-more-affordable-national-park-access.htm"/>
+    <published>2025-11-25T00:00:00Z</published>
+    <updated>2025-11-25T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Annual pass (US residents): $80/yr → &lt;b&gt;$80/yr&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Annual pass (non-residents): $80/yr → &lt;b&gt;$250/yr&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;From Jan 1, 2026. Non-residents without a pass also pay a $100 per-person surcharge at 11 of the most-visited parks.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.nps.gov/orgs/1207/department-of-the-interior-announces-modernized-more-affordable-national-park-access.htm&quot;&gt;National Park Service&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/paramount-plus#paramount-plus-2025-11-hike</id>
+    <category term="subscriptions"/>
+    <title>Paramount+: Both plans up $1 in early 2026 (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/paramount-plus#paramount-plus-2025-11-hike"/>
+    <link rel="related" href="https://variety.com/2025/tv/news/paramount-to-hike-prices-in-early-2026-1236574467/"/>
+    <published>2025-11-10T00:00:00Z</published>
+    <updated>2025-11-10T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Essential: $7.99/mo → &lt;b&gt;$8.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;With Showtime: $12.99/mo → &lt;b&gt;$13.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The Showtime plan is now called Paramount+ Premium. Annual plans rose to $89.99 and $139.99. Existing subscribers got 30 days email notice.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://variety.com/2025/tv/news/paramount-to-hike-prices-in-early-2026-1236574467/&quot;&gt;Variety&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/hbo-max#hbo-max-2025-10-hike</id>
+    <category term="subscriptions"/>
+    <title>HBO Max: Every plan goes up, effective immediately (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/hbo-max#hbo-max-2025-10-hike"/>
+    <link rel="related" href="https://www.cnbc.com/2025/10/21/hbo-max-raising-prices-all-plans.html"/>
+    <published>2025-10-21T00:00:00Z</published>
+    <updated>2025-10-21T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Basic with Ads: $9.99/mo → &lt;b&gt;$10.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Standard (ad-free): $16.99/mo → &lt;b&gt;$18.49/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium (4K ad-free): $20.99/mo → &lt;b&gt;$22.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Immediate for new subscribers; existing monthly subscribers moved on billing dates on or after Nov 20, 2025.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.cnbc.com/2025/10/21/hbo-max-raising-prices-all-plans.html&quot;&gt;CNBC&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/xbox-game-pass#xbox-game-pass-2025-10-hike</id>
+    <category term="subscriptions"/>
+    <title>Xbox Game Pass: Ultimate up 50% to $29.99 (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/xbox-game-pass#xbox-game-pass-2025-10-hike"/>
+    <link rel="related" href="https://www.cnbc.com/2025/10/01/microsoft-price-hike-xbox-game-pass-ultimate.html"/>
+    <published>2025-10-01T00:00:00Z</published>
+    <updated>2025-10-01T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Game Pass Ultimate: $19.99/mo → &lt;b&gt;$29.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Game Pass Premium: $14.99/mo → &lt;b&gt;$14.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Game Pass Essential: $9.99/mo → &lt;b&gt;$9.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Plans were restructured: Core became Essential ($9.99, unchanged) and Standard became Premium ($14.99, unchanged). Ultimate added Ubisoft+ Classics and more day-one releases.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.cnbc.com/2025/10/01/microsoft-price-hike-xbox-game-pass-ultimate.html&quot;&gt;CNBC&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/peloton#peloton-2025-10-hike</id>
+    <category term="subscriptions"/>
+    <title>Peloton: All-Access passes $49.99 (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/peloton#peloton-2025-10-hike"/>
+    <link rel="related" href="https://www.cbsnews.com/news/peloton-ai-product-line-revamp/"/>
+    <published>2025-10-01T00:00:00Z</published>
+    <updated>2025-10-01T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;All-Access Membership: $44/mo → &lt;b&gt;$49.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;New and returning members from Oct 1, 2025; existing members from their first bill on or after Oct 31.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.cbsnews.com/news/peloton-ai-product-line-revamp/&quot;&gt;CBS News&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/disney-plus#disney-2025-09-hike</id>
+    <category term="subscriptions"/>
+    <title>Disney+: Third October price hike in three years (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/disney-plus#disney-2025-09-hike"/>
+    <link rel="related" href="https://variety.com/2025/digital/news/disney-plus-hulu-price-increases-october-2025-1236527241/"/>
+    <published>2025-09-23T00:00:00Z</published>
+    <updated>2025-09-23T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Disney+ with ads: $9.99/mo → &lt;b&gt;$11.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Disney+ Premium (no ads): $15.99/mo → &lt;b&gt;$18.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Disney+ Premium (annual): $159.99/yr → &lt;b&gt;$189.99/yr&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Most Disney bundles also rose $2 to $3 per month.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://variety.com/2025/digital/news/disney-plus-hulu-price-increases-october-2025-1236527241/&quot;&gt;Variety&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/apple-tv#apple-tv-2025-08-hike</id>
+    <category term="subscriptions"/>
+    <title>Apple TV+: Monthly price up 30% (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/apple-tv#apple-tv-2025-08-hike"/>
+    <link rel="related" href="https://techcrunch.com/2025/08/21/apple-tv-price-jumps-30-to-12-99-monthly/"/>
+    <published>2025-08-21T00:00:00Z</published>
+    <updated>2025-08-21T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Monthly: $9.99/mo → &lt;b&gt;$12.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Annual: $99.99/yr → &lt;b&gt;$99.99/yr&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Immediate for new customers; existing subscribers 30 days after their next renewal. Third increase since the 2019 launch at $4.99.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://techcrunch.com/2025/08/21/apple-tv-price-jumps-30-to-12-99-monthly/&quot;&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/peacock#peacock-2025-07-hike</id>
+    <category term="subscriptions"/>
+    <title>Peacock: Both plans up $3 a month (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/peacock#peacock-2025-07-hike"/>
+    <link rel="related" href="https://www.theverge.com/news/709315/peacock-price-hike-nbcuniversal"/>
+    <published>2025-07-17T00:00:00Z</published>
+    <updated>2025-07-17T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Premium (with ads): $7.99/mo → &lt;b&gt;$10.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium Plus (no ads): $13.99/mo → &lt;b&gt;$16.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium (annual): $79.99/yr → &lt;b&gt;$109.99/yr&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium Plus (annual): $139.99/yr → &lt;b&gt;$169.99/yr&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Existing subscribers saw the hike on or after Aug 22, 2025. Followed a $2 increase in 2024.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.theverge.com/news/709315/peacock-price-hike-nbcuniversal&quot;&gt;The Verge&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/adobe-creative-cloud#adobe-cc-2025-06-pro</id>
+    <category term="subscriptions"/>
+    <title>Adobe Creative Cloud: All Apps renamed Creative Cloud Pro, with a higher price (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/adobe-creative-cloud#adobe-cc-2025-06-pro"/>
+    <link rel="related" href="https://www.theverge.com/news/670241/adobe-ai-creative-cloud-all-apps-pro-increase"/>
+    <published>2025-05-20T00:00:00Z</published>
+    <updated>2025-05-20T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;All Apps → Creative Cloud Pro (annual, billed monthly): $59.99/mo → &lt;b&gt;$69.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;All Apps → Creative Cloud Pro (month to month): $89.99/mo → &lt;b&gt;$104.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Students &amp;amp; teachers: $34.99/mo → &lt;b&gt;$39.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;US, Canada and Mexico. Existing All Apps members were moved to the pricier Pro plan by default at renewal; a cheaper Creative Cloud Standard plan cuts generative credits to 25/month.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.theverge.com/news/670241/adobe-ai-creative-cloud-all-apps-pro-increase&quot;&gt;The Verge&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/netflix#netflix-2025-01-hike</id>
+    <category term="subscriptions"/>
+    <title>Netflix: Price hike across most plans, including the first on the ad tier (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/netflix#netflix-2025-01-hike"/>
+    <link rel="related" href="https://www.cnbc.com/2025/01/21/netflix-raises-prices.html"/>
+    <published>2025-01-21T00:00:00Z</published>
+    <updated>2025-01-21T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Standard with ads: $6.99/mo → &lt;b&gt;$7.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Standard: $15.49/mo → &lt;b&gt;$17.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium: $22.99/mo → &lt;b&gt;$24.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Extra member (outside household): $7.99/mo → &lt;b&gt;$8.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Announced alongside Q4 2024 earnings. Also applied in Canada, Portugal and Argentina.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.cnbc.com/2025/01/21/netflix-raises-prices.html&quot;&gt;CNBC&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/microsoft-365#microsoft-365-2025-01-hike</id>
+    <category term="subscriptions"/>
+    <title>Microsoft 365: First US price increase since 2013, bundled with Copilot AI (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/microsoft-365#microsoft-365-2025-01-hike"/>
+    <link rel="related" href="https://www.cnbc.com/2025/01/16/microsoft-raises-price-of-consumer-microsoft-365-first-time-since-2013.html"/>
+    <published>2025-01-16T00:00:00Z</published>
+    <updated>2025-01-16T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Personal: $6.99/mo ($69.99/yr) → &lt;b&gt;$9.99/mo ($99.99/yr)&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Family: $9.99/mo ($99.99/yr) → &lt;b&gt;$12.99/mo ($129.99/yr)&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Existing subscribers pay the new price at renewal. Microsoft offered &amp;quot;Classic&amp;quot; plans without Copilot to existing subscribers for a limited time.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.cnbc.com/2025/01/16/microsoft-raises-price-of-consumer-microsoft-365-first-time-since-2013.html&quot;&gt;CNBC&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/youtube-tv#youtube-tv-2024-12-hike</id>
+    <category term="subscriptions"/>
+    <title>YouTube TV: Base plan up $10 to $82.99 (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/youtube-tv#youtube-tv-2024-12-hike"/>
+    <link rel="related" href="https://www.theverge.com/2024/12/12/24319585/youtube-tv-2024-subscription-price-increase-82-99"/>
+    <published>2024-12-12T00:00:00Z</published>
+    <updated>2024-12-12T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Base plan: $72.99/mo → &lt;b&gt;$82.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Immediate for new subscribers; existing subscribers from their first bill after Jan 13, 2025.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.theverge.com/2024/12/12/24319585/youtube-tv-2024-subscription-price-increase-82-99&quot;&gt;The Verge&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/bjs#bjs-2025-fee</id>
+    <category term="memberships"/>
+    <title>BJ's Wholesale Club: First membership fee increase in seven years (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/memberships/bjs#bjs-2025-fee"/>
+    <link rel="related" href="https://newsroom.bjs.com/press-releases/news-details/2024/BJs-Wholesale-Club-Holdings-Inc.-Announces-Third-Quarter-Fiscal-2024-Results/default.aspx"/>
+    <published>2024-11-21T00:00:00Z</published>
+    <updated>2024-11-21T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Club: $55/yr → &lt;b&gt;$60/yr&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Club+: $110/yr → &lt;b&gt;$120/yr&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Club+ members got two free same-day deliveries per year on orders of $50+ alongside the increase.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://newsroom.bjs.com/press-releases/news-details/2024/BJs-Wholesale-Club-Holdings-Inc.-Announces-Third-Quarter-Fiscal-2024-Results/default.aspx&quot;&gt;BJ's press release&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/disney-world-pass#disney-world-2024-10-pass</id>
+    <category term="memberships"/>
+    <title>Walt Disney World Annual Pass: Incredi-Pass up $100 (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/memberships/disney-world-pass#disney-world-2024-10-pass"/>
+    <link rel="related" href="https://www.cnn.com/travel/walt-disney-world-annual-passes-price-increases"/>
+    <published>2024-10-23T00:00:00Z</published>
+    <updated>2024-10-23T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Incredi-Pass: $1,449/yr → &lt;b&gt;$1,549/yr&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Prices before tax. Only the Incredi-Pass change is recorded here.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.cnn.com/travel/walt-disney-world-annual-passes-price-increases&quot;&gt;CNN&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/disney-plus#disney-2024-08-hike</id>
+    <category term="subscriptions"/>
+    <title>Disney+: Both Disney+ tiers up $2 (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/disney-plus#disney-2024-08-hike"/>
+    <link rel="related" href="https://variety.com/2024/digital/news/price-increase-disney-plus-hulu-espn-plus-2024-1236096956/"/>
+    <published>2024-08-06T00:00:00Z</published>
+    <updated>2024-08-06T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Disney+ with ads: $7.99/mo → &lt;b&gt;$9.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Disney+ Premium (no ads): $13.99/mo → &lt;b&gt;$15.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Part of increases across Disney+, Hulu and ESPN+ standalone plans and most bundles.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://variety.com/2024/digital/news/price-increase-disney-plus-hulu-espn-plus-2024-1236096956/&quot;&gt;Variety&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/hulu-live-tv#hulu-live-2024-08-hike</id>
+    <category term="subscriptions"/>
+    <title>Hulu + Live TV: Base live TV plan up $6 (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/hulu-live-tv#hulu-live-2024-08-hike"/>
+    <link rel="related" href="https://deadline.com/2024/08/disney-prices-hikes-streaming-plans-disney-hulu-espn-1236032699/"/>
+    <published>2024-08-06T00:00:00Z</published>
+    <updated>2024-08-06T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Hulu + Live TV (with ads): $76.99/mo → &lt;b&gt;$82.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Part of Disney's October 2024 streaming price increases.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://deadline.com/2024/08/disney-prices-hikes-streaming-plans-disney-hulu-espn-1236032699/&quot;&gt;Deadline&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/costco#costco-2024-fee</id>
+    <category term="memberships"/>
+    <title>Costco: First fee increase in seven years (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/memberships/costco#costco-2024-fee"/>
+    <link rel="related" href="https://customerservice.costco.com/app/answers/detail/a_id/1013504"/>
+    <published>2024-07-10T00:00:00Z</published>
+    <updated>2024-07-10T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Gold Star: $60/yr → &lt;b&gt;$65/yr&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Executive: $120/yr → &lt;b&gt;$130/yr&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Business and Business add-on also rose to $65. The Executive 2% reward cap went from $1,000 to $1,250. About 52 million memberships affected.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://customerservice.costco.com/app/answers/detail/a_id/1013504&quot;&gt;Costco Customer Service&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/xbox-game-pass#xbox-game-pass-2024-07-hike</id>
+    <category term="subscriptions"/>
+    <title>Xbox Game Pass: Ultimate up $3; Game Pass for Console closed to new members (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/xbox-game-pass#xbox-game-pass-2024-07-hike"/>
+    <link rel="related" href="https://www.theverge.com/2024/7/9/24195312/microsoft-xbox-game-pass-ultimate-price-increase-standard-subscription"/>
+    <published>2024-07-09T00:00:00Z</published>
+    <updated>2024-07-09T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Game Pass Ultimate: $16.99/mo → &lt;b&gt;$19.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;New subscribers paid more from July 10, existing ones after Sept 12, 2024. Microsoft also added a Standard tier without day-one games.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.theverge.com/2024/7/9/24195312/microsoft-xbox-game-pass-ultimate-price-increase-standard-subscription&quot;&gt;The Verge&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/paramount-plus#paramount-plus-2024-06-hike</id>
+    <category term="subscriptions"/>
+    <title>Paramount+: Essential up $2, Showtime plan up $1 (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/paramount-plus#paramount-plus-2024-06-hike"/>
+    <link rel="related" href="https://www.cnbc.com/2024/06/24/paramount-to-increase-prices-for-its-streaming-plans.html"/>
+    <published>2024-06-24T00:00:00Z</published>
+    <updated>2024-06-24T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Essential: $5.99/mo → &lt;b&gt;$7.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;With Showtime: $11.99/mo → &lt;b&gt;$12.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;New subscribers paid more from Aug 20, 2024. Existing Showtime-plan customers paid more from Sept 20; existing Essential customers kept $5.99.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.cnbc.com/2024/06/24/paramount-to-increase-prices-for-its-streaming-plans.html&quot;&gt;CNBC&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/hbo-max#hbo-max-2024-06-hike</id>
+    <category term="subscriptions"/>
+    <title>HBO Max: Ad-free plans up $1 a month (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/hbo-max#hbo-max-2024-06-hike"/>
+    <link rel="related" href="https://www.theverge.com/2024/6/4/24171193/max-price-raise-ad-free-plans-hbo"/>
+    <published>2024-06-04T00:00:00Z</published>
+    <updated>2024-06-04T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Standard (ad-free): $15.99/mo → &lt;b&gt;$16.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium (4K ad-free): $19.99/mo → &lt;b&gt;$20.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Basic with Ads: $9.99/mo → &lt;b&gt;$9.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The service was branded &amp;quot;Max&amp;quot; at the time and the plans were called Ad-Free, Ultimate Ad-Free and With Ads. Annual ad-free plans also rose.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.theverge.com/2024/6/4/24171193/max-price-raise-ad-free-plans-hbo&quot;&gt;The Verge&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/spotify#spotify-2024-06-hike</id>
+    <category term="subscriptions"/>
+    <title>Spotify: Second US increase in under a year (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/spotify#spotify-2024-06-hike"/>
+    <link rel="related" href="https://newsroom.spotify.com/2024-06-03/adjusting-spotify-premium-prices-in-the-us/"/>
+    <published>2024-06-03T00:00:00Z</published>
+    <updated>2024-06-03T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Premium Individual: $10.99/mo → &lt;b&gt;$11.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium Duo: $14.99/mo → &lt;b&gt;$16.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium Family: $16.99/mo → &lt;b&gt;$19.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium Student: $5.99/mo → &lt;b&gt;$5.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;New prices applied to new subscribers immediately and to existing subscribers from their July billing date. Student unchanged.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://newsroom.spotify.com/2024-06-03/adjusting-spotify-premium-prices-in-the-us/&quot;&gt;Spotify Newsroom&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/planet-fitness#planet-fitness-2024-classic</id>
+    <category term="memberships"/>
+    <title>Planet Fitness: Classic membership up 50% for new members, the first increase since 1998 (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/memberships/planet-fitness#planet-fitness-2024-classic"/>
+    <link rel="related" href="https://www.cnbc.com/2024/05/09/planet-fitness-raises-prices-even-as-customers-grow-cost-conscious.html"/>
+    <published>2024-05-09T00:00:00Z</published>
+    <updated>2024-05-09T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Classic (new members): $10/mo → &lt;b&gt;$15/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Black Card: $24.99/mo → &lt;b&gt;$24.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Existing Classic members keep $10/mo. Black Card stayed at $24.99 nationally; Planet Fitness tested $27.99 and $29.99 in select markets.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.cnbc.com/2024/05/09/planet-fitness-raises-prices-even-as-customers-grow-cost-conscious.html&quot;&gt;CNBC&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/peacock#peacock-2024-04-hike</id>
+    <category term="subscriptions"/>
+    <title>Peacock: Both plans up $2 ahead of the Olympics (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/peacock#peacock-2024-04-hike"/>
+    <link rel="related" href="https://www.theverge.com/2024/4/29/24144507/peacock-premium-price-increase"/>
+    <published>2024-04-29T00:00:00Z</published>
+    <updated>2024-04-29T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Premium (with ads): $5.99/mo → &lt;b&gt;$7.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium Plus (no ads): $11.99/mo → &lt;b&gt;$13.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;New customers from July 18, 2024; existing subscribers from their bill on or after Aug 17.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.theverge.com/2024/4/29/24144507/peacock-premium-price-increase&quot;&gt;The Verge&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/prime-video#prime-video-2024-02-dolby</id>
+    <category term="subscriptions"/>
+    <title>Amazon Prime Video: Dolby Vision and Dolby Atmos moved to the ad-free add-on (Moved to premium)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/prime-video#prime-video-2024-02-dolby"/>
+    <link rel="related" href="https://www.theverge.com/24071417/amazon-prime-video-no-dolby-vision-atmos"/>
+    <published>2024-02-12T00:00:00Z</published>
+    <updated>2024-02-12T00:00:00Z</updated>
+    <category term="moved_to_premium" label="Moved to premium"/>
+    <content type="html">&lt;p&gt;Subscribers who don't pay the $2.99/mo ad-free add-on now get HDR10+ and Dolby Digital 5.1 instead of Dolby Vision and Dolby Atmos. Amazon confirmed the change only after press reports.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.theverge.com/24071417/amazon-prime-video-no-dolby-vision-atmos&quot;&gt;The Verge&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/prime-video#prime-video-2024-01-ads</id>
+    <category term="subscriptions"/>
+    <title>Amazon Prime Video: Ads added to every plan; ad-free now costs extra (New paywall)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/prime-video#prime-video-2024-01-ads"/>
+    <link rel="related" href="https://arstechnica.com/gadgets/2024/02/prime-video-cuts-dolby-vision-atmos-support-from-ad-tier-and-didnt-tell-subs/"/>
+    <published>2024-01-29T00:00:00Z</published>
+    <updated>2024-01-29T00:00:00Z</updated>
+    <category term="new_paywall" label="New paywall"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Ad-free add-on: Included → &lt;b&gt;+$2.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Instead of launching a cheaper ad tier, Amazon put ads into the existing Prime Video subscription and charged $2.99/mo extra to remove them.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://arstechnica.com/gadgets/2024/02/prime-video-cuts-dolby-vision-atmos-support-from-ad-tier-and-didnt-tell-subs/&quot;&gt;Ars Technica&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/evernote#evernote-2023-12-free-limits</id>
+    <category term="subscriptions"/>
+    <title>Evernote: Free plan capped at 50 notes and 1 notebook (New paywall)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/evernote#evernote-2023-12-free-limits"/>
+    <link rel="related" href="https://evernote.com/blog/evernote-free-note-limits"/>
+    <published>2023-11-29T00:00:00Z</published>
+    <updated>2023-11-29T00:00:00Z</updated>
+    <category term="new_paywall" label="New paywall"/>
+    <content type="html">&lt;p&gt;New and existing Free users can hold at most fifty notes and one notebook. Users over the limit can still view, edit, export and delete but must subscribe or trim down to add more.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://evernote.com/blog/evernote-free-note-limits&quot;&gt;Evernote blog&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/apple-tv#apple-tv-2023-10-hike</id>
+    <category term="subscriptions"/>
+    <title>Apple TV+: Monthly price up $3 (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/apple-tv#apple-tv-2023-10-hike"/>
+    <link rel="related" href="https://www.theverge.com/2023/10/25/23931577/apple-tv-plus-news-arcade-one-subscription-price-increase"/>
+    <published>2023-10-25T00:00:00Z</published>
+    <updated>2023-10-25T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Monthly: $6.99/mo → &lt;b&gt;$9.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Existing subscribers paid the new price from their renewal 30 days later.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.theverge.com/2023/10/25/23931577/apple-tv-plus-news-arcade-one-subscription-price-increase&quot;&gt;The Verge&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/apple-one#apple-one-2023-10-hike</id>
+    <category term="subscriptions"/>
+    <title>Apple One: Second bundle increase in a year (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/apple-one#apple-one-2023-10-hike"/>
+    <link rel="related" href="https://www.theverge.com/2023/10/25/23931577/apple-tv-plus-news-arcade-one-subscription-price-increase"/>
+    <published>2023-10-25T00:00:00Z</published>
+    <updated>2023-10-25T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Individual: $16.95/mo → &lt;b&gt;$19.95/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Family: $22.95/mo → &lt;b&gt;$25.95/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premier: $32.95/mo → &lt;b&gt;$37.95/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Driven by increases to Apple TV+, Arcade ($4.99 to $6.99) and News+ ($9.99 to $12.99).&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.theverge.com/2023/10/25/23931577/apple-tv-plus-news-arcade-one-subscription-price-increase&quot;&gt;The Verge&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/netflix#netflix-2023-10-hike</id>
+    <category term="subscriptions"/>
+    <title>Netflix: Basic and Premium prices raised (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/netflix#netflix-2023-10-hike"/>
+    <link rel="related" href="https://www.theverge.com/2023/10/18/23922319/netflix-q3-earnings-2023-price-hike-increase-basic-premium"/>
+    <published>2023-10-18T00:00:00Z</published>
+    <updated>2023-10-18T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Basic (existing members only): $9.99/mo → &lt;b&gt;$11.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium: $19.99/mo → &lt;b&gt;$22.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Basic was already closed to new members by then; the hike applied to existing Basic subscribers. Standard ($15.49) and Standard with Ads ($6.99) were unchanged.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.theverge.com/2023/10/18/23922319/netflix-q3-earnings-2023-price-hike-increase-basic-premium&quot;&gt;The Verge&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/playstation-plus#playstation-plus-2023-08-hike</id>
+    <category term="subscriptions"/>
+    <title>PlayStation Plus: 12-month plans up as much as $40 (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/playstation-plus#playstation-plus-2023-08-hike"/>
+    <link rel="related" href="https://www.polygon.com/23852373/playstation-plus-price-increase-yearly-cost-12-month/"/>
+    <published>2023-08-30T00:00:00Z</published>
+    <updated>2023-08-30T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Essential (12 months): $59.99/yr → &lt;b&gt;$79.99/yr&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium (12 months): $119.99/yr → &lt;b&gt;$159.99/yr&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Effective Sept 6, 2023 for new purchases and renewals of 12-month plans.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.polygon.com/23852373/playstation-plus-price-increase-yearly-cost-12-month/&quot;&gt;Polygon&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/disney-plus#disney-2023-08-hike</id>
+    <category term="subscriptions"/>
+    <title>Disney+: Ad-free Premium jumps $3 (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/disney-plus#disney-2023-08-hike"/>
+    <link rel="related" href="https://www.cnn.com/2023/08/09/business/disney-reports-quarterly-earnings"/>
+    <published>2023-08-09T00:00:00Z</published>
+    <updated>2023-08-09T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Disney+ Premium (no ads): $10.99/mo → &lt;b&gt;$13.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Disney+ with ads: $7.99/mo → &lt;b&gt;$7.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Second hike to the ad-free tier in under a year; the ad-supported tier was left unchanged to push subscribers toward ads.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.cnn.com/2023/08/09/business/disney-reports-quarterly-earnings&quot;&gt;CNN Business&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/hulu#hulu-2023-08-hike</id>
+    <category term="subscriptions"/>
+    <title>Hulu: Ad-free Hulu up $3 (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/hulu#hulu-2023-08-hike"/>
+    <link rel="related" href="https://www.theverge.com/2023/8/9/23826500/disney-plus-hulu-no-ads-plan-price-increases"/>
+    <published>2023-08-09T00:00:00Z</published>
+    <updated>2023-08-09T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Hulu (No Ads): $14.99/mo → &lt;b&gt;$17.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Hulu (With Ads): $7.99/mo → &lt;b&gt;$7.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Announced alongside Disney+ increases; the ad-supported plan was unchanged.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.theverge.com/2023/8/9/23826500/disney-plus-hulu-no-ads-plan-price-increases&quot;&gt;The Verge&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/spotify#spotify-2023-07-hike</id>
+    <category term="subscriptions"/>
+    <title>Spotify: First US Premium price increase since 2011 (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/spotify#spotify-2023-07-hike"/>
+    <link rel="related" href="https://www.theverge.com/2023/7/24/23805364/spotify-us-price-increase-10-99-a-month-9-99-month-twelve-years"/>
+    <published>2023-07-24T00:00:00Z</published>
+    <updated>2023-07-24T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Premium Individual: $9.99/mo → &lt;b&gt;$10.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium Duo: $12.99/mo → &lt;b&gt;$14.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium Family: $15.99/mo → &lt;b&gt;$16.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium Student: $4.99/mo → &lt;b&gt;$5.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Existing subscribers got a one-month grace period before the new price applied.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.theverge.com/2023/7/24/23805364/spotify-us-price-increase-10-99-a-month-9-99-month-twelve-years&quot;&gt;The Verge&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/youtube-premium#youtube-premium-2023-07-hike</id>
+    <category term="subscriptions"/>
+    <title>YouTube Premium: Individual Premium up $2 (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/youtube-premium#youtube-premium-2023-07-hike"/>
+    <link rel="related" href="https://arstechnica.com/gadgets/2023/07/youtube-premium-gets-a-2-price-increase-now-13-99-a-month/"/>
+    <published>2023-07-20T00:00:00Z</published>
+    <updated>2023-07-20T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;YouTube Premium (individual): $11.99/mo → &lt;b&gt;$13.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;YouTube Music Premium: $9.99/mo → &lt;b&gt;$10.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;No official announcement; first spotted by 9to5Google and confirmed by a YouTube spokesperson. Via the iOS App Store the price became $18.99.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://arstechnica.com/gadgets/2023/07/youtube-premium-gets-a-2-price-increase-now-13-99-a-month/&quot;&gt;Ars Technica&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/netflix#netflix-2023-07-basic-removed</id>
+    <category term="subscriptions"/>
+    <title>Netflix: Basic ad-free plan dropped for new members (Moved to premium)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/netflix#netflix-2023-07-basic-removed"/>
+    <link rel="related" href="https://arstechnica.com/gadgets/2023/07/netflix-kills-basic-plan-making-its-cheapest-ad-free-tier-15-49/"/>
+    <published>2023-07-19T00:00:00Z</published>
+    <updated>2023-07-19T00:00:00Z</updated>
+    <category term="moved_to_premium" label="Moved to premium"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Cheapest ad-free plan for new members: $9.99/mo (Basic) → &lt;b&gt;$15.49/mo (Standard)&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The $9.99 Basic plan is no longer available to new or rejoining US members. Existing Basic subscribers were grandfathered until they change plans or cancel.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://arstechnica.com/gadgets/2023/07/netflix-kills-basic-plan-making-its-cheapest-ad-free-tier-15-49/&quot;&gt;Ars Technica&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/peacock#peacock-2023-07-hike</id>
+    <category term="subscriptions"/>
+    <title>Peacock: First Peacock price increase (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/peacock#peacock-2023-07-hike"/>
+    <link rel="related" href="https://techcrunch.com/2023/07/17/peacock-is-set-to-raise-its-subscription-prices-on-august-17/"/>
+    <published>2023-07-17T00:00:00Z</published>
+    <updated>2023-07-17T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Premium (with ads): $4.99/mo → &lt;b&gt;$5.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium Plus (no ads): $9.99/mo → &lt;b&gt;$11.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Effective Aug 17, 2023.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://techcrunch.com/2023/07/17/peacock-is-set-to-raise-its-subscription-prices-on-august-17/&quot;&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/xbox-game-pass#xbox-game-pass-2023-06-hike</id>
+    <category term="subscriptions"/>
+    <title>Xbox Game Pass: First Game Pass price increase since 2017 (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/xbox-game-pass#xbox-game-pass-2023-06-hike"/>
+    <link rel="related" href="https://www.theverge.com/2023/6/21/23768400/microsoft-xbox-series-x-xbox-game-pass-price-increase"/>
+    <published>2023-06-21T00:00:00Z</published>
+    <updated>2023-06-21T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Game Pass Ultimate: $14.99/mo → &lt;b&gt;$16.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Game Pass for Console: $9.99/mo → &lt;b&gt;$10.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Existing monthly subscribers moved to the new price on Aug 13, 2023. PC Game Pass unchanged.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.theverge.com/2023/6/21/23768400/microsoft-xbox-series-x-xbox-game-pass-price-increase&quot;&gt;The Verge&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/netflix#netflix-2023-05-paid-sharing</id>
+    <category term="subscriptions"/>
+    <title>Netflix: Sharing outside your household now costs extra (New paywall)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/netflix#netflix-2023-05-paid-sharing"/>
+    <link rel="related" href="https://www.theverge.com/2023/5/23/23734725/netflix-password-sharing-us-pricing-streaming"/>
+    <published>2023-05-23T00:00:00Z</published>
+    <updated>2023-05-23T00:00:00Z</updated>
+    <category term="new_paywall" label="New paywall"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Extra member (outside household): — → &lt;b&gt;$7.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Netflix began enforcing paid sharing in the US. Standard subscribers can add one extra member and Premium up to two, each for $7.99/mo. Basic and Standard with Ads plans cannot add extra members.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.theverge.com/2023/5/23/23734725/netflix-password-sharing-us-pricing-streaming&quot;&gt;The Verge&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/x-twitter#x-2023-03-sms-2fa</id>
+    <category term="subscriptions"/>
+    <title>X (Twitter): SMS two-factor authentication limited to paid Blue subscribers (Moved to premium)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/x-twitter#x-2023-03-sms-2fa"/>
+    <link rel="related" href="https://www.theverge.com/2023/3/19/23647399/switch-away-twitter-sms-2fa-reminder"/>
+    <published>2023-03-20T00:00:00Z</published>
+    <updated>2023-03-20T00:00:00Z</updated>
+    <category term="moved_to_premium" label="Moved to premium"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;SMS 2FA: Free → &lt;b&gt;Twitter Blue ($8/mo)&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Non-subscribers still using text-message 2FA had it switched off unless they moved to an authenticator app or security key, which stayed free.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.theverge.com/2023/3/19/23647399/switch-away-twitter-sms-2fa-reminder&quot;&gt;The Verge&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/siriusxm#siriusxm-2023-03-hike</id>
+    <category term="subscriptions"/>
+    <title>SiriusXM: Platinum up $1, plus a higher music royalty fee (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/siriusxm#siriusxm-2023-03-hike"/>
+    <link rel="related" href="https://www.siriusxm.com/rates/2023/mar"/>
+    <published>2023-03-14T00:00:00Z</published>
+    <updated>2023-03-14T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Platinum: $22.99/mo → &lt;b&gt;$23.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;U.S. Music Royalty Fee: $4.92/mo → &lt;b&gt;$5.13/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;With the royalty fee, Platinum totaled $29.12 a month before tax. A 2024 lawsuit alleged the fee was a hidden charge.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.siriusxm.com/rates/2023/mar&quot;&gt;SiriusXM rates page&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/hbo-max#hbo-max-2023-01-hike</id>
+    <category term="subscriptions"/>
+    <title>HBO Max: First HBO Max price increase since launch (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/hbo-max#hbo-max-2023-01-hike"/>
+    <link rel="related" href="https://www.cnbc.com/2023/01/12/hbo-max-raises-price-for-first-time.html"/>
+    <published>2023-01-12T00:00:00Z</published>
+    <updated>2023-01-12T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Standard (ad-free): $14.99/mo → &lt;b&gt;$15.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Existing subscribers paid $15.99 from their next bill on or after Feb 11, 2023.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.cnbc.com/2023/01/12/hbo-max-raises-price-for-first-time.html&quot;&gt;CNBC&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/apple-music#apple-music-2022-10-hike</id>
+    <category term="subscriptions"/>
+    <title>Apple Music: First Apple Music increase since launch (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/apple-music#apple-music-2022-10-hike"/>
+    <link rel="related" href="https://techcrunch.com/2022/10/24/apple-increases-u-s-subscription-prices-for-apple-music-apple-tv-apple-one-bundle/"/>
+    <published>2022-10-24T00:00:00Z</published>
+    <updated>2022-10-24T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Individual: $9.99/mo → &lt;b&gt;$10.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Family: $14.99/mo → &lt;b&gt;$16.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Apple cited higher licensing costs.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://techcrunch.com/2022/10/24/apple-increases-u-s-subscription-prices-for-apple-music-apple-tv-apple-one-bundle/&quot;&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/apple-tv#apple-tv-2022-10-hike</id>
+    <category term="subscriptions"/>
+    <title>Apple TV+: First Apple TV+ increase since launch (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/apple-tv#apple-tv-2022-10-hike"/>
+    <link rel="related" href="https://techcrunch.com/2022/10/24/apple-increases-u-s-subscription-prices-for-apple-music-apple-tv-apple-one-bundle/"/>
+    <published>2022-10-24T00:00:00Z</published>
+    <updated>2022-10-24T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Monthly: $4.99/mo → &lt;b&gt;$6.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Annual: $59/yr → &lt;b&gt;$69/yr&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Apple said it launched at a low price because the catalog was small.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://techcrunch.com/2022/10/24/apple-increases-u-s-subscription-prices-for-apple-music-apple-tv-apple-one-bundle/&quot;&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/apple-one#apple-one-2022-10-hike</id>
+    <category term="subscriptions"/>
+    <title>Apple One: All three bundles up (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/apple-one#apple-one-2022-10-hike"/>
+    <link rel="related" href="https://techcrunch.com/2022/10/24/apple-increases-u-s-subscription-prices-for-apple-music-apple-tv-apple-one-bundle/"/>
+    <published>2022-10-24T00:00:00Z</published>
+    <updated>2022-10-24T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Individual: $14.95/mo → &lt;b&gt;$16.95/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Family: $19.95/mo → &lt;b&gt;$22.95/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premier: $29.95/mo → &lt;b&gt;$32.95/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Followed the Apple Music and Apple TV+ increases the same day.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://techcrunch.com/2022/10/24/apple-increases-u-s-subscription-prices-for-apple-music-apple-tv-apple-one-bundle/&quot;&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/youtube-premium#youtube-premium-2022-10-family</id>
+    <category term="subscriptions"/>
+    <title>YouTube Premium: Family plan up $5 (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/youtube-premium#youtube-premium-2022-10-family"/>
+    <link rel="related" href="https://www.theverge.com/2022/10/20/23415258/youtube-premium-family-plan-price-increase-more-expensive-cost"/>
+    <published>2022-10-20T00:00:00Z</published>
+    <updated>2022-10-20T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Premium Family: $17.99/mo → &lt;b&gt;$22.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Individual pricing was unchanged at the time.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.theverge.com/2022/10/20/23415258/youtube-premium-family-plan-price-increase-more-expensive-cost&quot;&gt;The Verge&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/sams-club#sams-club-2022-fee</id>
+    <category term="memberships"/>
+    <title>Sam's Club: First Club increase in nine years; first-ever Plus increase (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/memberships/sams-club#sams-club-2022-fee"/>
+    <link rel="related" href="https://www.reuters.com/business/retail-consumer/walmart-sams-club-hike-membership-fees-first-time-years-2022-08-31/"/>
+    <published>2022-08-31T00:00:00Z</published>
+    <updated>2022-08-31T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Club: $45/yr → &lt;b&gt;$50/yr&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Plus: $100/yr → &lt;b&gt;$110/yr&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Sam's Club gave renewing members the increase back as Sam's Cash ($5 Club, $10 Plus) for that first renewal.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.reuters.com/business/retail-consumer/walmart-sams-club-hike-membership-fees-first-time-years-2022-08-31/&quot;&gt;Reuters&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/disney-plus#disney-2022-08-ads</id>
+    <category term="subscriptions"/>
+    <title>Disney+: Ads arrive at the old price; ad-free jumps 38% (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/disney-plus#disney-2022-08-ads"/>
+    <link rel="related" href="https://www.cnbc.com/2022/08/10/disney-raises-price-on-ad-free-disney-38percent-as-part-of-new-pricing-structure.html"/>
+    <published>2022-08-10T00:00:00Z</published>
+    <updated>2022-08-10T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Disney+ Premium (no ads): $7.99/mo → &lt;b&gt;$10.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Disney+ with ads: — → &lt;b&gt;$7.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Disney+ launched an ad-supported Basic plan at the price ad-free used to cost, and raised ad-free Premium by $3. Basic also lacked downloads at launch.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.cnbc.com/2022/08/10/disney-raises-price-on-ad-free-disney-38percent-as-part-of-new-pricing-structure.html&quot;&gt;CNBC&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/peloton#peloton-2022-04-hike</id>
+    <category term="subscriptions"/>
+    <title>Peloton: All-Access membership up $5 (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/peloton#peloton-2022-04-hike"/>
+    <link rel="related" href="https://www.reuters.com/business/peloton-hike-monthly-fee-on-demand-fitness-content-cnbc-2022-04-14/"/>
+    <published>2022-04-14T00:00:00Z</published>
+    <updated>2022-04-14T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;All-Access Membership: $39/mo → &lt;b&gt;$44/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Announced alongside price cuts on bikes and treadmills.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.reuters.com/business/peloton-hike-monthly-fee-on-demand-fitness-content-cnbc-2022-04-14/&quot;&gt;Reuters&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/amazon-prime#amazon-prime-2022-hike</id>
+    <category term="memberships"/>
+    <title>Amazon Prime: First Prime increase since 2018 (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/memberships/amazon-prime#amazon-prime-2022-hike"/>
+    <link rel="related" href="https://press.aboutamazon.com/2022/2/amazon-com-announces-fourth-quarter-results"/>
+    <published>2022-02-03T00:00:00Z</published>
+    <updated>2022-02-03T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Annual: $119/yr → &lt;b&gt;$139/yr&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Monthly: $12.99/mo → &lt;b&gt;$14.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;New members from Feb 18, 2022; existing members at their next renewal after Mar 25, 2022.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://press.aboutamazon.com/2022/2/amazon-com-announces-fourth-quarter-results&quot;&gt;Amazon press release&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/netflix#netflix-2022-01-hike</id>
+    <category term="subscriptions"/>
+    <title>Netflix: All plans up $1 to $2; 4K Premium hits $19.99 (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/netflix#netflix-2022-01-hike"/>
+    <link rel="related" href="https://www.cnbc.com/2022/01/14/netflix-raises-prices-in-us-and-canada-stock-pops.html"/>
+    <published>2022-01-14T00:00:00Z</published>
+    <updated>2022-01-14T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Basic: $8.99/mo → &lt;b&gt;$9.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Standard: $13.99/mo → &lt;b&gt;$15.49/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium: $17.99/mo → &lt;b&gt;$19.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Effective immediately for new members; existing members got 30 days notice.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.cnbc.com/2022/01/14/netflix-raises-prices-in-us-and-canada-stock-pops.html&quot;&gt;CNBC&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/spotify#spotify-2021-04-family</id>
+    <category term="subscriptions"/>
+    <title>Spotify: Family plan up $1 (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/spotify#spotify-2021-04-family"/>
+    <link rel="related" href="https://www.theverge.com/2021/4/26/22403813/spotify-price-increase-subscriptions-2021"/>
+    <published>2021-04-26T00:00:00Z</published>
+    <updated>2021-04-26T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Premium Family: $14.99/mo → &lt;b&gt;$15.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium Individual: $9.99/mo → &lt;b&gt;$9.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Only the US Family plan rose; Individual stayed at $9.99. Existing subscribers got a grace period.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.theverge.com/2021/4/26/22403813/spotify-price-increase-subscriptions-2021&quot;&gt;The Verge&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/netflix#netflix-2020-10-hike</id>
+    <category term="subscriptions"/>
+    <title>Netflix: Standard and Premium up; Basic unchanged (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/netflix#netflix-2020-10-hike"/>
+    <link rel="related" href="https://www.cnbc.com/2020/10/29/netflix-raises-prices-of-its-standard-and-premium-monthly-plans.html"/>
+    <published>2020-10-29T00:00:00Z</published>
+    <updated>2020-10-29T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Standard: $12.99/mo → &lt;b&gt;$13.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium: $15.99/mo → &lt;b&gt;$17.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Basic: $8.99/mo → &lt;b&gt;$8.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;New members paid the new prices immediately; existing members were notified 30 days before their bill changed.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.cnbc.com/2020/10/29/netflix-raises-prices-of-its-standard-and-premium-monthly-plans.html&quot;&gt;CNBC&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/netflix#netflix-2019-01-hike</id>
+    <category term="subscriptions"/>
+    <title>Netflix: Every US plan goes up, the biggest hike yet (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/netflix#netflix-2019-01-hike"/>
+    <link rel="related" href="https://www.npr.org/2019/01/15/685741087/netflix-increases-subscription-prices-as-it-churns-out-original-content"/>
+    <published>2019-01-15T00:00:00Z</published>
+    <updated>2019-01-15T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Basic: $7.99/mo → &lt;b&gt;$8.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Standard: $10.99/mo → &lt;b&gt;$12.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium: $13.99/mo → &lt;b&gt;$15.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Netflix raised all three US plans. New members paid immediately and existing members moved over in the following months.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.npr.org/2019/01/15/685741087/netflix-increases-subscription-prices-as-it-churns-out-original-content&quot;&gt;NPR&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/amazon-prime#amazon-prime-2018-hike</id>
+    <category term="memberships"/>
+    <title>Amazon Prime: Annual Prime up $20 (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/memberships/amazon-prime#amazon-prime-2018-hike"/>
+    <link rel="related" href="https://www.cnbc.com/2018/04/26/amazon-will-increase-the-price-of-its-annual-prime-plan-effective-may-1.html"/>
+    <published>2018-04-26T00:00:00Z</published>
+    <updated>2018-04-26T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Annual: $99/yr → &lt;b&gt;$119/yr&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;New members from May 11, 2018; renewals from June 16, 2018. The monthly plan had already gone from $10.99 to $12.99 earlier in 2018.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.cnbc.com/2018/04/26/amazon-will-increase-the-price-of-its-annual-prime-plan-effective-may-1.html&quot;&gt;CNBC&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/amazon-prime#amazon-prime-2018-monthly</id>
+    <category term="memberships"/>
+    <title>Amazon Prime: Monthly Prime up 18% (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/memberships/amazon-prime#amazon-prime-2018-monthly"/>
+    <link rel="related" href="https://www.cnbc.com/2018/01/19/amazon-is-raising-its-monthly-prime-membership-monthly-rate.html"/>
+    <published>2018-01-19T00:00:00Z</published>
+    <updated>2018-01-19T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Monthly: $10.99/mo → &lt;b&gt;$12.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Annual stayed $99 until the May 2018 increase.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.cnbc.com/2018/01/19/amazon-is-raising-its-monthly-prime-membership-monthly-rate.html&quot;&gt;CNBC&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/costco#costco-2017-fee</id>
+    <category term="memberships"/>
+    <title>Costco: Annual fees up $5; Executive up $10 (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/memberships/costco#costco-2017-fee"/>
+    <link rel="related" href="https://www.sec.gov/Archives/edgar/data/909832/000119312517069544/d355755dex991.htm"/>
+    <published>2017-03-02T00:00:00Z</published>
+    <updated>2017-03-02T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Gold Star: $55/yr → &lt;b&gt;$60/yr&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Executive: $110/yr → &lt;b&gt;$120/yr&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;US and Canada. Business and Business add-on also rose to $60. The Executive 2% reward cap went from $750 to $1,000.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.sec.gov/Archives/edgar/data/909832/000119312517069544/d355755dex991.htm&quot;&gt;Costco press release (SEC filing)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/amazon-prime#amazon-prime-2014-hike</id>
+    <category term="memberships"/>
+    <title>Amazon Prime: First Prime increase: $79 to $99 (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/memberships/amazon-prime#amazon-prime-2014-hike"/>
+    <link rel="related" href="https://www.cnbc.com/2014/03/13/amazon-raises-prime-price-for-first-time-to-99-a-year-for-existing-customers.html"/>
+    <published>2014-03-13T00:00:00Z</published>
+    <updated>2014-03-13T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Annual: $79/yr → &lt;b&gt;$99/yr&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Applied to renewals on or after April 17, 2014.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.cnbc.com/2014/03/13/amazon-raises-prime-price-for-first-time-to-99-a-year-for-existing-customers.html&quot;&gt;CNBC&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/sams-club#sams-club-2013-fee</id>
+    <category term="memberships"/>
+    <title>Sam's Club: Club membership up $5 (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/memberships/sams-club#sams-club-2013-fee"/>
+    <link rel="related" href="https://corporate.walmart.com/news/2013/05/16/walmart-reports-a-4-6-percent-increase-for-q1-eps-of-1-14-u-s-businesses-forecast-positive-comp-sales-for-q2"/>
+    <published>2013-05-16T00:00:00Z</published>
+    <updated>2013-05-16T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Club: $40/yr → &lt;b&gt;$45/yr&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Plus: $100/yr → &lt;b&gt;$100/yr&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Advantage (Club) rose from $40 to $45 and Business from $35 to $45; Plus was unchanged.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://corporate.walmart.com/news/2013/05/16/walmart-reports-a-4-6-percent-increase-for-q1-eps-of-1-14-u-s-businesses-forecast-positive-comp-sales-for-q2&quot;&gt;Walmart&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/costco#costco-2011-fee</id>
+    <category term="memberships"/>
+    <title>Costco: Gold Star up $5, Executive up $10 (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/memberships/costco#costco-2011-fee"/>
+    <link rel="related" href="https://investor.costco.com/news/news-details/2011/Costco-Wholesale-Corporation-Reports-Fourth-Quarter-and-Fiscal-Year-2011-Operating-Results-September-Sales-Results-and-Plans-for-Membership-Fee-Increases-10-05-2011/default.aspx"/>
+    <published>2011-10-05T00:00:00Z</published>
+    <updated>2011-10-05T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Gold Star: $50/yr → &lt;b&gt;$55/yr&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Executive: $100/yr → &lt;b&gt;$110/yr&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Effective Nov 1, 2011 in the US and Canada; Business memberships also rose to $55.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://investor.costco.com/news/news-details/2011/Costco-Wholesale-Corporation-Reports-Fourth-Quarter-and-Fiscal-Year-2011-Operating-Results-September-Sales-Results-and-Plans-for-Membership-Fee-Increases-10-05-2011/default.aspx&quot;&gt;Costco investor release&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

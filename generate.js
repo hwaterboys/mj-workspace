@@ -21,7 +21,8 @@ function tile(item, kind) {
   const attrs = external
     ? ` href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer"`
     : ` href="${escapeHtml(href)}"`;
-  const badge = external ? "Live site" : "Preview";
+  const liveBadge = external || item.status === "live";
+  const badge = liveBadge ? "Live site" : "Preview";
   const hint = external ? "Opens in a new tab" : `Opens /${item.slug}/`;
 
   return `        <a class="tile"${attrs}>
@@ -32,7 +33,7 @@ function tile(item, kind) {
             <span class="tile-name">${escapeHtml(item.name)}</span>
             <span class="tile-summary">${escapeHtml(item.summary || "")}</span>
             <span class="tile-meta">
-              <span class="badge badge-${external ? "live" : "preview"}">${badge}</span>
+              <span class="badge badge-${liveBadge ? "live" : "preview"}">${badge}</span>
               <span class="tile-hint">${escapeHtml(hint)}</span>
             </span>
           </span>
