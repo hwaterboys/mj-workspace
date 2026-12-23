@@ -36,12 +36,12 @@
       "summary": "A roundup of deals worth a second look."
     },
     {
-      "name": "Cars Website",
+      "name": "Cars by Year",
       "slug": "cars",
       "icon": "icons/cars.svg",
       "status": "preview",
       "externalUrl": null,
-      "summary": "Cars, comparisons, and notes from the road."
+      "summary": "The best seller, biggest story, and top auction car of every year since 1900."
     },
     {
       "name": "Your History",

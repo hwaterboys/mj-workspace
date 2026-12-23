@@ -86,6 +86,22 @@
             document.documentElement.removeAttribute("data-spa-fallback");
           });
       }
+      if (lower === "cars" && !looksLikeAsset(path)) {
+        document.documentElement.setAttribute("data-spa-fallback", "1");
+        fetch("/cars/404.html", { credentials: "same-origin" })
+          .then(function (res) {
+            if (!res.ok) throw new Error("Cars 404 missing");
+            return res.text();
+          })
+          .then(function (html) {
+            document.open();
+            document.write(html);
+            document.close();
+          })
+          .catch(function () {
+            document.documentElement.removeAttribute("data-spa-fallback");
+          });
+      }
     })();
   </script>
   <style>
