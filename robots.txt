@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mjworkspace.com/sitemap.xml
+Sitemap: https://mjworkspace.com/authenticallyyou/sitemap.xml

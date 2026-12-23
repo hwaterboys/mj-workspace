@@ -46,6 +46,22 @@
         return;
       }
 
+      if (lower === "coach") {
+        var coachChanged = false;
+        for (var i = 2; i < parts.length; i += 1) {
+          if (!parts[i] || parts[i].indexOf(".") !== -1) continue;
+          var coachSeg = parts[i].toLowerCase();
+          if (parts[i] !== coachSeg) {
+            parts[i] = coachSeg;
+            coachChanged = true;
+          }
+        }
+        if (coachChanged) {
+          window.location.replace(parts.join("/") + search + hash);
+          return;
+        }
+      }
+
       if (PROJECTS[slug] && path === "/" + slug) {
         window.location.replace("/" + slug + "/" + search + hash);
         return;

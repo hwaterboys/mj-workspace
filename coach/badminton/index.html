@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Badminton at-home drills · Coach: At-Home Sports Drills</title>
+  <meta name="description" content="At-home Badminton drills by age, with step-by-step instructions, safety notes, filters, and a 20-minute practice builder.">
+  <link rel="canonical" href="https://mjworkspace.com/coach/badminton/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Coach: At-Home Sports Drills">
+  <meta property="og:title" content="Badminton at-home drills · Coach: At-Home Sports Drills">
+  <meta property="og:description" content="At-home Badminton drills by age, with step-by-step instructions, safety notes, filters, and a 20-minute practice builder.">
+  <meta property="og:url" content="https://mjworkspace.com/coach/badminton/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Badminton at-home drills · Coach: At-Home Sports Drills">
+  <meta name="twitter:description" content="At-home Badminton drills by age, with step-by-step instructions, safety notes, filters, and a 20-minute practice builder.">
+  <link rel="icon" href="/coach/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/coach/css/styles.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"MJ Workspace","item":"https://mjworkspace.com/"},{"@type":"ListItem","position":2,"name":"Coach","item":"https://mjworkspace.com/coach/"},{"@type":"ListItem","position":3,"name":"Badminton","item":"https://mjworkspace.com/coach/badminton/"}]}</script>
+</head>
+<body data-page="sport" data-sport="badminton">
+  <div class="print-header" aria-hidden="true">Coach: At-Home Sports Drills · At-home drills</div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/coach/" aria-label="Coach: At-Home Sports Drills home">
+        <span class="brand-mark" aria-hidden="true">C</span>
+        <span class="brand-text">Coach: <strong>At-Home Sports Drills</strong></span>
+      </a>
+      <nav class="header-nav" aria-label="Main">
+        <a class="hub-link" href="/">MJ Workspace</a>
+        <a class="nav-btn" href="/coach/">Find drills</a>
+        <a class="nav-btn" id="favNavBtn" href="/coach/favorites/">
+          ★ Favorites <span class="fav-count" id="favCount">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+  <nav class="breadcrumbs wrap" aria-label="Breadcrumb"><ol><li><a href="/">MJ Workspace</a></li><li><a href="/coach/">Coach</a></li><li aria-current="page">Badminton</li></ol></nav>
+  <main id="main">
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="wrap hero-inner">
+        <p class="eyebrow">Badminton · home practice</p>
+        <h1 id="heroTitle">Badminton drills</h1>
+        <p class="lede">Practical badminton drills for home, matched to age, with steps, tips, and safety notes.</p>
+        <form class="search-card" id="searchForm" autocomplete="off" novalidate>
+          <div class="field field-sport">
+            <label for="sportInput">Sport</label>
+            <div class="combo" id="sportCombo">
+              <input id="sportInput" type="text" placeholder="e.g. Basketball, soccer, baseball…" role="combobox"
+                     aria-autocomplete="list" aria-expanded="false" aria-controls="sportList" spellcheck="false" value="Badminton">
+              <ul id="sportList" class="combo-list" role="listbox" aria-label="Sport suggestions" hidden></ul>
+            </div>
+          </div>
+          <div class="field field-age">
+            <label for="ageInput">Athlete's age</label>
+            <div class="age-row">
+              <input id="ageInput" type="number" min="3" max="99" inputmode="numeric" placeholder="Age">
+              <span class="or" aria-hidden="true">or</span>
+              <div class="age-groups" role="radiogroup" aria-label="Age group" id="ageGroups"><a class="age-chip" role="radio" aria-checked="false" data-group="5-7" href="/coach/badminton/5-7/">5-7</a><a class="age-chip" role="radio" aria-checked="false" data-group="8-10" href="/coach/badminton/8-10/">8-10</a><a class="age-chip" role="radio" aria-checked="false" data-group="11-13" href="/coach/badminton/11-13/">11-13</a><a class="age-chip" role="radio" aria-checked="false" data-group="14-18" href="/coach/badminton/14-18/">14-18</a><a class="age-chip" role="radio" aria-checked="false" data-group="adult" href="/coach/badminton/adult/">Adult</a></div>
+            </div>
+          </div>
+          <button class="btn btn-primary btn-go" type="submit">Show drills <span aria-hidden="true">→</span></button>
+          <p class="form-msg" id="formMsg" role="alert"></p>
+        </form>
+      </div>
+    </section>
+    <section class="wrap results" id="results" aria-labelledby="resultsTitle">
+      <div class="results-head">
+        <div>
+          <p class="eyebrow dark" id="resultsEyebrow">All ages</p>
+          <h2 id="resultsTitle" class="results-title"><span aria-hidden="true">🏸</span> Badminton drills</h2>
+          <p class="results-sub" id="resultsCount" aria-live="polite">8 drills you can do at home</p>
+        </div>
+        <div class="results-actions">
+          <button type="button" class="btn btn-accent" id="buildPracticeBtn">⚡ Build a 20-minute home practice</button>
+          <button type="button" class="btn btn-ghost" id="printAllBtn">🖨 Print drills</button>
+        </div>
+      </div>
+      <div class="notice" id="unknownNotice" hidden role="status"></div>
+      <div class="notice notice-safety" id="safetyNotice" hidden></div>
+      <p class="age-links"><a class="age-chip" href="/coach/badminton/5-7/">Ages 5–7</a><a class="age-chip" href="/coach/badminton/8-10/">Ages 8–10</a><a class="age-chip" href="/coach/badminton/11-13/">Ages 11–13</a><a class="age-chip" href="/coach/badminton/14-18/">Ages 14–18</a><a class="age-chip" href="/coach/badminton/adult/">Adult (19+)</a></p>
+      <form class="filters" id="filters" aria-label="Filter drills">
+        <div class="filter">
+          <label for="fAge">Age group</label>
+          <select id="fAge"><option value="all" selected>All ages</option><option value="5-7">Ages 5–7</option><option value="8-10">Ages 8–10</option><option value="11-13">Ages 11–13</option><option value="14-18">Ages 14–18</option><option value="adult">Adult (19+)</option></select>
+        </div>
+        <div class="filter">
+          <label for="fCategory">Skill</label>
+          <select id="fCategory"><option value="">All skills</option><option value="Racket Control">Racket Control</option><option value="Strokes">Strokes</option><option value="Serve">Serve</option><option value="Footwork">Footwork</option></select>
+        </div>
+        <div class="filter">
+          <label for="fEquip">Equipment</label>
+          <select id="fEquip">
+            <option value="">Any equipment</option>
+            <option value="none">No equipment</option>
+            <option value="household">Household items or less</option>
+            <option value="gear">Basic sports gear</option>
+          </select>
+        </div>
+        <div class="filter">
+          <label for="fSpace">Where</label>
+          <select id="fSpace">
+            <option value="">Indoor or outdoor</option>
+            <option value="indoor">Indoor</option>
+            <option value="outdoor">Outdoor (backyard / driveway)</option>
+          </select>
+        </div>
+        <div class="filter">
+          <label for="fDuration">Time</label>
+          <select id="fDuration">
+            <option value="">Any length</option>
+            <option value="short">5 min or less</option>
+            <option value="medium">6–8 min</option>
+            <option value="long">9+ min</option>
+          </select>
+        </div>
+        <button type="button" class="btn btn-link" id="resetFilters">Reset filters</button>
+      </form>
+      <section class="practice" id="practicePlan" hidden aria-labelledby="practiceTitle" tabindex="-1"></section>
+      <div class="drill-grid" id="drillGrid">
+        <article class="drill-card" id="card-bd-shuttle-bounce" data-id="bd-shuttle-bounce" style="--cat:#1d4ed8;--cat-bg:#e6efff" aria-labelledby="t-bd-shuttle-bounce">
+        <div class="drill-top"><div class="drill-tags">
+          
+          <span class="tag tag-cat">Racket Control</span><span class="tag tag-Beginner">Beginner</span></div>
+          <h3 class="drill-name" id="t-bd-shuttle-bounce"><a href="/coach/badminton/drills/shuttle-keep-ups/">Shuttle Keep-Ups</a></h3>
+          <dl class="meta">
+            <div><dt>Ages</dt><dd>5+</dd></div>
+            <div><dt>Time</dt><dd>~4 min</dd></div>
+            <div><dt>Space</dt><dd>Indoor, Backyard</dd></div>
+            <div><dt>Gear</dt><dd>Basic sports gear</dd></div>
+            <div class="full"><dt>Need</dt><dd>Badminton racket, Shuttlecock</dd></div>
+            <div class="full"><dt>Reps</dt><dd>Beat your record 3 times</dd></div>
+          </dl></div>
+        <details><summary>How to do it</summary><div class="drill-body">
+          <h4>Steps</h4><ol><li>Hold the racket with a forehand (handshake/'V') grip.</li><li>Hit the shuttle straight up gently and keep it going.</li><li>Then alternate forehand and backhand faces.</li><li>Count your best streak.</li></ol>
+          <h4>Coaching tips</h4><ul><li>Use your fingers and wrist, not a big arm swing.</li></ul>
+          <h4>Common mistakes</h4><ul><li>Gripping too tight.</li></ul>
+          <div class="safety-box"><h4>Safety</h4><p style="margin:0">Watch ceiling lights and lamps.</p></div>
+          <div class="progress-box"><h4>Level up</h4><p style="margin:0">Walk around while keeping it up.</p></div>
+        </div></details>
+        <div class="drill-actions">
+          <button type="button" class="btn btn-ghost btn-sm fav-btn" data-fav="bd-shuttle-bounce" aria-pressed="false" aria-label="Save Shuttle Keep-Ups to favorites">☆ Save</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-print="bd-shuttle-bounce" aria-label="Print Shuttle Keep-Ups">🖨 Print</button>
+          <a class="btn btn-ghost btn-sm" href="/coach/badminton/drills/shuttle-keep-ups/">View drill</a>
+        </div></article>
+        <article class="drill-card" id="card-bd-shadow-clear" data-id="bd-shadow-clear" style="--cat:#9a3412;--cat-bg:#ffece3" aria-labelledby="t-bd-shadow-clear">
+        <div class="drill-top"><div class="drill-tags">
+          
+          <span class="tag tag-cat">Strokes</span><span class="tag tag-Beginner">Beginner</span></div>
+          <h3 class="drill-name" id="t-bd-shadow-clear"><a href="/coach/badminton/drills/shadow-overhead-clear/">Shadow Overhead Clear</a></h3>
+          <dl class="meta">
+            <div><dt>Ages</dt><dd>6+</dd></div>
+            <div><dt>Time</dt><dd>~5 min</dd></div>
+            <div><dt>Space</dt><dd>Indoor, Backyard</dd></div>
+            <div><dt>Gear</dt><dd>Basic sports gear</dd></div>
+            <div class="full"><dt>Need</dt><dd>Racket, Mirror (optional)</dd></div>
+            <div class="full"><dt>Reps</dt><dd>3 x 10</dd></div>
+          </dl></div>
+        <details><summary>How to do it</summary><div class="drill-body">
+          <h4>Steps</h4><ol><li>Turn sideways, non-racket arm pointing up at the imaginary shuttle.</li><li>Racket back, elbow high.</li><li>Throw the racket up and forward, contacting high and in front.</li><li>Rotate the forearm (pronate) and finish across your body.</li></ol>
+          <h4>Coaching tips</h4><ul><li>It's a throwing motion — like throwing a ball high.</li></ul>
+          <h4>Common mistakes</h4><ul><li>Contacting behind your head; no body turn.</li></ul>
+          <div class="safety-box"><h4>Safety</h4><p style="margin:0">Check overhead space.</p></div>
+          <div class="progress-box"><h4>Level up</h4><p style="margin:0">Hit real shuttles to a partner or over a rope.</p></div>
+        </div></details>
+        <div class="drill-actions">
+          <button type="button" class="btn btn-ghost btn-sm fav-btn" data-fav="bd-shadow-clear" aria-pressed="false" aria-label="Save Shadow Overhead Clear to favorites">☆ Save</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-print="bd-shadow-clear" aria-label="Print Shadow Overhead Clear">🖨 Print</button>
+          <a class="btn btn-ghost btn-sm" href="/coach/badminton/drills/shadow-overhead-clear/">View drill</a>
+        </div></article>
+        <article class="drill-card" id="card-bd-wall-drive" data-id="bd-wall-drive" style="--cat:#9a3412;--cat-bg:#ffece3" aria-labelledby="t-bd-wall-drive">
+        <div class="drill-top"><div class="drill-tags">
+          
+          <span class="tag tag-cat">Strokes</span><span class="tag tag-Intermediate">Intermediate</span></div>
+          <h3 class="drill-name" id="t-bd-wall-drive"><a href="/coach/badminton/drills/wall-rallies/">Wall Rallies</a></h3>
+          <dl class="meta">
+            <div><dt>Ages</dt><dd>8+</dd></div>
+            <div><dt>Time</dt><dd>~6 min</dd></div>
+            <div><dt>Space</dt><dd>Indoor, Driveway</dd></div>
+            <div><dt>Gear</dt><dd>Basic sports gear</dd></div>
+            <div class="full"><dt>Need</dt><dd>Racket, Shuttle or light ball, Wall</dd></div>
+            <div class="full"><dt>Reps</dt><dd>3 rounds, count your best rally</dd></div>
+          </dl></div>
+        <details><summary>How to do it</summary><div class="drill-body">
+          <h4>Steps</h4><ol><li>Stand 6–8 feet from a wall.</li><li>Hit flat drives at chest height continuously.</li><li>Switch between forehand and backhand.</li><li>Plastic shuttles work; a sponge ball is easier.</li></ol>
+          <h4>Coaching tips</h4><ul><li>Short swing, racket up in front.</li></ul>
+          <h4>Common mistakes</h4><ul><li>Big backswings.</li></ul>
+          <div class="safety-box"><h4>Safety</h4><p style="margin:0">Wall away from windows/pictures.</p></div>
+          <div class="progress-box"><h4>Level up</h4><p style="margin:0">Move closer for faster rallies.</p></div>
+        </div></details>
+        <div class="drill-actions">
+          <button type="button" class="btn btn-ghost btn-sm fav-btn" data-fav="bd-wall-drive" aria-pressed="false" aria-label="Save Wall Rallies to favorites">☆ Save</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-print="bd-wall-drive" aria-label="Print Wall Rallies">🖨 Print</button>
+          <a class="btn btn-ghost btn-sm" href="/coach/badminton/drills/wall-rallies/">View drill</a>
+        </div></article>
+        <article class="drill-card" id="card-bd-serve" data-id="bd-serve" style="--cat:#166534;--cat-bg:#e2f7ea" aria-labelledby="t-bd-serve">
+        <div class="drill-top"><div class="drill-tags">
+          
+          <span class="tag tag-cat">Serve</span><span class="tag tag-Beginner">Beginner</span></div>
+          <h3 class="drill-name" id="t-bd-serve"><a href="/coach/badminton/drills/low-serve-to-a-target/">Low Serve to a Target</a></h3>
+          <dl class="meta">
+            <div><dt>Ages</dt><dd>6+</dd></div>
+            <div><dt>Time</dt><dd>~6 min</dd></div>
+            <div><dt>Space</dt><dd>Backyard, Indoor</dd></div>
+            <div><dt>Gear</dt><dd>Basic sports gear</dd></div>
+            <div class="full"><dt>Need</dt><dd>Racket, Shuttles, Rope or string at net height (5 ft), Towel target</dd></div>
+            <div class="full"><dt>Reps</dt><dd>3 x 10</dd></div>
+          </dl></div>
+        <details><summary>How to do it</summary><div class="drill-body">
+          <h4>Steps</h4><ol><li>Tie a rope between two chairs about 5 feet high as a net.</li><li>Place a towel just past the rope (the front service line area).</li><li>Backhand low serve: hold the shuttle by the feathers in front of your waist and push it gently over the rope.</li><li>Aim to just clear the rope and land on the towel.</li></ol>
+          <h4>Coaching tips</h4><ul><li>Contact below the waist; gentle push, not a swing.</li></ul>
+          <h4>Common mistakes</h4><ul><li>Popping it high.</li></ul>
+          <div class="safety-box"><h4>Safety</h4><p style="margin:0">Secure chairs; clear area.</p></div>
+          <div class="progress-box"><h4>Level up</h4><p style="margin:0">High serve to a deep target.</p></div>
+        </div></details>
+        <div class="drill-actions">
+          <button type="button" class="btn btn-ghost btn-sm fav-btn" data-fav="bd-serve" aria-pressed="false" aria-label="Save Low Serve to a Target to favorites">☆ Save</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-print="bd-serve" aria-label="Print Low Serve to a Target">🖨 Print</button>
+          <a class="btn btn-ghost btn-sm" href="/coach/badminton/drills/low-serve-to-a-target/">View drill</a>
+        </div></article>
+        <article class="drill-card" id="card-bd-net-shots" data-id="bd-net-shots" style="--cat:#9a3412;--cat-bg:#ffece3" aria-labelledby="t-bd-net-shots">
+        <div class="drill-top"><div class="drill-tags">
+          
+          <span class="tag tag-cat">Strokes</span><span class="tag tag-Intermediate">Intermediate</span></div>
+          <h3 class="drill-name" id="t-bd-net-shots"><a href="/coach/badminton/drills/net-shot-touch/">Net Shot Touch</a></h3>
+          <dl class="meta">
+            <div><dt>Ages</dt><dd>11+</dd></div>
+            <div><dt>Time</dt><dd>~5 min</dd></div>
+            <div><dt>Space</dt><dd>Indoor, Backyard</dd></div>
+            <div><dt>Gear</dt><dd>Basic sports gear</dd></div>
+            <div class="full"><dt>Need</dt><dd>Racket, Shuttles, Rope net, Partner (feeder)</dd></div>
+            <div class="full"><dt>Reps</dt><dd>3 x 10</dd></div>
+          </dl></div>
+        <details><summary>How to do it</summary><div class="drill-body">
+          <h4>Steps</h4><ol><li>Partner tosses a shuttle just over the rope.</li><li>Lunge forward with your racket leg.</li><li>Meet the shuttle high with a gentle push or tumble so it falls just over the rope.</li><li>Recover back to the middle.</li></ol>
+          <h4>Coaching tips</h4><ul><li>Take it as high as possible; soft hands.</li></ul>
+          <h4>Common mistakes</h4><ul><li>Swinging; lunging with the wrong leg.</li></ul>
+          <div class="safety-box"><h4>Safety</h4><p style="margin:0">Non-slip floor for lunges.</p></div>
+          <div class="progress-box"><h4>Level up</h4><p style="margin:0">Cross-court net shots.</p></div>
+        </div></details>
+        <div class="drill-actions">
+          <button type="button" class="btn btn-ghost btn-sm fav-btn" data-fav="bd-net-shots" aria-pressed="false" aria-label="Save Net Shot Touch to favorites">☆ Save</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-print="bd-net-shots" aria-label="Print Net Shot Touch">🖨 Print</button>
+          <a class="btn btn-ghost btn-sm" href="/coach/badminton/drills/net-shot-touch/">View drill</a>
+        </div></article>
+        <article class="drill-card" id="card-bd-six-corner" data-id="bd-six-corner" style="--cat:#6d28d9;--cat-bg:#f1e8fd" aria-labelledby="t-bd-six-corner">
+        <div class="drill-top"><div class="drill-tags">
+          
+          <span class="tag tag-cat">Footwork</span><span class="tag tag-Intermediate">Intermediate</span></div>
+          <h3 class="drill-name" id="t-bd-six-corner"><a href="/coach/badminton/drills/six-corner-shadow-footwork/">Six-Corner Shadow Footwork</a></h3>
+          <dl class="meta">
+            <div><dt>Ages</dt><dd>8+</dd></div>
+            <div><dt>Time</dt><dd>~5 min</dd></div>
+            <div><dt>Space</dt><dd>Indoor, Backyard</dd></div>
+            <div><dt>Gear</dt><dd>Household items</dd></div>
+            <div class="full"><dt>Need</dt><dd>6 markers (socks)</dd></div>
+            <div class="full"><dt>Reps</dt><dd>3 x 45 seconds</dd></div>
+          </dl></div>
+        <details><summary>How to do it</summary><div class="drill-body">
+          <h4>Steps</h4><ol><li>Place markers at two front corners, two sides, and two back corners around a center spot.</li><li>From the center, move to a corner a partner calls, shadow a shot, and return.</li><li>Use chassé (side-shuffle) and lunge steps.</li><li>Always return to the center with a split step.</li></ol>
+          <h4>Coaching tips</h4><ul><li>Racket up the whole time.</li></ul>
+          <h4>Common mistakes</h4><ul><li>Turning your back; standing up between moves.</li></ul>
+          <div class="safety-box"><h4>Safety</h4><p style="margin:0">Clear, non-slip space.</p></div>
+          <div class="progress-box"><h4>Level up</h4><p style="margin:0">Faster calls; longer sets.</p></div>
+        </div></details>
+        <div class="drill-actions">
+          <button type="button" class="btn btn-ghost btn-sm fav-btn" data-fav="bd-six-corner" aria-pressed="false" aria-label="Save Six-Corner Shadow Footwork to favorites">☆ Save</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-print="bd-six-corner" aria-label="Print Six-Corner Shadow Footwork">🖨 Print</button>
+          <a class="btn btn-ghost btn-sm" href="/coach/badminton/drills/six-corner-shadow-footwork/">View drill</a>
+        </div></article>
+        <article class="drill-card" id="card-bd-lunge" data-id="bd-lunge" style="--cat:#6d28d9;--cat-bg:#f1e8fd" aria-labelledby="t-bd-lunge">
+        <div class="drill-top"><div class="drill-tags">
+          
+          <span class="tag tag-cat">Footwork</span><span class="tag tag-Beginner">Beginner</span></div>
+          <h3 class="drill-name" id="t-bd-lunge"><a href="/coach/badminton/drills/lunge-and-recover/">Lunge &amp; Recover</a></h3>
+          <dl class="meta">
+            <div><dt>Ages</dt><dd>5+</dd></div>
+            <div><dt>Time</dt><dd>~4 min</dd></div>
+            <div><dt>Space</dt><dd>Indoor, Backyard</dd></div>
+            <div><dt>Gear</dt><dd>No equipment</dd></div>
+            <div class="full"><dt>Need</dt><dd>None</dd></div>
+            <div class="full"><dt>Reps</dt><dd>2 x 8 each side</dd></div>
+          </dl></div>
+        <details><summary>How to do it</summary><div class="drill-body">
+          <h4>Steps</h4><ol><li>Start in ready position.</li><li>Lunge forward with the racket-side leg, heel landing first.</li><li>Push back to ready position.</li><li>Repeat at angles.</li></ol>
+          <h4>Coaching tips</h4><ul><li>Front knee over the ankle.</li></ul>
+          <h4>Common mistakes</h4><ul><li>Knee past the toes or caving inward.</li></ul>
+          <div class="safety-box"><h4>Safety</h4><p style="margin:0">Shallow lunges for younger kids.</p></div>
+          <div class="progress-box"><h4>Level up</h4><p style="margin:0">Add a shadow net shot.</p></div>
+        </div></details>
+        <div class="drill-actions">
+          <button type="button" class="btn btn-ghost btn-sm fav-btn" data-fav="bd-lunge" aria-pressed="false" aria-label="Save Lunge &amp; Recover to favorites">☆ Save</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-print="bd-lunge" aria-label="Print Lunge &amp; Recover">🖨 Print</button>
+          <a class="btn btn-ghost btn-sm" href="/coach/badminton/drills/lunge-and-recover/">View drill</a>
+        </div></article>
+        <article class="drill-card" id="card-bd-hand-eye" data-id="bd-hand-eye" style="--cat:#1d4ed8;--cat-bg:#e6efff" aria-labelledby="t-bd-hand-eye">
+        <div class="drill-top"><div class="drill-tags">
+          
+          <span class="tag tag-cat">Racket Control</span><span class="tag tag-Beginner">Beginner</span></div>
+          <h3 class="drill-name" id="t-bd-hand-eye"><a href="/coach/badminton/drills/shuttle-catch-game/">Shuttle Catch Game</a></h3>
+          <dl class="meta">
+            <div><dt>Ages</dt><dd>5–10</dd></div>
+            <div><dt>Time</dt><dd>~4 min</dd></div>
+            <div><dt>Space</dt><dd>Indoor, Backyard</dd></div>
+            <div><dt>Gear</dt><dd>Basic sports gear</dd></div>
+            <div class="full"><dt>Need</dt><dd>Shuttles, Partner</dd></div>
+            <div class="full"><dt>Reps</dt><dd>20 catches</dd></div>
+          </dl></div>
+        <details><summary>How to do it</summary><div class="drill-body">
+          <h4>Steps</h4><ol><li>Partner tosses a shuttle high.</li><li>Track it and catch it with your racket hand.</li><li>Then try catching it on the racket strings.</li><li>Take turns.</li></ol>
+          <h4>Coaching tips</h4><ul><li>Watch the cork, not the feathers.</li></ul>
+          <h4>Common mistakes</h4><ul><li>Lunging too early.</li></ul>
+          <div class="safety-box"><h4>Safety</h4><p style="margin:0">Clear space.</p></div>
+          <div class="progress-box"><h4>Level up</h4><p style="margin:0">Catch while moving.</p></div>
+        </div></details>
+        <div class="drill-actions">
+          <button type="button" class="btn btn-ghost btn-sm fav-btn" data-fav="bd-hand-eye" aria-pressed="false" aria-label="Save Shuttle Catch Game to favorites">☆ Save</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-print="bd-hand-eye" aria-label="Print Shuttle Catch Game">🖨 Print</button>
+          <a class="btn btn-ghost btn-sm" href="/coach/badminton/drills/shuttle-catch-game/">View drill</a>
+        </div></article>
+      </div>
+      <p class="empty" id="emptyMsg" hidden>No drills match those filters. Try <button type="button" class="btn-link inline" id="emptyReset">resetting the filters</button>.</p>
+      <div class="related">
+        <h2 class="section-title">More sports</h2>
+        <nav class="sport-links" aria-label="Other sports"><a class="age-chip" href="/coach/basketball/">🏀 Basketball</a><a class="age-chip" href="/coach/baseball/">⚾ Baseball</a><a class="age-chip" href="/coach/softball/">🥎 Softball</a><a class="age-chip" href="/coach/soccer/">⚽ Soccer</a><a class="age-chip" href="/coach/football/">🏈 Football</a><a class="age-chip" href="/coach/tennis/">🎾 Tennis</a><a class="age-chip" href="/coach/volleyball/">🏐 Volleyball</a><a class="age-chip" href="/coach/hockey/">🏒 Hockey</a><a class="age-chip" href="/coach/golf/">⛳ Golf</a><a class="age-chip" href="/coach/track/">🏃 Track &amp; Running</a><a class="age-chip" href="/coach/swimming/">🏊 Swimming (Dryland)</a><a class="age-chip" href="/coach/lacrosse/">🥍 Lacrosse</a><a class="age-chip" href="/coach/pickleball/">🥒 Pickleball</a><a class="age-chip" href="/coach/field-hockey/">🏑 Field Hockey</a><a class="age-chip" href="/coach/wrestling/">🤼 Wrestling</a><a class="age-chip" href="/coach/gymnastics/">🤸 Gymnastics</a><a class="age-chip" href="/coach/cheerleading/">📣 Cheerleading</a><a class="age-chip" href="/coach/martial-arts/">🥋 Martial Arts</a><a class="age-chip" href="/coach/rugby/">🏉 Rugby</a><a class="age-chip" href="/coach/table-tennis/">🏓 Table Tennis</a><a class="age-chip" href="/coach/cross-country/">🌲 Cross Country</a><a class="age-chip" href="/coach/figure-skating/">⛸️ Figure Skating (Off-Ice)</a><a class="age-chip" href="/coach/dance/">💃 Dance</a></nav>
+      </div>
+    </section>
+    <section class="wrap tiles-section" id="tilesSection" aria-labelledby="tilesTitle">
+      <h2 id="tilesTitle" class="section-title">Pick a sport</h2>
+      <div class="sport-tiles" id="sportTiles">
+        <a class="sport-tile" href="/coach/basketball/" data-sport="basketball" style="--tile:#e6efff">
+          <span class="tile-emoji" aria-hidden="true">🏀</span><span class="tile-name">Basketball</span>
+          <span class="tile-count">10 drills</span></a>
+        <a class="sport-tile" href="/coach/baseball/" data-sport="baseball" style="--tile:#ffece3">
+          <span class="tile-emoji" aria-hidden="true">⚾</span><span class="tile-name">Baseball</span>
+          <span class="tile-count">9 drills</span></a>
+        <a class="sport-tile" href="/coach/softball/" data-sport="softball" style="--tile:#e2f7ea">
+          <span class="tile-emoji" aria-hidden="true">🥎</span><span class="tile-name">Softball</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/soccer/" data-sport="soccer" style="--tile:#f1e8fd">
+          <span class="tile-emoji" aria-hidden="true">⚽</span><span class="tile-name">Soccer</span>
+          <span class="tile-count">9 drills</span></a>
+        <a class="sport-tile" href="/coach/football/" data-sport="football" style="--tile:#fde6f1">
+          <span class="tile-emoji" aria-hidden="true">🏈</span><span class="tile-name">Football</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/tennis/" data-sport="tennis" style="--tile:#e0f5f7">
+          <span class="tile-emoji" aria-hidden="true">🎾</span><span class="tile-name">Tennis</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/volleyball/" data-sport="volleyball" style="--tile:#e6efff">
+          <span class="tile-emoji" aria-hidden="true">🏐</span><span class="tile-name">Volleyball</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/hockey/" data-sport="hockey" style="--tile:#ffece3">
+          <span class="tile-emoji" aria-hidden="true">🏒</span><span class="tile-name">Hockey</span>
+          <span class="tile-count">9 drills</span></a>
+        <a class="sport-tile" href="/coach/golf/" data-sport="golf" style="--tile:#e2f7ea">
+          <span class="tile-emoji" aria-hidden="true">⛳</span><span class="tile-name">Golf</span>
+          <span class="tile-count">9 drills</span></a>
+        <a class="sport-tile" href="/coach/track/" data-sport="track" style="--tile:#f1e8fd">
+          <span class="tile-emoji" aria-hidden="true">🏃</span><span class="tile-name">Track &amp; Running</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/swimming/" data-sport="swimming" style="--tile:#fde6f1">
+          <span class="tile-emoji" aria-hidden="true">🏊</span><span class="tile-name">Swimming (Dryland)</span>
+          <span class="tile-count">9 drills</span></a>
+        <a class="sport-tile" href="/coach/lacrosse/" data-sport="lacrosse" style="--tile:#e0f5f7">
+          <span class="tile-emoji" aria-hidden="true">🥍</span><span class="tile-name">Lacrosse</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/pickleball/" data-sport="pickleball" style="--tile:#e6efff">
+          <span class="tile-emoji" aria-hidden="true">🥒</span><span class="tile-name">Pickleball</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/field-hockey/" data-sport="field-hockey" style="--tile:#ffece3">
+          <span class="tile-emoji" aria-hidden="true">🏑</span><span class="tile-name">Field Hockey</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/wrestling/" data-sport="wrestling" style="--tile:#e2f7ea">
+          <span class="tile-emoji" aria-hidden="true">🤼</span><span class="tile-name">Wrestling</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/gymnastics/" data-sport="gymnastics" style="--tile:#f1e8fd">
+          <span class="tile-emoji" aria-hidden="true">🤸</span><span class="tile-name">Gymnastics</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/cheerleading/" data-sport="cheerleading" style="--tile:#fde6f1">
+          <span class="tile-emoji" aria-hidden="true">📣</span><span class="tile-name">Cheerleading</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/martial-arts/" data-sport="martial-arts" style="--tile:#e0f5f7">
+          <span class="tile-emoji" aria-hidden="true">🥋</span><span class="tile-name">Martial Arts</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/rugby/" data-sport="rugby" style="--tile:#e6efff">
+          <span class="tile-emoji" aria-hidden="true">🏉</span><span class="tile-name">Rugby</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/badminton/" data-sport="badminton" style="--tile:#ffece3">
+          <span class="tile-emoji" aria-hidden="true">🏸</span><span class="tile-name">Badminton</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/table-tennis/" data-sport="table-tennis" style="--tile:#e2f7ea">
+          <span class="tile-emoji" aria-hidden="true">🏓</span><span class="tile-name">Table Tennis</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/cross-country/" data-sport="cross-country" style="--tile:#f1e8fd">
+          <span class="tile-emoji" aria-hidden="true">🌲</span><span class="tile-name">Cross Country</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/figure-skating/" data-sport="figure-skating" style="--tile:#fde6f1">
+          <span class="tile-emoji" aria-hidden="true">⛸️</span><span class="tile-name">Figure Skating (Off-Ice)</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/dance/" data-sport="dance" style="--tile:#e0f5f7">
+          <span class="tile-emoji" aria-hidden="true">💃</span><span class="tile-name">Dance</span>
+          <span class="tile-count">8 drills</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="/coach/">Find drills</a>
+        <a href="/coach/about/">About</a>
+        <a href="/coach/privacy/">Privacy</a>
+        <a href="/">MJ Workspace</a>
+      </nav>
+      <p><strong>Coach: At-Home Sports Drills</strong> — general training ideas for home practice. Adults should supervise young athletes, check that the space is safe, and stop any drill that causes pain. This isn't medical advice. Follow your coach's, league's, and doctor's guidance.</p>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/coach/data/drills.js"></script>
+  <script src="/coach/data/more-sports.js"></script>
+  <script src="/coach/js/app.js"></script>
+</body>
+</html>

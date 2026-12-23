@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rugby at-home drills · Coach: At-Home Sports Drills</title>
+  <meta name="description" content="At-home Rugby drills by age, with step-by-step instructions, safety notes, filters, and a 20-minute practice builder.">
+  <link rel="canonical" href="https://mjworkspace.com/coach/rugby/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Coach: At-Home Sports Drills">
+  <meta property="og:title" content="Rugby at-home drills · Coach: At-Home Sports Drills">
+  <meta property="og:description" content="At-home Rugby drills by age, with step-by-step instructions, safety notes, filters, and a 20-minute practice builder.">
+  <meta property="og:url" content="https://mjworkspace.com/coach/rugby/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Rugby at-home drills · Coach: At-Home Sports Drills">
+  <meta name="twitter:description" content="At-home Rugby drills by age, with step-by-step instructions, safety notes, filters, and a 20-minute practice builder.">
+  <link rel="icon" href="/coach/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/coach/css/styles.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"MJ Workspace","item":"https://mjworkspace.com/"},{"@type":"ListItem","position":2,"name":"Coach","item":"https://mjworkspace.com/coach/"},{"@type":"ListItem","position":3,"name":"Rugby","item":"https://mjworkspace.com/coach/rugby/"}]}</script>
+</head>
+<body data-page="sport" data-sport="rugby">
+  <div class="print-header" aria-hidden="true">Coach: At-Home Sports Drills · At-home drills</div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/coach/" aria-label="Coach: At-Home Sports Drills home">
+        <span class="brand-mark" aria-hidden="true">C</span>
+        <span class="brand-text">Coach: <strong>At-Home Sports Drills</strong></span>
+      </a>
+      <nav class="header-nav" aria-label="Main">
+        <a class="hub-link" href="/">MJ Workspace</a>
+        <a class="nav-btn" href="/coach/">Find drills</a>
+        <a class="nav-btn" id="favNavBtn" href="/coach/favorites/">
+          ★ Favorites <span class="fav-count" id="favCount">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+  <nav class="breadcrumbs wrap" aria-label="Breadcrumb"><ol><li><a href="/">MJ Workspace</a></li><li><a href="/coach/">Coach</a></li><li aria-current="page">Rugby</li></ol></nav>
+  <main id="main">
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="wrap hero-inner">
+        <p class="eyebrow">Rugby · home practice</p>
+        <h1 id="heroTitle">Rugby drills</h1>
+        <p class="lede">Practical rugby drills for home, matched to age, with steps, tips, and safety notes.</p>
+        <form class="search-card" id="searchForm" autocomplete="off" novalidate>
+          <div class="field field-sport">
+            <label for="sportInput">Sport</label>
+            <div class="combo" id="sportCombo">
+              <input id="sportInput" type="text" placeholder="e.g. Basketball, soccer, baseball…" role="combobox"
+                     aria-autocomplete="list" aria-expanded="false" aria-controls="sportList" spellcheck="false" value="Rugby">
+              <ul id="sportList" class="combo-list" role="listbox" aria-label="Sport suggestions" hidden></ul>
+            </div>
+          </div>
+          <div class="field field-age">
+            <label for="ageInput">Athlete's age</label>
+            <div class="age-row">
+              <input id="ageInput" type="number" min="3" max="99" inputmode="numeric" placeholder="Age">
+              <span class="or" aria-hidden="true">or</span>
+              <div class="age-groups" role="radiogroup" aria-label="Age group" id="ageGroups"><a class="age-chip" role="radio" aria-checked="false" data-group="5-7" href="/coach/rugby/5-7/">5-7</a><a class="age-chip" role="radio" aria-checked="false" data-group="8-10" href="/coach/rugby/8-10/">8-10</a><a class="age-chip" role="radio" aria-checked="false" data-group="11-13" href="/coach/rugby/11-13/">11-13</a><a class="age-chip" role="radio" aria-checked="false" data-group="14-18" href="/coach/rugby/14-18/">14-18</a><a class="age-chip" role="radio" aria-checked="false" data-group="adult" href="/coach/rugby/adult/">Adult</a></div>
+            </div>
+          </div>
+          <button class="btn btn-primary btn-go" type="submit">Show drills <span aria-hidden="true">→</span></button>
+          <p class="form-msg" id="formMsg" role="alert"></p>
+        </form>
+      </div>
+    </section>
+    <section class="wrap results" id="results" aria-labelledby="resultsTitle">
+      <div class="results-head">
+        <div>
+          <p class="eyebrow dark" id="resultsEyebrow">All ages</p>
+          <h2 id="resultsTitle" class="results-title"><span aria-hidden="true">🏉</span> Rugby drills</h2>
+          <p class="results-sub" id="resultsCount" aria-live="polite">8 drills you can do at home</p>
+        </div>
+        <div class="results-actions">
+          <button type="button" class="btn btn-accent" id="buildPracticeBtn">⚡ Build a 20-minute home practice</button>
+          <button type="button" class="btn btn-ghost" id="printAllBtn">🖨 Print drills</button>
+        </div>
+      </div>
+      <div class="notice" id="unknownNotice" hidden role="status"></div>
+      <div class="notice notice-safety" id="safetyNotice"><strong>Safety first</strong>Rugby at home: handling, passing, kicking, and footwork only — no tackling or contact at home. Learn tackle technique only with a coach and proper progressions.</div>
+      <p class="age-links"><a class="age-chip" href="/coach/rugby/5-7/">Ages 5–7</a><a class="age-chip" href="/coach/rugby/8-10/">Ages 8–10</a><a class="age-chip" href="/coach/rugby/11-13/">Ages 11–13</a><a class="age-chip" href="/coach/rugby/14-18/">Ages 14–18</a><a class="age-chip" href="/coach/rugby/adult/">Adult (19+)</a></p>
+      <form class="filters" id="filters" aria-label="Filter drills">
+        <div class="filter">
+          <label for="fAge">Age group</label>
+          <select id="fAge"><option value="all" selected>All ages</option><option value="5-7">Ages 5–7</option><option value="8-10">Ages 8–10</option><option value="11-13">Ages 11–13</option><option value="14-18">Ages 14–18</option><option value="adult">Adult (19+)</option></select>
+        </div>
+        <div class="filter">
+          <label for="fCategory">Skill</label>
+          <select id="fCategory"><option value="">All skills</option><option value="Handling">Handling</option><option value="Passing">Passing</option><option value="Kicking">Kicking</option><option value="Footwork">Footwork</option></select>
+        </div>
+        <div class="filter">
+          <label for="fEquip">Equipment</label>
+          <select id="fEquip">
+            <option value="">Any equipment</option>
+            <option value="none">No equipment</option>
+            <option value="household">Household items or less</option>
+            <option value="gear">Basic sports gear</option>
+          </select>
+        </div>
+        <div class="filter">
+          <label for="fSpace">Where</label>
+          <select id="fSpace">
+            <option value="">Indoor or outdoor</option>
+            <option value="indoor">Indoor</option>
+            <option value="outdoor">Outdoor (backyard / driveway)</option>
+          </select>
+        </div>
+        <div class="filter">
+          <label for="fDuration">Time</label>
+          <select id="fDuration">
+            <option value="">Any length</option>
+            <option value="short">5 min or less</option>
+            <option value="medium">6–8 min</option>
+            <option value="long">9+ min</option>
+          </select>
+        </div>
+        <button type="button" class="btn btn-link" id="resetFilters">Reset filters</button>
+      </form>
+      <section class="practice" id="practicePlan" hidden aria-labelledby="practiceTitle" tabindex="-1"></section>
+      <div class="drill-grid" id="drillGrid">
+        <article class="drill-card" id="card-rg-ball-wraps" data-id="rg-ball-wraps" style="--cat:#1d4ed8;--cat-bg:#e6efff" aria-labelledby="t-rg-ball-wraps">
+        <div class="drill-top"><div class="drill-tags">
+          
+          <span class="tag tag-cat">Handling</span><span class="tag tag-Beginner">Beginner</span></div>
+          <h3 class="drill-name" id="t-rg-ball-wraps"><a href="/coach/rugby/drills/ball-familiarity-wraps/">Ball Familiarity Wraps</a></h3>
+          <dl class="meta">
+            <div><dt>Ages</dt><dd>5+</dd></div>
+            <div><dt>Time</dt><dd>~4 min</dd></div>
+            <div><dt>Space</dt><dd>Indoor, Backyard, Driveway</dd></div>
+            <div><dt>Gear</dt><dd>Basic sports gear</dd></div>
+            <div class="full"><dt>Need</dt><dd>Rugby ball (or any ball)</dd></div>
+            <div class="full"><dt>Reps</dt><dd>10 each direction</dd></div>
+          </dl></div>
+        <details><summary>How to do it</summary><div class="drill-body">
+          <h4>Steps</h4><ol><li>Pass the ball around your waist, head, and knees.</li><li>Figure-8s through the legs.</li><li>Toss it up and catch it with hands out in front ('target hands').</li><li>Drop and catch before it bounces twice.</li></ol>
+          <h4>Coaching tips</h4><ul><li>Fingers spread, catch with hands not chest.</li></ul>
+          <h4>Common mistakes</h4><ul><li>Clutching the ball to your chest.</li></ul>
+          <div class="safety-box"><h4>Safety</h4><p style="margin:0">Clear space.</p></div>
+          <div class="progress-box"><h4>Level up</h4><p style="margin:0">Speed it up; eyes up.</p></div>
+        </div></details>
+        <div class="drill-actions">
+          <button type="button" class="btn btn-ghost btn-sm fav-btn" data-fav="rg-ball-wraps" aria-pressed="false" aria-label="Save Ball Familiarity Wraps to favorites">☆ Save</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-print="rg-ball-wraps" aria-label="Print Ball Familiarity Wraps">🖨 Print</button>
+          <a class="btn btn-ghost btn-sm" href="/coach/rugby/drills/ball-familiarity-wraps/">View drill</a>
+        </div></article>
+        <article class="drill-card" id="card-rg-wall-pass" data-id="rg-wall-pass" style="--cat:#9a3412;--cat-bg:#ffece3" aria-labelledby="t-rg-wall-pass">
+        <div class="drill-top"><div class="drill-tags">
+          
+          <span class="tag tag-cat">Passing</span><span class="tag tag-Beginner">Beginner</span></div>
+          <h3 class="drill-name" id="t-rg-wall-pass"><a href="/coach/rugby/drills/spin-and-pop-passes-off-a-wall/">Spin &amp; Pop Passes Off a Wall</a></h3>
+          <dl class="meta">
+            <div><dt>Ages</dt><dd>6+</dd></div>
+            <div><dt>Time</dt><dd>~6 min</dd></div>
+            <div><dt>Space</dt><dd>Driveway, Backyard</dd></div>
+            <div><dt>Gear</dt><dd>Basic sports gear</dd></div>
+            <div class="full"><dt>Need</dt><dd>Rugby ball, Wall</dd></div>
+            <div class="full"><dt>Reps</dt><dd>3 x 10 each side</dd></div>
+          </dl></div>
+        <details><summary>How to do it</summary><div class="drill-body">
+          <h4>Steps</h4><ol><li>Stand side-on to a wall 3–5 m away.</li><li>Hold the ball with both hands, fingers spread.</li><li>Swing across your body and push through with your hands, following through to the target ('point where you pass').</li><li>Pass both left and right; catch the rebound with target hands.</li></ol>
+          <h4>Coaching tips</h4><ul><li>Lateral passes go sideways or backward in a game — practice the motion.</li></ul>
+          <h4>Common mistakes</h4><ul><li>Only passing to your favorite side.</li></ul>
+          <div class="safety-box"><h4>Safety</h4><p style="margin:0">Solid wall away from windows.</p></div>
+          <div class="progress-box"><h4>Level up</h4><p style="margin:0">Spin passes (ages 11+) and longer distances.</p></div>
+        </div></details>
+        <div class="drill-actions">
+          <button type="button" class="btn btn-ghost btn-sm fav-btn" data-fav="rg-wall-pass" aria-pressed="false" aria-label="Save Spin &amp; Pop Passes Off a Wall to favorites">☆ Save</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-print="rg-wall-pass" aria-label="Print Spin &amp; Pop Passes Off a Wall">🖨 Print</button>
+          <a class="btn btn-ghost btn-sm" href="/coach/rugby/drills/spin-and-pop-passes-off-a-wall/">View drill</a>
+        </div></article>
+        <article class="drill-card" id="card-rg-catch-react" data-id="rg-catch-react" style="--cat:#1d4ed8;--cat-bg:#e6efff" aria-labelledby="t-rg-catch-react">
+        <div class="drill-top"><div class="drill-tags">
+          
+          <span class="tag tag-cat">Handling</span><span class="tag tag-Beginner">Beginner</span></div>
+          <h3 class="drill-name" id="t-rg-catch-react"><a href="/coach/rugby/drills/reaction-catches/">Reaction Catches</a></h3>
+          <dl class="meta">
+            <div><dt>Ages</dt><dd>5+</dd></div>
+            <div><dt>Time</dt><dd>~4 min</dd></div>
+            <div><dt>Space</dt><dd>Backyard, Indoor</dd></div>
+            <div><dt>Gear</dt><dd>Household items</dd></div>
+            <div class="full"><dt>Need</dt><dd>Tennis ball or rugby ball, Partner</dd></div>
+            <div class="full"><dt>Reps</dt><dd>20 catches</dd></div>
+          </dl></div>
+        <details><summary>How to do it</summary><div class="drill-body">
+          <h4>Steps</h4><ol><li>Stand facing away from a partner.</li><li>Partner calls 'turn' and tosses.</li><li>Turn, find the ball, and catch with hands out.</li><li>Use a tennis ball indoors.</li></ol>
+          <h4>Coaching tips</h4><ul><li>Hands up early.</li></ul>
+          <h4>Common mistakes</h4><ul><li>Reaching late.</li></ul>
+          <div class="safety-box"><h4>Safety</h4><p style="margin:0">Soft ball for young kids.</p></div>
+          <div class="progress-box"><h4>Level up</h4><p style="margin:0">Partner tosses lower and wider.</p></div>
+        </div></details>
+        <div class="drill-actions">
+          <button type="button" class="btn btn-ghost btn-sm fav-btn" data-fav="rg-catch-react" aria-pressed="false" aria-label="Save Reaction Catches to favorites">☆ Save</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-print="rg-catch-react" aria-label="Print Reaction Catches">🖨 Print</button>
+          <a class="btn btn-ghost btn-sm" href="/coach/rugby/drills/reaction-catches/">View drill</a>
+        </div></article>
+        <article class="drill-card" id="card-rg-run-pass" data-id="rg-run-pass" style="--cat:#9a3412;--cat-bg:#ffece3" aria-labelledby="t-rg-run-pass">
+        <div class="drill-top"><div class="drill-tags">
+          
+          <span class="tag tag-cat">Passing</span><span class="tag tag-Intermediate">Intermediate</span></div>
+          <h3 class="drill-name" id="t-rg-run-pass"><a href="/coach/rugby/drills/run-and-pass-lines/">Run-and-Pass Lines</a></h3>
+          <dl class="meta">
+            <div><dt>Ages</dt><dd>8+</dd></div>
+            <div><dt>Time</dt><dd>~6 min</dd></div>
+            <div><dt>Space</dt><dd>Backyard</dd></div>
+            <div><dt>Gear</dt><dd>Basic sports gear</dd></div>
+            <div class="full"><dt>Need</dt><dd>Rugby ball, Partner, Markers</dd></div>
+            <div class="full"><dt>Reps</dt><dd>8 lengths</dd></div>
+          </dl></div>
+        <details><summary>How to do it</summary><div class="drill-body">
+          <h4>Steps</h4><ol><li>Two players jog side by side about 3–5 m apart, the receiver slightly behind.</li><li>Carrier passes sideways/backward while running forward.</li><li>Receiver catches running onto the ball.</li><li>Switch roles each length.</li></ol>
+          <h4>Coaching tips</h4><ul><li>Run straight — don't drift toward your support.</li></ul>
+          <h4>Common mistakes</h4><ul><li>Forward passes; slowing down to pass.</li></ul>
+          <div class="safety-box"><h4>Safety</h4><p style="margin:0">Open lawn.</p></div>
+          <div class="progress-box"><h4>Level up</h4><p style="margin:0">Add a third player for a switch or loop.</p></div>
+        </div></details>
+        <div class="drill-actions">
+          <button type="button" class="btn btn-ghost btn-sm fav-btn" data-fav="rg-run-pass" aria-pressed="false" aria-label="Save Run-and-Pass Lines to favorites">☆ Save</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-print="rg-run-pass" aria-label="Print Run-and-Pass Lines">🖨 Print</button>
+          <a class="btn btn-ghost btn-sm" href="/coach/rugby/drills/run-and-pass-lines/">View drill</a>
+        </div></article>
+        <article class="drill-card" id="card-rg-grubber" data-id="rg-grubber" style="--cat:#166534;--cat-bg:#e2f7ea" aria-labelledby="t-rg-grubber">
+        <div class="drill-top"><div class="drill-tags">
+          
+          <span class="tag tag-cat">Kicking</span><span class="tag tag-Intermediate">Intermediate</span></div>
+          <h3 class="drill-name" id="t-rg-grubber"><a href="/coach/rugby/drills/grubber-and-punt-kicking/">Grubber &amp; Punt Kicking</a></h3>
+          <dl class="meta">
+            <div><dt>Ages</dt><dd>8+</dd></div>
+            <div><dt>Time</dt><dd>~8 min</dd></div>
+            <div><dt>Space</dt><dd>Backyard</dd></div>
+            <div><dt>Gear</dt><dd>Basic sports gear</dd></div>
+            <div class="full"><dt>Need</dt><dd>Rugby ball, Markers as targets</dd></div>
+            <div class="full"><dt>Reps</dt><dd>10 of each</dd></div>
+          </dl></div>
+        <details><summary>How to do it</summary><div class="drill-body">
+          <h4>Steps</h4><ol><li>Grubber: drop the ball point-down close to the ground and strike its top half so it rolls end over end to a target.</li><li>Punt: drop the ball onto your foot and kick through with your laces, toes pointed.</li><li>Aim at markers 10–20 m away.</li><li>Use both feet.</li></ol>
+          <h4>Coaching tips</h4><ul><li>Guide the drop — the drop decides the kick.</li></ul>
+          <h4>Common mistakes</h4><ul><li>Throwing the ball up before kicking.</li></ul>
+          <div class="safety-box"><h4>Safety</h4><p style="margin:0">Open space; nobody in the kicking line.</p></div>
+          <div class="progress-box"><h4>Level up</h4><p style="margin:0">Kick on the run.</p></div>
+        </div></details>
+        <div class="drill-actions">
+          <button type="button" class="btn btn-ghost btn-sm fav-btn" data-fav="rg-grubber" aria-pressed="false" aria-label="Save Grubber &amp; Punt Kicking to favorites">☆ Save</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-print="rg-grubber" aria-label="Print Grubber &amp; Punt Kicking">🖨 Print</button>
+          <a class="btn btn-ghost btn-sm" href="/coach/rugby/drills/grubber-and-punt-kicking/">View drill</a>
+        </div></article>
+        <article class="drill-card" id="card-rg-sidestep" data-id="rg-sidestep" style="--cat:#6d28d9;--cat-bg:#f1e8fd" aria-labelledby="t-rg-sidestep">
+        <div class="drill-top"><div class="drill-tags">
+          
+          <span class="tag tag-cat">Footwork</span><span class="tag tag-Beginner">Beginner</span></div>
+          <h3 class="drill-name" id="t-rg-sidestep"><a href="/coach/rugby/drills/side-step-footwork/">Side-Step Footwork</a></h3>
+          <dl class="meta">
+            <div><dt>Ages</dt><dd>6+</dd></div>
+            <div><dt>Time</dt><dd>~5 min</dd></div>
+            <div><dt>Space</dt><dd>Backyard</dd></div>
+            <div><dt>Gear</dt><dd>Household items</dd></div>
+            <div class="full"><dt>Need</dt><dd>Markers (socks/cones)</dd></div>
+            <div class="full"><dt>Reps</dt><dd>8 each direction</dd></div>
+          </dl></div>
+        <details><summary>How to do it</summary><div class="drill-body">
+          <h4>Steps</h4><ol><li>Jog toward a marker carrying the ball in two hands.</li><li>Plant hard on your right foot, step left, and accelerate past.</li><li>Repeat the other way.</li><li>Keep the ball in two hands for a passing option.</li></ol>
+          <h4>Coaching tips</h4><ul><li>Big plant step, then explode out.</li></ul>
+          <h4>Common mistakes</h4><ul><li>Slowing to a stop before the step.</li></ul>
+          <div class="safety-box"><h4>Safety</h4><p style="margin:0">Grass with good footing.</p></div>
+          <div class="progress-box"><h4>Level up</h4><p style="margin:0">Partner acts as a defender (no contact).</p></div>
+        </div></details>
+        <div class="drill-actions">
+          <button type="button" class="btn btn-ghost btn-sm fav-btn" data-fav="rg-sidestep" aria-pressed="false" aria-label="Save Side-Step Footwork to favorites">☆ Save</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-print="rg-sidestep" aria-label="Print Side-Step Footwork">🖨 Print</button>
+          <a class="btn btn-ghost btn-sm" href="/coach/rugby/drills/side-step-footwork/">View drill</a>
+        </div></article>
+        <article class="drill-card" id="card-rg-ladder" data-id="rg-ladder" style="--cat:#6d28d9;--cat-bg:#f1e8fd" aria-labelledby="t-rg-ladder">
+        <div class="drill-top"><div class="drill-tags">
+          
+          <span class="tag tag-cat">Footwork</span><span class="tag tag-Beginner">Beginner</span></div>
+          <h3 class="drill-name" id="t-rg-ladder"><a href="/coach/rugby/drills/tape-ladder-and-ball-carry/">Tape Ladder &amp; Ball Carry</a></h3>
+          <dl class="meta">
+            <div><dt>Ages</dt><dd>5+</dd></div>
+            <div><dt>Time</dt><dd>~5 min</dd></div>
+            <div><dt>Space</dt><dd>Indoor, Driveway</dd></div>
+            <div><dt>Gear</dt><dd>Household items</dd></div>
+            <div class="full"><dt>Need</dt><dd>Tape, Ball</dd></div>
+            <div class="full"><dt>Reps</dt><dd>2 passes per pattern</dd></div>
+          </dl></div>
+        <details><summary>How to do it</summary><div class="drill-body">
+          <h4>Steps</h4><ol><li>Tape an 8-box ladder.</li><li>One-foot-in and two-feet-in patterns while holding the ball in two hands.</li><li>Lateral in-in-out-out.</li><li>Finish with a burst.</li></ol>
+          <h4>Coaching tips</h4><ul><li>Ball held in front, ready to pass.</li></ul>
+          <h4>Common mistakes</h4><ul><li>Tucking the ball one-handed.</li></ul>
+          <div class="safety-box"><h4>Safety</h4><p style="margin:0">Non-slip surface.</p></div>
+          <div class="progress-box"><h4>Level up</h4><p style="margin:0">Pass to a target at the end of each run.</p></div>
+        </div></details>
+        <div class="drill-actions">
+          <button type="button" class="btn btn-ghost btn-sm fav-btn" data-fav="rg-ladder" aria-pressed="false" aria-label="Save Tape Ladder &amp; Ball Carry to favorites">☆ Save</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-print="rg-ladder" aria-label="Print Tape Ladder &amp; Ball Carry">🖨 Print</button>
+          <a class="btn btn-ghost btn-sm" href="/coach/rugby/drills/tape-ladder-and-ball-carry/">View drill</a>
+        </div></article>
+        <article class="drill-card" id="card-rg-fitness" data-id="rg-fitness" style="--cat:#6d28d9;--cat-bg:#f1e8fd" aria-labelledby="t-rg-fitness">
+        <div class="drill-top"><div class="drill-tags">
+          
+          <span class="tag tag-cat">Footwork</span><span class="tag tag-Advanced">Advanced</span></div>
+          <h3 class="drill-name" id="t-rg-fitness"><a href="/coach/rugby/drills/up-downs-and-shuttle-runs/">Up-Downs &amp; Shuttle Runs</a></h3>
+          <dl class="meta">
+            <div><dt>Ages</dt><dd>11+</dd></div>
+            <div><dt>Time</dt><dd>~6 min</dd></div>
+            <div><dt>Space</dt><dd>Backyard</dd></div>
+            <div><dt>Gear</dt><dd>Household items</dd></div>
+            <div class="full"><dt>Need</dt><dd>2 markers 10 m apart</dd></div>
+            <div class="full"><dt>Reps</dt><dd>4 shuttles</dd></div>
+          </dl></div>
+        <details><summary>How to do it</summary><div class="drill-body">
+          <h4>Steps</h4><ol><li>Sprint 10 m, touch the line, sprint back.</li><li>At each end, drop to your chest and pop up (up-down).</li><li>Repeat 3 times = 1 shuttle.</li><li>Rest 45 seconds.</li></ol>
+          <h4>Coaching tips</h4><ul><li>Get up fast — rugby is about returning to your feet.</li></ul>
+          <h4>Common mistakes</h4><ul><li>Rounding turns.</li></ul>
+          <div class="safety-box"><h4>Safety</h4><p style="margin:0">Grass; rest fully.</p></div>
+          <div class="progress-box"><h4>Level up</h4><p style="margin:0">Reduce rest.</p></div>
+        </div></details>
+        <div class="drill-actions">
+          <button type="button" class="btn btn-ghost btn-sm fav-btn" data-fav="rg-fitness" aria-pressed="false" aria-label="Save Up-Downs &amp; Shuttle Runs to favorites">☆ Save</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-print="rg-fitness" aria-label="Print Up-Downs &amp; Shuttle Runs">🖨 Print</button>
+          <a class="btn btn-ghost btn-sm" href="/coach/rugby/drills/up-downs-and-shuttle-runs/">View drill</a>
+        </div></article>
+      </div>
+      <p class="empty" id="emptyMsg" hidden>No drills match those filters. Try <button type="button" class="btn-link inline" id="emptyReset">resetting the filters</button>.</p>
+      <div class="related">
+        <h2 class="section-title">More sports</h2>
+        <nav class="sport-links" aria-label="Other sports"><a class="age-chip" href="/coach/basketball/">🏀 Basketball</a><a class="age-chip" href="/coach/baseball/">⚾ Baseball</a><a class="age-chip" href="/coach/softball/">🥎 Softball</a><a class="age-chip" href="/coach/soccer/">⚽ Soccer</a><a class="age-chip" href="/coach/football/">🏈 Football</a><a class="age-chip" href="/coach/tennis/">🎾 Tennis</a><a class="age-chip" href="/coach/volleyball/">🏐 Volleyball</a><a class="age-chip" href="/coach/hockey/">🏒 Hockey</a><a class="age-chip" href="/coach/golf/">⛳ Golf</a><a class="age-chip" href="/coach/track/">🏃 Track &amp; Running</a><a class="age-chip" href="/coach/swimming/">🏊 Swimming (Dryland)</a><a class="age-chip" href="/coach/lacrosse/">🥍 Lacrosse</a><a class="age-chip" href="/coach/pickleball/">🥒 Pickleball</a><a class="age-chip" href="/coach/field-hockey/">🏑 Field Hockey</a><a class="age-chip" href="/coach/wrestling/">🤼 Wrestling</a><a class="age-chip" href="/coach/gymnastics/">🤸 Gymnastics</a><a class="age-chip" href="/coach/cheerleading/">📣 Cheerleading</a><a class="age-chip" href="/coach/martial-arts/">🥋 Martial Arts</a><a class="age-chip" href="/coach/badminton/">🏸 Badminton</a><a class="age-chip" href="/coach/table-tennis/">🏓 Table Tennis</a><a class="age-chip" href="/coach/cross-country/">🌲 Cross Country</a><a class="age-chip" href="/coach/figure-skating/">⛸️ Figure Skating (Off-Ice)</a><a class="age-chip" href="/coach/dance/">💃 Dance</a></nav>
+      </div>
+    </section>
+    <section class="wrap tiles-section" id="tilesSection" aria-labelledby="tilesTitle">
+      <h2 id="tilesTitle" class="section-title">Pick a sport</h2>
+      <div class="sport-tiles" id="sportTiles">
+        <a class="sport-tile" href="/coach/basketball/" data-sport="basketball" style="--tile:#e6efff">
+          <span class="tile-emoji" aria-hidden="true">🏀</span><span class="tile-name">Basketball</span>
+          <span class="tile-count">10 drills</span></a>
+        <a class="sport-tile" href="/coach/baseball/" data-sport="baseball" style="--tile:#ffece3">
+          <span class="tile-emoji" aria-hidden="true">⚾</span><span class="tile-name">Baseball</span>
+          <span class="tile-count">9 drills</span></a>
+        <a class="sport-tile" href="/coach/softball/" data-sport="softball" style="--tile:#e2f7ea">
+          <span class="tile-emoji" aria-hidden="true">🥎</span><span class="tile-name">Softball</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/soccer/" data-sport="soccer" style="--tile:#f1e8fd">
+          <span class="tile-emoji" aria-hidden="true">⚽</span><span class="tile-name">Soccer</span>
+          <span class="tile-count">9 drills</span></a>
+        <a class="sport-tile" href="/coach/football/" data-sport="football" style="--tile:#fde6f1">
+          <span class="tile-emoji" aria-hidden="true">🏈</span><span class="tile-name">Football</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/tennis/" data-sport="tennis" style="--tile:#e0f5f7">
+          <span class="tile-emoji" aria-hidden="true">🎾</span><span class="tile-name">Tennis</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/volleyball/" data-sport="volleyball" style="--tile:#e6efff">
+          <span class="tile-emoji" aria-hidden="true">🏐</span><span class="tile-name">Volleyball</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/hockey/" data-sport="hockey" style="--tile:#ffece3">
+          <span class="tile-emoji" aria-hidden="true">🏒</span><span class="tile-name">Hockey</span>
+          <span class="tile-count">9 drills</span></a>
+        <a class="sport-tile" href="/coach/golf/" data-sport="golf" style="--tile:#e2f7ea">
+          <span class="tile-emoji" aria-hidden="true">⛳</span><span class="tile-name">Golf</span>
+          <span class="tile-count">9 drills</span></a>
+        <a class="sport-tile" href="/coach/track/" data-sport="track" style="--tile:#f1e8fd">
+          <span class="tile-emoji" aria-hidden="true">🏃</span><span class="tile-name">Track &amp; Running</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/swimming/" data-sport="swimming" style="--tile:#fde6f1">
+          <span class="tile-emoji" aria-hidden="true">🏊</span><span class="tile-name">Swimming (Dryland)</span>
+          <span class="tile-count">9 drills</span></a>
+        <a class="sport-tile" href="/coach/lacrosse/" data-sport="lacrosse" style="--tile:#e0f5f7">
+          <span class="tile-emoji" aria-hidden="true">🥍</span><span class="tile-name">Lacrosse</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/pickleball/" data-sport="pickleball" style="--tile:#e6efff">
+          <span class="tile-emoji" aria-hidden="true">🥒</span><span class="tile-name">Pickleball</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/field-hockey/" data-sport="field-hockey" style="--tile:#ffece3">
+          <span class="tile-emoji" aria-hidden="true">🏑</span><span class="tile-name">Field Hockey</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/wrestling/" data-sport="wrestling" style="--tile:#e2f7ea">
+          <span class="tile-emoji" aria-hidden="true">🤼</span><span class="tile-name">Wrestling</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/gymnastics/" data-sport="gymnastics" style="--tile:#f1e8fd">
+          <span class="tile-emoji" aria-hidden="true">🤸</span><span class="tile-name">Gymnastics</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/cheerleading/" data-sport="cheerleading" style="--tile:#fde6f1">
+          <span class="tile-emoji" aria-hidden="true">📣</span><span class="tile-name">Cheerleading</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/martial-arts/" data-sport="martial-arts" style="--tile:#e0f5f7">
+          <span class="tile-emoji" aria-hidden="true">🥋</span><span class="tile-name">Martial Arts</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/rugby/" data-sport="rugby" style="--tile:#e6efff">
+          <span class="tile-emoji" aria-hidden="true">🏉</span><span class="tile-name">Rugby</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/badminton/" data-sport="badminton" style="--tile:#ffece3">
+          <span class="tile-emoji" aria-hidden="true">🏸</span><span class="tile-name">Badminton</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/table-tennis/" data-sport="table-tennis" style="--tile:#e2f7ea">
+          <span class="tile-emoji" aria-hidden="true">🏓</span><span class="tile-name">Table Tennis</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/cross-country/" data-sport="cross-country" style="--tile:#f1e8fd">
+          <span class="tile-emoji" aria-hidden="true">🌲</span><span class="tile-name">Cross Country</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/figure-skating/" data-sport="figure-skating" style="--tile:#fde6f1">
+          <span class="tile-emoji" aria-hidden="true">⛸️</span><span class="tile-name">Figure Skating (Off-Ice)</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/dance/" data-sport="dance" style="--tile:#e0f5f7">
+          <span class="tile-emoji" aria-hidden="true">💃</span><span class="tile-name">Dance</span>
+          <span class="tile-count">8 drills</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="/coach/">Find drills</a>
+        <a href="/coach/about/">About</a>
+        <a href="/coach/privacy/">Privacy</a>
+        <a href="/">MJ Workspace</a>
+      </nav>
+      <p><strong>Coach: At-Home Sports Drills</strong> — general training ideas for home practice. Adults should supervise young athletes, check that the space is safe, and stop any drill that causes pain. This isn't medical advice. Follow your coach's, league's, and doctor's guidance.</p>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/coach/data/drills.js"></script>
+  <script src="/coach/data/more-sports.js"></script>
+  <script src="/coach/js/app.js"></script>
+</body>
+</html>
