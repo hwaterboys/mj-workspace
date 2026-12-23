@@ -60,12 +60,12 @@
       "summary": "Clear, practical information about dating."
     },
     {
-      "name": "Subscription Hike Tracker",
+      "name": "SubScope",
       "slug": "subscriptionhiketracker",
       "icon": "icons/subscriptionhiketracker.svg",
       "status": "preview",
       "externalUrl": null,
-      "summary": "Track subscription price increases before they add up."
+      "summary": "Subscription price hikes, TradeOff prescription costs, and labeled sample deals."
     },
     {
       "name": "Authentically You",

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>SubScope — Spotify changes</title>
+  <subtitle>Subscription price hikes, new paywalls and features moved to premium. Every entry is sourced.</subtitle>
+  <id>https://mjworkspace.com/subscriptionhiketracker/subscriptions/spotify/feed.xml</id>
+  <link rel="self" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/spotify/feed.xml"/>
+  <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/spotify"/>
+  <updated>2026-01-15T00:00:00.000Z</updated>
+  <author><name>SubScope</name></author>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/spotify#spotify-2026-01-hike</id>
+    <category term="subscriptions"/>
+    <title>Spotify: Third US increase since 2023 (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/spotify#spotify-2026-01-hike"/>
+    <link rel="related" href="https://www.theverge.com/news/862465/spotify-premium-us-price-increase-2026"/>
+    <published>2026-01-15T00:00:00Z</published>
+    <updated>2026-01-15T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Premium Individual: $11.99/mo → &lt;b&gt;$12.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium Student: $5.99/mo → &lt;b&gt;$6.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium Duo: $16.99/mo → &lt;b&gt;$18.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium Family: $19.99/mo → &lt;b&gt;$21.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Applies from each subscriber's billing date starting February 2026.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.theverge.com/news/862465/spotify-premium-us-price-increase-2026&quot;&gt;The Verge&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/spotify#spotify-2024-06-hike</id>
+    <category term="subscriptions"/>
+    <title>Spotify: Second US increase in under a year (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/spotify#spotify-2024-06-hike"/>
+    <link rel="related" href="https://newsroom.spotify.com/2024-06-03/adjusting-spotify-premium-prices-in-the-us/"/>
+    <published>2024-06-03T00:00:00Z</published>
+    <updated>2024-06-03T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Premium Individual: $10.99/mo → &lt;b&gt;$11.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium Duo: $14.99/mo → &lt;b&gt;$16.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium Family: $16.99/mo → &lt;b&gt;$19.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium Student: $5.99/mo → &lt;b&gt;$5.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;New prices applied to new subscribers immediately and to existing subscribers from their July billing date. Student unchanged.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://newsroom.spotify.com/2024-06-03/adjusting-spotify-premium-prices-in-the-us/&quot;&gt;Spotify Newsroom&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/spotify#spotify-2023-07-hike</id>
+    <category term="subscriptions"/>
+    <title>Spotify: First US Premium price increase since 2011 (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/spotify#spotify-2023-07-hike"/>
+    <link rel="related" href="https://www.theverge.com/2023/7/24/23805364/spotify-us-price-increase-10-99-a-month-9-99-month-twelve-years"/>
+    <published>2023-07-24T00:00:00Z</published>
+    <updated>2023-07-24T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Premium Individual: $9.99/mo → &lt;b&gt;$10.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium Duo: $12.99/mo → &lt;b&gt;$14.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium Family: $15.99/mo → &lt;b&gt;$16.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium Student: $4.99/mo → &lt;b&gt;$5.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Existing subscribers got a one-month grace period before the new price applied.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.theverge.com/2023/7/24/23805364/spotify-us-price-increase-10-99-a-month-9-99-month-twelve-years&quot;&gt;The Verge&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/spotify#spotify-2021-04-family</id>
+    <category term="subscriptions"/>
+    <title>Spotify: Family plan up $1 (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/spotify#spotify-2021-04-family"/>
+    <link rel="related" href="https://www.theverge.com/2021/4/26/22403813/spotify-price-increase-subscriptions-2021"/>
+    <published>2021-04-26T00:00:00Z</published>
+    <updated>2021-04-26T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Premium Family: $14.99/mo → &lt;b&gt;$15.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium Individual: $9.99/mo → &lt;b&gt;$9.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Only the US Family plan rose; Individual stayed at $9.99. Existing subscribers got a grace period.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.theverge.com/2021/4/26/22403813/spotify-price-increase-subscriptions-2021&quot;&gt;The Verge&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

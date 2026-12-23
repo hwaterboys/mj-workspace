@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>SubScope — Sam's Club changes</title>
+  <subtitle>Subscription price hikes, new paywalls and features moved to premium. Every entry is sourced.</subtitle>
+  <id>https://mjworkspace.com/subscriptionhiketracker/memberships/sams-club/feed.xml</id>
+  <link rel="self" href="https://mjworkspace.com/subscriptionhiketracker/memberships/sams-club/feed.xml"/>
+  <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/memberships/sams-club"/>
+  <updated>2022-08-31T00:00:00.000Z</updated>
+  <author><name>SubScope</name></author>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/sams-club#sams-club-2022-fee</id>
+    <category term="memberships"/>
+    <title>Sam's Club: First Club increase in nine years; first-ever Plus increase (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/memberships/sams-club#sams-club-2022-fee"/>
+    <link rel="related" href="https://www.reuters.com/business/retail-consumer/walmart-sams-club-hike-membership-fees-first-time-years-2022-08-31/"/>
+    <published>2022-08-31T00:00:00Z</published>
+    <updated>2022-08-31T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Club: $45/yr → &lt;b&gt;$50/yr&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Plus: $100/yr → &lt;b&gt;$110/yr&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Sam's Club gave renewing members the increase back as Sam's Cash ($5 Club, $10 Plus) for that first renewal.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.reuters.com/business/retail-consumer/walmart-sams-club-hike-membership-fees-first-time-years-2022-08-31/&quot;&gt;Reuters&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/sams-club#sams-club-2013-fee</id>
+    <category term="memberships"/>
+    <title>Sam's Club: Club membership up $5 (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/memberships/sams-club#sams-club-2013-fee"/>
+    <link rel="related" href="https://corporate.walmart.com/news/2013/05/16/walmart-reports-a-4-6-percent-increase-for-q1-eps-of-1-14-u-s-businesses-forecast-positive-comp-sales-for-q2"/>
+    <published>2013-05-16T00:00:00Z</published>
+    <updated>2013-05-16T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Club: $40/yr → &lt;b&gt;$45/yr&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Plus: $100/yr → &lt;b&gt;$100/yr&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Advantage (Club) rose from $40 to $45 and Business from $35 to $45; Plus was unchanged.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://corporate.walmart.com/news/2013/05/16/walmart-reports-a-4-6-percent-increase-for-q1-eps-of-1-14-u-s-businesses-forecast-positive-comp-sales-for-q2&quot;&gt;Walmart&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

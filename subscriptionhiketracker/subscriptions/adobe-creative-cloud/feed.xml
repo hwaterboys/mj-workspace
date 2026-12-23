@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>SubScope — Adobe Creative Cloud changes</title>
+  <subtitle>Subscription price hikes, new paywalls and features moved to premium. Every entry is sourced.</subtitle>
+  <id>https://mjworkspace.com/subscriptionhiketracker/subscriptions/adobe-creative-cloud/feed.xml</id>
+  <link rel="self" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/adobe-creative-cloud/feed.xml"/>
+  <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/adobe-creative-cloud"/>
+  <updated>2025-05-20T00:00:00.000Z</updated>
+  <author><name>SubScope</name></author>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/adobe-creative-cloud#adobe-cc-2025-06-pro</id>
+    <category term="subscriptions"/>
+    <title>Adobe Creative Cloud: All Apps renamed Creative Cloud Pro, with a higher price (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/adobe-creative-cloud#adobe-cc-2025-06-pro"/>
+    <link rel="related" href="https://www.theverge.com/news/670241/adobe-ai-creative-cloud-all-apps-pro-increase"/>
+    <published>2025-05-20T00:00:00Z</published>
+    <updated>2025-05-20T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;All Apps → Creative Cloud Pro (annual, billed monthly): $59.99/mo → &lt;b&gt;$69.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;All Apps → Creative Cloud Pro (month to month): $89.99/mo → &lt;b&gt;$104.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Students &amp;amp; teachers: $34.99/mo → &lt;b&gt;$39.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;US, Canada and Mexico. Existing All Apps members were moved to the pricier Pro plan by default at renewal; a cheaper Creative Cloud Standard plan cuts generative credits to 25/month.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.theverge.com/news/670241/adobe-ai-creative-cloud-all-apps-pro-increase&quot;&gt;The Verge&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>SubScope — Planet Fitness changes</title>
+  <subtitle>Subscription price hikes, new paywalls and features moved to premium. Every entry is sourced.</subtitle>
+  <id>https://mjworkspace.com/subscriptionhiketracker/memberships/planet-fitness/feed.xml</id>
+  <link rel="self" href="https://mjworkspace.com/subscriptionhiketracker/memberships/planet-fitness/feed.xml"/>
+  <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/memberships/planet-fitness"/>
+  <updated>2024-05-09T00:00:00.000Z</updated>
+  <author><name>SubScope</name></author>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/planet-fitness#planet-fitness-2024-classic</id>
+    <category term="memberships"/>
+    <title>Planet Fitness: Classic membership up 50% for new members, the first increase since 1998 (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/memberships/planet-fitness#planet-fitness-2024-classic"/>
+    <link rel="related" href="https://www.cnbc.com/2024/05/09/planet-fitness-raises-prices-even-as-customers-grow-cost-conscious.html"/>
+    <published>2024-05-09T00:00:00Z</published>
+    <updated>2024-05-09T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Classic (new members): $10/mo → &lt;b&gt;$15/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Black Card: $24.99/mo → &lt;b&gt;$24.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Existing Classic members keep $10/mo. Black Card stayed at $24.99 nationally; Planet Fitness tested $27.99 and $29.99 in select markets.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.cnbc.com/2024/05/09/planet-fitness-raises-prices-even-as-customers-grow-cost-conscious.html&quot;&gt;CNBC&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

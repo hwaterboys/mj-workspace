@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>SubScope — X (Twitter) changes</title>
+  <subtitle>Subscription price hikes, new paywalls and features moved to premium. Every entry is sourced.</subtitle>
+  <id>https://mjworkspace.com/subscriptionhiketracker/subscriptions/x-twitter/feed.xml</id>
+  <link rel="self" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/x-twitter/feed.xml"/>
+  <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/x-twitter"/>
+  <updated>2023-03-20T00:00:00.000Z</updated>
+  <author><name>SubScope</name></author>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/x-twitter#x-2023-03-sms-2fa</id>
+    <category term="subscriptions"/>
+    <title>X (Twitter): SMS two-factor authentication limited to paid Blue subscribers (Moved to premium)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/x-twitter#x-2023-03-sms-2fa"/>
+    <link rel="related" href="https://www.theverge.com/2023/3/19/23647399/switch-away-twitter-sms-2fa-reminder"/>
+    <published>2023-03-20T00:00:00Z</published>
+    <updated>2023-03-20T00:00:00Z</updated>
+    <category term="moved_to_premium" label="Moved to premium"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;SMS 2FA: Free → &lt;b&gt;Twitter Blue ($8/mo)&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Non-subscribers still using text-message 2FA had it switched off unless they moved to an authenticator app or security key, which stayed free.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.theverge.com/2023/3/19/23647399/switch-away-twitter-sms-2fa-reminder&quot;&gt;The Verge&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

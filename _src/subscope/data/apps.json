@@ -1,0 +1,205 @@
+[
+  {
+    "slug": "netflix",
+    "name": "Netflix",
+    "category": "Streaming video",
+    "website": "https://www.netflix.com",
+    "section": "subscriptions"
+  },
+  {
+    "slug": "spotify",
+    "name": "Spotify",
+    "category": "Music & audio",
+    "website": "https://www.spotify.com",
+    "section": "subscriptions"
+  },
+  {
+    "slug": "disney-plus",
+    "name": "Disney+",
+    "category": "Streaming video",
+    "website": "https://www.disneyplus.com",
+    "section": "subscriptions"
+  },
+  {
+    "slug": "prime-video",
+    "name": "Amazon Prime Video",
+    "category": "Streaming video",
+    "website": "https://www.primevideo.com",
+    "section": "subscriptions"
+  },
+  {
+    "slug": "youtube-premium",
+    "name": "YouTube Premium",
+    "category": "Streaming video",
+    "website": "https://www.youtube.com/premium",
+    "section": "subscriptions"
+  },
+  {
+    "slug": "hbo-max",
+    "name": "HBO Max",
+    "category": "Streaming video",
+    "website": "https://www.hbomax.com",
+    "section": "subscriptions"
+  },
+  {
+    "slug": "peacock",
+    "name": "Peacock",
+    "category": "Streaming video",
+    "website": "https://www.peacocktv.com",
+    "section": "subscriptions"
+  },
+  {
+    "slug": "apple-tv",
+    "name": "Apple TV+",
+    "category": "Streaming video",
+    "website": "https://tv.apple.com",
+    "section": "subscriptions"
+  },
+  {
+    "slug": "microsoft-365",
+    "name": "Microsoft 365",
+    "category": "Productivity",
+    "website": "https://www.microsoft.com/microsoft-365",
+    "section": "subscriptions"
+  },
+  {
+    "slug": "xbox-game-pass",
+    "name": "Xbox Game Pass",
+    "category": "Gaming",
+    "website": "https://www.xbox.com/xbox-game-pass",
+    "section": "subscriptions"
+  },
+  {
+    "slug": "x-twitter",
+    "name": "X (Twitter)",
+    "category": "Social",
+    "website": "https://x.com",
+    "section": "subscriptions"
+  },
+  {
+    "slug": "evernote",
+    "name": "Evernote",
+    "category": "Productivity",
+    "website": "https://evernote.com",
+    "section": "subscriptions"
+  },
+  {
+    "slug": "adobe-creative-cloud",
+    "name": "Adobe Creative Cloud",
+    "category": "Creative tools",
+    "website": "https://www.adobe.com/creativecloud.html",
+    "section": "subscriptions"
+  },
+  {
+    "slug": "costco",
+    "name": "Costco",
+    "category": "Warehouse clubs",
+    "website": "https://www.costco.com",
+    "section": "memberships"
+  },
+  {
+    "slug": "sams-club",
+    "name": "Sam's Club",
+    "category": "Warehouse clubs",
+    "website": "https://www.samsclub.com",
+    "section": "memberships"
+  },
+  {
+    "slug": "bjs",
+    "name": "BJ's Wholesale Club",
+    "category": "Warehouse clubs",
+    "website": "https://www.bjs.com",
+    "section": "memberships"
+  },
+  {
+    "slug": "amazon-prime",
+    "name": "Amazon Prime",
+    "category": "Retail memberships",
+    "website": "https://www.amazon.com/prime",
+    "section": "memberships"
+  },
+  {
+    "slug": "planet-fitness",
+    "name": "Planet Fitness",
+    "category": "Gyms",
+    "website": "https://www.planetfitness.com",
+    "section": "memberships"
+  },
+  {
+    "slug": "hulu",
+    "name": "Hulu",
+    "category": "Streaming video",
+    "website": "https://www.hulu.com",
+    "section": "subscriptions"
+  },
+  {
+    "slug": "hulu-live-tv",
+    "name": "Hulu + Live TV",
+    "category": "Live TV streaming",
+    "website": "https://www.hulu.com/live-tv",
+    "section": "subscriptions"
+  },
+  {
+    "slug": "paramount-plus",
+    "name": "Paramount+",
+    "category": "Streaming video",
+    "website": "https://www.paramountplus.com",
+    "section": "subscriptions"
+  },
+  {
+    "slug": "youtube-tv",
+    "name": "YouTube TV",
+    "category": "Live TV streaming",
+    "website": "https://tv.youtube.com",
+    "section": "subscriptions"
+  },
+  {
+    "slug": "apple-music",
+    "name": "Apple Music",
+    "category": "Music & audio",
+    "website": "https://www.apple.com/apple-music/",
+    "section": "subscriptions"
+  },
+  {
+    "slug": "apple-one",
+    "name": "Apple One",
+    "category": "Bundles",
+    "website": "https://www.apple.com/apple-one/",
+    "section": "subscriptions"
+  },
+  {
+    "slug": "playstation-plus",
+    "name": "PlayStation Plus",
+    "category": "Gaming",
+    "website": "https://www.playstation.com/ps-plus/",
+    "section": "subscriptions"
+  },
+  {
+    "slug": "siriusxm",
+    "name": "SiriusXM",
+    "category": "Music & audio",
+    "website": "https://www.siriusxm.com",
+    "section": "subscriptions"
+  },
+  {
+    "slug": "peloton",
+    "name": "Peloton",
+    "category": "Fitness apps",
+    "website": "https://www.onepeloton.com",
+    "section": "subscriptions"
+  },
+  {
+    "slug": "disney-world-pass",
+    "name": "Walt Disney World Annual Pass",
+    "category": "Theme parks",
+    "website": "https://disneyworld.disney.go.com/passes/",
+    "section": "memberships"
+  },
+  {
+    "slug": "national-parks-pass",
+    "name": "America the Beautiful Pass (National Parks)",
+    "category": "Parks & recreation",
+    "website": "https://www.nps.gov/planyourvisit/passes.htm",
+    "section": "memberships"
+  }
+]

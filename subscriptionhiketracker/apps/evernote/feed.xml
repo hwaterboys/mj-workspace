@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>SubScope — Evernote changes</title>
+  <subtitle>Subscription price hikes, new paywalls and features moved to premium. Every entry is sourced.</subtitle>
+  <id>https://mjworkspace.com/subscriptionhiketracker/subscriptions/evernote/feed.xml</id>
+  <link rel="self" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/evernote/feed.xml"/>
+  <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/evernote"/>
+  <updated>2023-11-29T00:00:00.000Z</updated>
+  <author><name>SubScope</name></author>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/evernote#evernote-2023-12-free-limits</id>
+    <category term="subscriptions"/>
+    <title>Evernote: Free plan capped at 50 notes and 1 notebook (New paywall)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/evernote#evernote-2023-12-free-limits"/>
+    <link rel="related" href="https://evernote.com/blog/evernote-free-note-limits"/>
+    <published>2023-11-29T00:00:00Z</published>
+    <updated>2023-11-29T00:00:00Z</updated>
+    <category term="new_paywall" label="New paywall"/>
+    <content type="html">&lt;p&gt;New and existing Free users can hold at most fifty notes and one notebook. Users over the limit can still view, edit, export and delete but must subscribe or trim down to add more.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://evernote.com/blog/evernote-free-note-limits&quot;&gt;Evernote blog&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>
