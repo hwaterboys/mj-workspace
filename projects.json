@@ -47,9 +47,9 @@
       "name": "Your History",
       "slug": "yourhistory",
       "icon": "icons/yourhistory.svg",
-      "status": "preview",
+      "status": "live",
       "externalUrl": null,
-      "summary": "A place to gather stories, dates, and family history."
+      "summary": "Enter your birth year or birthdate to see the history of every year you’ve lived."
     },
     {
       "name": "Dating Information Website",
