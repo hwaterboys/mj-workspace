@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 800 500" role="img" aria-label="Smart Display sample illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a2233"/>
+      <stop offset="100%" stop-color="#35507a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="700" cy="-20" r="220" fill="#9ad0e8" opacity="0.18"/>
+  <circle cx="40" cy="480" r="160" fill="#9ad0e8" opacity="0.12"/>
+  
+  <rect x="250" y="120" width="300" height="280" rx="28" fill="rgba(255,255,255,0.14)"/>
+  <rect x="270" y="150" width="260" height="200" rx="8" fill="rgba(255,255,255,0.08)"/>
+  <circle cx="400" cy="375" r="10" fill="rgba(255,255,255,0.3)"/>
+
+  <text x="48" y="70" fill="#e7f5fb" font-family="Georgia, 'Times New Roman', serif" font-size="18" letter-spacing="4" opacity="0.85">SAMPLE DEAL</text>
+  <text x="48" y="430" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="600">Smart Display</text>
+  <text x="48" y="468" fill="#e7f5fb" font-family="system-ui, sans-serif" font-size="20" opacity="0.9">10-inch</text>
+</svg>

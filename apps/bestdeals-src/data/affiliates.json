@@ -1,0 +1,73 @@
+{
+  "utm": {
+    "source": "bestdeals",
+    "medium": "affiliate"
+  },
+  "stores": {
+    "amazon": {
+      "enabled": true,
+      "tagParam": "tag",
+      "tag": ""
+    },
+    "walmart": {
+      "enabled": true,
+      "tagParam": "wmlspartner",
+      "tag": ""
+    },
+    "expedia": {
+      "enabled": true,
+      "tagParam": "affcid",
+      "tag": ""
+    },
+    "target": {
+      "enabled": true,
+      "tagParam": "afid",
+      "tag": ""
+    },
+    "bestbuy": {
+      "enabled": true,
+      "tagParam": "ref",
+      "tag": ""
+    },
+    "costco": {
+      "enabled": true,
+      "tagParam": "irclickid",
+      "tag": ""
+    },
+    "wayfair": {
+      "enabled": true,
+      "tagParam": "refid",
+      "tag": ""
+    },
+    "homedepot": {
+      "enabled": true,
+      "tagParam": "cm_mmc",
+      "tag": ""
+    },
+    "doordash": {
+      "enabled": true,
+      "tagParam": "af_siteid",
+      "tag": ""
+    },
+    "rakuten": {
+      "enabled": true,
+      "tagParam": "ranMID",
+      "tag": ""
+    },
+    "groupon": {
+      "enabled": true,
+      "tagParam": "utm_campaign",
+      "tag": ""
+    },
+    "raise": {
+      "enabled": true,
+      "tagParam": "irclickid",
+      "tag": ""
+    },
+    "marriott": {
+      "enabled": true,
+      "tagParam": "aff",
+      "tag": ""
+    }
+  }
+}
