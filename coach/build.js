@@ -635,7 +635,8 @@ function writeSitemap(coachUrls) {
     "/yourhistory/",
     "/datinginfo/",
     "/subscriptionhiketracker/",
-    "/authenticallyyou/"
+    "/authenticallyyou/",
+    "/betweenthelies/"
   ];
   const urls = hub
     .map((loc) => `  <url><loc>${SITE}${loc}</loc><lastmod>${TODAY}</lastmod></url>`)
