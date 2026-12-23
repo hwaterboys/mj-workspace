@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" role="img" aria-label="Advocate Consulting">
+  <rect width="72" height="72" rx="18" fill="#243656"/>
+  <rect x="18" y="28" width="36" height="24" rx="4" fill="#e8eef8"/>
+  <path d="M28 28v-4a8 8 0 0 1 16 0v4" fill="none" stroke="#e8eef8" stroke-width="3"/>
+  <path d="M18 38h36" stroke="#243656" stroke-width="3"/>
+  <rect x="32" y="36" width="8" height="6" rx="1" fill="#f0c36a"/>
+</svg>

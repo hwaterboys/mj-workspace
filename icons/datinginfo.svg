@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" role="img" aria-label="Dating Information Website">
+  <rect width="72" height="72" rx="18" fill="#8d3a5b"/>
+  <circle cx="28" cy="28" r="7" fill="#fde8ef"/>
+  <circle cx="46" cy="28" r="7" fill="#fde8ef"/>
+  <path d="M16 52c2-9 7-13 12-13s10 4 12 13" fill="none" stroke="#fde8ef" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M34 52c2-9 7-13 12-13s10 4 12 13" fill="none" stroke="#fde8ef" stroke-width="3.2" stroke-linecap="round"/>
+</svg>

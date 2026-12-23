@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /authenticallyyou
+Disallow: /authenticallyyou/api/
+Disallow: /authenticallyyou/account
+Disallow: /authenticallyyou/forgot-password
+Disallow: /authenticallyyou/reset-password
+Disallow: /authenticallyyou/dev/
+Disallow: /authenticallyyou/profile
+Disallow: /authenticallyyou/__og
+
+Sitemap: https://mjworkspace.com/authenticallyyou/sitemap.xml

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found · MJ Workspace</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/placeholder.css">
+  <script>
+    (function () {
+      var PROJECTS = {
+        "5mealplanner": true,
+        coach: true,
+        travel: true,
+        bestdeals: true,
+        cars: true,
+        yourhistory: true,
+        datinginfo: true,
+        subscriptionhiketracker: true,
+        authenticallyyou: true
+      };
+
+      var path = window.location.pathname || "/";
+      var search = window.location.search || "";
+      var hash = window.location.hash || "";
+      var parts = path.split("/");
+      var slug = parts[1] || "";
+      var lower = slug.toLowerCase();
+
+      function looksLikeAsset(requestPath) {
+        var trimmed = requestPath.replace(/\/+$/, "");
+        var base = trimmed.split("/").pop() || "";
+        return base.indexOf(".") !== -1;
+      }
+
+      if (PROJECTS[lower] && slug !== lower) {
+        parts[1] = lower;
+        var next = parts.join("/") || "/";
+        if (!next) next = "/";
+        if (parts.length === 2 || (parts.length === 3 && parts[2] === "")) {
+          next = "/" + lower + "/";
+        }
+        window.location.replace(next + search + hash);
+        return;
+      }
+
+      if (PROJECTS[slug] && path === "/" + slug) {
+        window.location.replace("/" + slug + "/" + search + hash);
+        return;
+      }
+
+      if (lower === "authenticallyyou" && !looksLikeAsset(path)) {
+        document.documentElement.setAttribute("data-spa-fallback", "1");
+        fetch("/authenticallyyou/__spa.html", { credentials: "same-origin" })
+          .then(function (res) {
+            if (!res.ok) throw new Error("SPA shell missing");
+            return res.text();
+          })
+          .then(function (html) {
+            document.open();
+            document.write(html);
+            document.close();
+          })
+          .catch(function () {
+            document.documentElement.removeAttribute("data-spa-fallback");
+          });
+      }
+    })();
+  </script>
+  <style>
+    html[data-spa-fallback] body { visibility: hidden; }
+  </style>
+</head>
+<body class="placeholder-body">
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/">
+        <img src="/favicon.svg" alt="" width="36" height="36">
+        <span>MJ Workspace</span>
+      </a>
+      <a class="back-link" href="/">Back to workspace</a>
+    </div>
+  </header>
+  <main class="placeholder-main wrap">
+    <p class="eyebrow">MJ Workspace</p>
+    <h1>Page not found</h1>
+    <p class="lede">That address is not a project in this workspace.</p>
+    <a class="button" href="/">Back to workspace</a>
+  </main>
+</body>
+</html>

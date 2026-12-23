@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" role="img" aria-label="Cars Website">
+  <rect width="72" height="72" rx="18" fill="#2f3a44"/>
+  <path d="M16 42l6-12h28l6 12v8H16v-8z" fill="#e8eef2"/>
+  <path d="M24 30l4-8h16l4 8" fill="#9eb0bd"/>
+  <circle cx="26" cy="50" r="5" fill="#1b2420"/>
+  <circle cx="46" cy="50" r="5" fill="#1b2420"/>
+  <circle cx="26" cy="50" r="2" fill="#e8eef2"/>
+  <circle cx="46" cy="50" r="2" fill="#e8eef2"/>
+</svg>

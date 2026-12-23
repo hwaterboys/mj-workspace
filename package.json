@@ -1,0 +1,15 @@
+{
+  "name": "mj-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MJ Workspace project hub for Michael Jones",
+  "scripts": {
+    "generate": "node generate.js",
+    "start": "node server.js",
+    "build": "node generate.js",
+    "check": "node scripts/check.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

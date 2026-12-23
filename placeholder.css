@@ -1,0 +1,33 @@
+.placeholder-body {
+  min-height: 100vh;
+}
+
+.placeholder-main {
+  padding: 72px 0 40px;
+  max-width: 720px;
+}
+
+.placeholder-icon {
+  width: 96px;
+  height: 96px;
+  border-radius: 24px;
+  margin-bottom: 22px;
+  box-shadow: var(--shadow);
+}
+
+.button {
+  display: inline-flex;
+  margin-top: 28px;
+  padding: 12px 18px;
+  border-radius: 999px;
+  background: var(--brand);
+  color: #f7f4ec;
+  text-decoration: none;
+  font-weight: 650;
+}
+
+.button:hover,
+.button:focus-visible {
+  background: #16382d;
+  outline: none;
+}

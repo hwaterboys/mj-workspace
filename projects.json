@@ -1,0 +1,105 @@
+{
+  "brand": "MJ Workspace",
+  "owner": "Michael Jones",
+  "tagline": "A home for the websites in progress, and the ones already live.",
+  "projects": [
+    {
+      "name": "$5 Meal Planner",
+      "slug": "5mealplanner",
+      "icon": "icons/5mealplanner.svg",
+      "status": "preview",
+      "externalUrl": null,
+      "summary": "Simple meal plans built around a five-dollar budget."
+    },
+    {
+      "name": "Coach",
+      "slug": "coach",
+      "icon": "icons/coach.svg",
+      "status": "preview",
+      "externalUrl": null,
+      "summary": "A coaching site for sessions, notes, and next steps."
+    },
+    {
+      "name": "Travel Website",
+      "slug": "travel",
+      "icon": "icons/travel.svg",
+      "status": "preview",
+      "externalUrl": null,
+      "summary": "Trip ideas, itineraries, and places worth the journey."
+    },
+    {
+      "name": "Best Deals",
+      "slug": "bestdeals",
+      "icon": "icons/bestdeals.svg",
+      "status": "preview",
+      "externalUrl": null,
+      "summary": "A roundup of deals worth a second look."
+    },
+    {
+      "name": "Cars Website",
+      "slug": "cars",
+      "icon": "icons/cars.svg",
+      "status": "preview",
+      "externalUrl": null,
+      "summary": "Cars, comparisons, and notes from the road."
+    },
+    {
+      "name": "Your History",
+      "slug": "yourhistory",
+      "icon": "icons/yourhistory.svg",
+      "status": "preview",
+      "externalUrl": null,
+      "summary": "A place to gather stories, dates, and family history."
+    },
+    {
+      "name": "Dating Information Website",
+      "slug": "datinginfo",
+      "icon": "icons/datinginfo.svg",
+      "status": "preview",
+      "externalUrl": null,
+      "summary": "Clear, practical information about dating."
+    },
+    {
+      "name": "Subscription Hike Tracker",
+      "slug": "subscriptionhiketracker",
+      "icon": "icons/subscriptionhiketracker.svg",
+      "status": "preview",
+      "externalUrl": null,
+      "summary": "Track subscription price increases before they add up."
+    },
+    {
+      "name": "Authentically You",
+      "slug": "authenticallyyou",
+      "icon": "icons/authenticallyyou.svg",
+      "status": "preview",
+      "externalUrl": null,
+      "summary": "A site about showing up as yourself."
+    }
+  ],
+  "liveSites": [
+    {
+      "name": "United We Stand Books",
+      "slug": "unitedwestandbooks",
+      "icon": "icons/unitedwestandbooks.svg",
+      "status": "live",
+      "externalUrl": "https://unitedwestandbooks.com",
+      "summary": "Clean romance, thrillers, and action, with free chapter previews."
+    },
+    {
+      "name": "Always Near Respite Care",
+      "slug": "alwaysnearcare",
+      "icon": "icons/alwaysnearcare.svg",
+      "status": "live",
+      "externalUrl": "https://alwaysnearcare.com",
+      "summary": "Compassionate respite care for families and caregivers."
+    },
+    {
+      "name": "Advocate Consulting",
+      "slug": "advconslt",
+      "icon": "icons/advconslt.svg",
+      "status": "live",
+      "externalUrl": "https://advconslt.com",
+      "summary": "Healthcare operations consulting for EHR and ERP implementations."
+    }
+  ]
+}

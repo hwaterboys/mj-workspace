@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" role="img" aria-label="Coach">
+  <rect width="72" height="72" rx="18" fill="#1f4e79"/>
+  <rect x="20" y="16" width="32" height="42" rx="5" fill="#eef5fb"/>
+  <rect x="28" y="12" width="16" height="8" rx="3" fill="#f0c36a"/>
+  <path d="M28 32h16M28 40h16M28 48h10" stroke="#1f4e79" stroke-width="3" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" role="img" aria-label="Authentically You">
+  <rect width="72" height="72" rx="18" fill="#3f4d7a"/>
+  <circle cx="36" cy="27" r="9" fill="#eef1fb"/>
+  <path d="M18 54c3-12 10-17 18-17s15 5 18 17" fill="none" stroke="#eef1fb" stroke-width="3.4" stroke-linecap="round"/>
+  <circle cx="50" cy="22" r="5" fill="#f0c36a"/>
+</svg>

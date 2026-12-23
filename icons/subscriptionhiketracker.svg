@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" role="img" aria-label="Subscription Hike Tracker">
+  <rect width="72" height="72" rx="18" fill="#3d4f2f"/>
+  <path d="M18 50V22h36v28H18z" fill="#eef4e6"/>
+  <path d="M24 42l8-8 7 5 11-13" fill="none" stroke="#3d4f2f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M44 26h8v8" fill="none" stroke="#c45c26" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

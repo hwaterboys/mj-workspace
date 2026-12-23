@@ -1,0 +1,33 @@
+{
+  "name": "Authentically You",
+  "short_name": "Authentically You",
+  "description": "Find your color palette, body shape and personality style.",
+  "start_url": "/authenticallyyou/",
+  "scope": "/authenticallyyou/",
+  "display": "standalone",
+  "background_color": "#FBF6EF",
+  "theme_color": "#FBF6EF",
+  "icons": [
+    {
+      "src": "/authenticallyyou/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/authenticallyyou/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/authenticallyyou/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/authenticallyyou/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
