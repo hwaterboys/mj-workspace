@@ -1,0 +1,8 @@
+node_modules
+.next
+data/*.db*
+.env*
+*.log
+start.sh
+Dockerfile
+fly.toml

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>SubScope — Costco changes</title>
+  <subtitle>Subscription price hikes, new paywalls and features moved to premium. Every entry is sourced.</subtitle>
+  <id>https://mjworkspace.com/subscriptionhiketracker/memberships/costco/feed.xml</id>
+  <link rel="self" href="https://mjworkspace.com/subscriptionhiketracker/memberships/costco/feed.xml"/>
+  <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/memberships/costco"/>
+  <updated>2024-07-10T00:00:00.000Z</updated>
+  <author><name>SubScope</name></author>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/costco#costco-2024-fee</id>
+    <category term="memberships"/>
+    <title>Costco: First fee increase in seven years (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/memberships/costco#costco-2024-fee"/>
+    <link rel="related" href="https://customerservice.costco.com/app/answers/detail/a_id/1013504"/>
+    <published>2024-07-10T00:00:00Z</published>
+    <updated>2024-07-10T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Gold Star: $60/yr → &lt;b&gt;$65/yr&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Executive: $120/yr → &lt;b&gt;$130/yr&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Business and Business add-on also rose to $65. The Executive 2% reward cap went from $1,000 to $1,250. About 52 million memberships affected.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://customerservice.costco.com/app/answers/detail/a_id/1013504&quot;&gt;Costco Customer Service&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/costco#costco-2017-fee</id>
+    <category term="memberships"/>
+    <title>Costco: Annual fees up $5; Executive up $10 (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/memberships/costco#costco-2017-fee"/>
+    <link rel="related" href="https://www.sec.gov/Archives/edgar/data/909832/000119312517069544/d355755dex991.htm"/>
+    <published>2017-03-02T00:00:00Z</published>
+    <updated>2017-03-02T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Gold Star: $55/yr → &lt;b&gt;$60/yr&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Executive: $110/yr → &lt;b&gt;$120/yr&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;US and Canada. Business and Business add-on also rose to $60. The Executive 2% reward cap went from $750 to $1,000.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.sec.gov/Archives/edgar/data/909832/000119312517069544/d355755dex991.htm&quot;&gt;Costco press release (SEC filing)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/costco#costco-2011-fee</id>
+    <category term="memberships"/>
+    <title>Costco: Gold Star up $5, Executive up $10 (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/memberships/costco#costco-2011-fee"/>
+    <link rel="related" href="https://investor.costco.com/news/news-details/2011/Costco-Wholesale-Corporation-Reports-Fourth-Quarter-and-Fiscal-Year-2011-Operating-Results-September-Sales-Results-and-Plans-for-Membership-Fee-Increases-10-05-2011/default.aspx"/>
+    <published>2011-10-05T00:00:00Z</published>
+    <updated>2011-10-05T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Gold Star: $50/yr → &lt;b&gt;$55/yr&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Executive: $100/yr → &lt;b&gt;$110/yr&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Effective Nov 1, 2011 in the US and Canada; Business memberships also rose to $55.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://investor.costco.com/news/news-details/2011/Costco-Wholesale-Corporation-Reports-Fourth-Quarter-and-Fiscal-Year-2011-Operating-Results-September-Sales-Results-and-Plans-for-Membership-Fee-Increases-10-05-2011/default.aspx&quot;&gt;Costco investor release&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

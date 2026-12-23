@@ -3,3 +3,6 @@ node_modules/
 *.log
 .env
 .env.*
+_src/subscope/.next/
+_src/subscope/out/
+_src/subscope/node_modules/

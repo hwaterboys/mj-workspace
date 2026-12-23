@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 800 500" role="img" aria-label="Eastern Caribbean sample illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b3a4a"/>
+      <stop offset="100%" stop-color="#1d6a7a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="700" cy="-20" r="220" fill="#f2c14e" opacity="0.18"/>
+  <circle cx="40" cy="480" r="160" fill="#f2c14e" opacity="0.12"/>
+  
+  <path d="M-20 320 C 80 260, 180 380, 320 300 S 560 240, 820 340 L 820 520 L -20 520 Z" fill="rgba(255,255,255,0.10)"/>
+  <path d="M-20 360 C 120 300, 240 400, 400 330 S 640 280, 820 380" fill="none" stroke="rgba(255,255,255,0.35)" stroke-width="6"/>
+  <circle cx="620" cy="120" r="70" fill="rgba(255,255,255,0.10)"/>
+
+  <text x="48" y="70" fill="#f6e7c1" font-family="Georgia, 'Times New Roman', serif" font-size="18" letter-spacing="4" opacity="0.85">SAMPLE DEAL</text>
+  <text x="48" y="430" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="600">Eastern Caribbean</text>
+  <text x="48" y="468" fill="#f6e7c1" font-family="system-ui, sans-serif" font-size="20" opacity="0.9">7-night balcony</text>
+</svg>

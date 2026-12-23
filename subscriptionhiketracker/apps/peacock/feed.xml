@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>SubScope — Peacock changes</title>
+  <subtitle>Subscription price hikes, new paywalls and features moved to premium. Every entry is sourced.</subtitle>
+  <id>https://mjworkspace.com/subscriptionhiketracker/subscriptions/peacock/feed.xml</id>
+  <link rel="self" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/peacock/feed.xml"/>
+  <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/peacock"/>
+  <updated>2025-07-17T00:00:00.000Z</updated>
+  <author><name>SubScope</name></author>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/peacock#peacock-2025-07-hike</id>
+    <category term="subscriptions"/>
+    <title>Peacock: Both plans up $3 a month (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/peacock#peacock-2025-07-hike"/>
+    <link rel="related" href="https://www.theverge.com/news/709315/peacock-price-hike-nbcuniversal"/>
+    <published>2025-07-17T00:00:00Z</published>
+    <updated>2025-07-17T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Premium (with ads): $7.99/mo → &lt;b&gt;$10.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium Plus (no ads): $13.99/mo → &lt;b&gt;$16.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium (annual): $79.99/yr → &lt;b&gt;$109.99/yr&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium Plus (annual): $139.99/yr → &lt;b&gt;$169.99/yr&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Existing subscribers saw the hike on or after Aug 22, 2025. Followed a $2 increase in 2024.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.theverge.com/news/709315/peacock-price-hike-nbcuniversal&quot;&gt;The Verge&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/peacock#peacock-2024-04-hike</id>
+    <category term="subscriptions"/>
+    <title>Peacock: Both plans up $2 ahead of the Olympics (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/peacock#peacock-2024-04-hike"/>
+    <link rel="related" href="https://www.theverge.com/2024/4/29/24144507/peacock-premium-price-increase"/>
+    <published>2024-04-29T00:00:00Z</published>
+    <updated>2024-04-29T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Premium (with ads): $5.99/mo → &lt;b&gt;$7.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium Plus (no ads): $11.99/mo → &lt;b&gt;$13.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;New customers from July 18, 2024; existing subscribers from their bill on or after Aug 17.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.theverge.com/2024/4/29/24144507/peacock-premium-price-increase&quot;&gt;The Verge&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/peacock#peacock-2023-07-hike</id>
+    <category term="subscriptions"/>
+    <title>Peacock: First Peacock price increase (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/peacock#peacock-2023-07-hike"/>
+    <link rel="related" href="https://techcrunch.com/2023/07/17/peacock-is-set-to-raise-its-subscription-prices-on-august-17/"/>
+    <published>2023-07-17T00:00:00Z</published>
+    <updated>2023-07-17T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Premium (with ads): $4.99/mo → &lt;b&gt;$5.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium Plus (no ads): $9.99/mo → &lt;b&gt;$11.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Effective Aug 17, 2023.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://techcrunch.com/2023/07/17/peacock-is-set-to-raise-its-subscription-prices-on-august-17/&quot;&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

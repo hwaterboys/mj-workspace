@@ -1,0 +1,8 @@
+import { listChanges } from "@/lib/data";
+import { atom } from "@/lib/feed";
+import { getSection } from "@/lib/sections";
+export const dynamic = "force-static";
+export function GET() {
+  const s = getSection("memberships")!;
+  return atom({ title: `SubScope — ${s.name} price changes`, path: "/memberships", selfPath: "/memberships/feed.xml", changes: listChanges({ section: "memberships", limit: 100 }) });
+}

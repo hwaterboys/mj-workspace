@@ -1,0 +1,151 @@
+{
+  "source": "U.S. Energy Information Administration, Weekly Retail Gasoline and Diesel Prices (regular gasoline, all formulations)",
+  "url": "https://www.eia.gov/dnav/pet/pet_pri_gnd_a_epmr_pte_dpgal_w.htm",
+  "week": "2026-11-23",
+  "prevWeek": "2026-11-16",
+  "released": "2026-11-24",
+  "fetched": "2026-11-30",
+  "unit": "$/gal incl. taxes",
+  "rows": [
+    {
+      "area": "East Coast (PADD1)",
+      "prev": 3.707,
+      "latest": 3.582
+    },
+    {
+      "area": "New England (PADD 1A)",
+      "prev": 3.908,
+      "latest": 3.778
+    },
+    {
+      "area": "Central Atlantic (PADD 1B)",
+      "prev": 4.064,
+      "latest": 3.95
+    },
+    {
+      "area": "Lower Atlantic (PADD 1C)",
+      "prev": 3.436,
+      "latest": 3.305
+    },
+    {
+      "area": "Midwest (PADD 2)",
+      "prev": 3.604,
+      "latest": 3.38
+    },
+    {
+      "area": "Gulf Coast (PADD 3)",
+      "prev": 3.293,
+      "latest": 3.125
+    },
+    {
+      "area": "Rocky Mountain (PADD 4)",
+      "prev": 3.696,
+      "latest": 3.502
+    },
+    {
+      "area": "West Coast (PADD 5)",
+      "prev": 4.933,
+      "latest": 4.805
+    },
+    {
+      "area": "West Coast less California",
+      "prev": 4.405,
+      "latest": 4.272
+    },
+    {
+      "area": "California",
+      "prev": 5.387,
+      "latest": 5.274
+    },
+    {
+      "area": "Colorado",
+      "prev": 3.513,
+      "latest": 3.275
+    },
+    {
+      "area": "Florida",
+      "prev": 3.525,
+      "latest": 3.391
+    },
+    {
+      "area": "Massachusetts",
+      "prev": 3.872,
+      "latest": 3.724
+    },
+    {
+      "area": "Minnesota",
+      "prev": 3.608,
+      "latest": 3.423
+    },
+    {
+      "area": "New York",
+      "prev": 4.063,
+      "latest": 3.972
+    },
+    {
+      "area": "Ohio",
+      "prev": 3.396,
+      "latest": 3.032
+    },
+    {
+      "area": "Texas",
+      "prev": 3.216,
+      "latest": 3.033
+    },
+    {
+      "area": "Washington",
+      "prev": 4.714,
+      "latest": 4.603
+    },
+    {
+      "area": "Boston",
+      "prev": 3.885,
+      "latest": 3.741
+    },
+    {
+      "area": "Chicago",
+      "prev": 4.193,
+      "latest": 3.953
+    },
+    {
+      "area": "Cleveland",
+      "prev": 3.445,
+      "latest": 3.124
+    },
+    {
+      "area": "Denver",
+      "prev": 3.344,
+      "latest": 3.117
+    },
+    {
+      "area": "Houston",
+      "prev": 3.298,
+      "latest": 3.112
+    },
+    {
+      "area": "Los Angeles",
+      "prev": 5.387,
+      "latest": 5.208
+    },
+    {
+      "area": "Miami",
+      "prev": 3.629,
+      "latest": 3.463
+    },
+    {
+      "area": "New York City",
+      "prev": 3.96,
+      "latest": 3.847
+    },
+    {
+      "area": "San Francisco",
+      "prev": 5.289,
+      "latest": 5.264
+    },
+    {
+      "area": "Seattle",
+      "prev": 4.894,
+      "latest": 4.768
+    }
+  ]
+}
