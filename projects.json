@@ -20,12 +20,12 @@
       "summary": "A coaching site for sessions, notes, and next steps."
     },
     {
-      "name": "Travel Website",
+      "name": "CityTrip (travel guide)",
       "slug": "travel",
       "icon": "icons/travel.svg",
       "status": "preview",
       "externalUrl": null,
-      "summary": "Trip ideas, itineraries, and places worth the journey."
+      "summary": "Free US city travel guides with maps, photos, prices, and a trip planner for 25 cities."
     },
     {
       "name": "Best Deals",

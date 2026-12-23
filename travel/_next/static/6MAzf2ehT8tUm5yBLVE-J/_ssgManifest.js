@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fcity\u002F[city]","\u002Ffree-things-to-do\u002F[city]","\u002Fhow-to-get-to\u002F[city]","\u002Fthings-to-do\u002F[city]","\u002Fweekend-in\u002F[city]","\u002Fwhere-to-stay\u002F[city]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
