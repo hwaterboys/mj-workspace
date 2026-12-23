@@ -74,6 +74,14 @@
       "status": "preview",
       "externalUrl": null,
       "summary": "A site about showing up as yourself."
+    },
+    {
+      "name": "Between the Lies",
+      "slug": "betweenthelies",
+      "icon": "icons/betweenthelies.svg",
+      "status": "preview",
+      "externalUrl": null,
+      "summary": "Compare how outlets cover the same story, with quoted bias evidence and primary-source facts."
     }
   ],
   "liveSites": [
