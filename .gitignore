@@ -3,3 +3,5 @@ node_modules/
 *.log
 .env
 .env.*
+apps/bestdeals-src/.next/
+apps/bestdeals-src/out/

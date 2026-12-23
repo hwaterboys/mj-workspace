@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 800 500" role="img" aria-label="Interior Paint sample illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2a3140"/>
+      <stop offset="100%" stop-color="#4a6a8a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="700" cy="-20" r="220" fill="#f2d2a0" opacity="0.18"/>
+  <circle cx="40" cy="480" r="160" fill="#f2d2a0" opacity="0.12"/>
+  
+  <path d="M300 200 L500 200 L520 420 L280 420 Z" fill="rgba(255,255,255,0.16)"/>
+  <rect x="340" y="150" width="120" height="50" rx="8" fill="rgba(255,255,255,0.22)"/>
+  <path d="M560 160 C 620 180, 640 260, 580 300" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="16" stroke-linecap="round"/>
+
+  <text x="48" y="70" fill="#fff4e2" font-family="Georgia, 'Times New Roman', serif" font-size="18" letter-spacing="4" opacity="0.85">SAMPLE DEAL</text>
+  <text x="48" y="430" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="600">Interior Paint</text>
+  <text x="48" y="468" fill="#fff4e2" font-family="system-ui, sans-serif" font-size="20" opacity="0.9">Gallon sale</text>
+</svg>

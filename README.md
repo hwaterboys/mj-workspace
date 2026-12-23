@@ -63,6 +63,7 @@ npm run check
 | `projects.json` | Single config for every tile: name, slug, icon, status, external URL |
 | `index.html` | Homepage generated from `projects.json` |
 | `/<slug>/` | One folder per in-progress project. This is the slot for that site |
+| `apps/bestdeals-src/` | Best Deals Next.js source. Rebuild with `npm run export:hub` in that folder |
 | `icons/` | SVG icons used by the homepage tiles |
 | `generate.js` | Rebuilds the homepage and creates a placeholder when a new project folder is missing |
 | `server.js` | Local static server with project-path redirects, SPA fallback, and streamed large files |
@@ -154,7 +155,7 @@ In progress:
 - `$5 Meal Planner` → `/5mealplanner`
 - `Coach` → `/coach`
 - `Travel Website` → `/travel`
-- `Best Deals` → `/bestdeals`
+- `Best Deals` → `/bestdeals` (static export of the Best Deals site)
 - `Cars Website` → `/cars`
 - `Your History` → `/yourhistory`
 - `Dating Information Website` → `/datinginfo`
