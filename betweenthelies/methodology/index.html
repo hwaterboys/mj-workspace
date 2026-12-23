@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Methodology · Between the Lies</title>
+  <meta name="description" content="Story layout, confidence rules, bias rubric, publish gates, corrections policy, and the AI-produced label for Between the Lies.">
+  <link rel="icon" href="../../icons/betweenthelies.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,650&family=Source+Sans+3:wght@400;560;650&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../">
+        <img src="../../icons/betweenthelies.svg" alt="" width="36" height="36">
+        <span>Between the Lies</span>
+      </a>
+      <nav class="nav" aria-label="Between the Lies">
+        <a href="../">Home</a>
+        <a href="./" aria-current="page">Methodology</a>
+        <a href="../sample/">Sample story</a>
+        <a href="../../">MJ Workspace</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap">
+      <p class="eyebrow">How a story is built</p>
+      <h1>Methodology</h1>
+      <p class="lede">Models propose. Code publishes. A story goes out only when every check passes. Nothing is treated as fact because a model sounded sure.</p>
+    </section>
+
+    <section class="wrap section" aria-labelledby="layout-heading">
+      <h2 id="layout-heading">Story layout</h2>
+      <div class="grid-2">
+        <article class="card">
+          <h3>Confirmed facts</h3>
+          <p class="muted">Claims both models supported, each tied to a verbatim primary-source quote, labeled High, Medium, or Low.</p>
+        </article>
+        <article class="card">
+          <h3>Disputed claims</h3>
+          <p class="muted">A primary source contains a verbatim span that cuts against the claim. These are not facts. Outlet disagreement alone does not make a claim disputed.</p>
+        </article>
+        <article class="card">
+          <h3>Unknowns</h3>
+          <p class="muted">A model abstained, or a model rejected the claim without a primary-source quote to back the rejection. Unknowns stay out of Truth Between the Lies.</p>
+        </article>
+        <article class="card">
+          <h3>How outlets covered it</h3>
+          <p class="muted">Headline, link, time, and only short quotes that matched the source text. Full articles are not republished.</p>
+        </article>
+        <article class="card">
+          <h3>Truth Between the Lies</h3>
+          <p class="muted">The factual claims, written as sentences. If a sentence is not exactly a ledger claim, it is removed. This section is never the midpoint between outlets.</p>
+        </article>
+        <article class="card">
+          <h3>Bias, gates, and change log</h3>
+          <p class="muted">Six bias factors with quoted evidence, the 15 publish checks, timestamps, and a record of what happened and when.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" aria-labelledby="confidence-heading">
+      <h2 id="confidence-heading">Confidence rules</h2>
+      <p class="muted">Both models must agree before a claim can be High, Medium, or Low. Points then decide the level. Wire copy can add at most 2 points. Other outlets add 0. Neither can create a High claim by itself.</p>
+      <div class="table-wrap card">
+        <table>
+          <thead>
+            <tr>
+              <th>Level</th>
+              <th>What it takes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="badge badge-high">High</span></td>
+              <td>Both models agree, and the points reach 8. That is two strong primary documents, or one strong document plus an official statement.</td>
+            </tr>
+            <tr>
+              <td><span class="badge badge-medium">Medium</span></td>
+              <td>Both models agree, and one strong primary document is enough: a bill, filing, transcript, or official data set. That is 5 points.</td>
+            </tr>
+            <tr>
+              <td><span class="badge badge-low">Low</span></td>
+              <td>Both models agree, and the only anchor is an official statement, worth 3 points.</td>
+            </tr>
+            <tr>
+              <td>Disputed</td>
+              <td>A verbatim primary-source span contradicts the claim.</td>
+            </tr>
+            <tr>
+              <td>Unverified or dropped</td>
+              <td>A model abstained, a model rejected the claim without a primary quote, or there is no primary quote. Not published as fact.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="muted">A bill, filing, transcript, or official data span is worth 5 points. An official statement is worth 3. The stricter High threshold is deliberate: nothing is human-edited before it goes out.</p>
+    </section>
+
+    <section class="wrap section" aria-labelledby="bias-heading">
+      <h2 id="bias-heading">Bias rubric</h2>
+      <p class="muted">Bias is separate from accuracy. Each factor is scored from 0 to 4: none, slight, moderate, strong, extreme. A score above 0 needs a verbatim quote. If the two models differ by 2 or more points, that factor is left unscored. A one-point gap publishes the lower score. A possible factual error is listed in a separate accuracy panel and is not added to the bias score.</p>
+      <div class="grid-2">
+        <article class="card"><h3>Loaded language</h3><p class="muted">Wording that pushes a side through charged or slanted terms, shown with the quoted span.</p></article>
+        <article class="card"><h3>Omission</h3><p class="muted">A material fact present in the record that the outlet left out, when the comparison can evidence that gap.</p></article>
+        <article class="card"><h3>Source selection</h3><p class="muted">Which voices and documents the outlet chose to feature, scored only with quoted evidence.</p></article>
+        <article class="card"><h3>Headline-body mismatch</h3><p class="muted">A headline that promises a different story from the body text.</p></article>
+        <article class="card"><h3>Placement and coverage</h3><p class="muted">How prominently and how heavily the outlet covered the story, compared with the rest of the set.</p></article>
+        <article class="card"><h3>Framing</h3><p class="muted">The angle that organizes the story, such as safety, cost, or delay, shown with a quote.</p></article>
+      </div>
+      <div class="notice">
+        Outlet left, center, and right lean ratings used inside the engine are unverified placeholders. They are a starting sketch, not established fact. This public site does not present those ratings as verified.
+      </div>
+    </section>
+
+    <section class="wrap section" aria-labelledby="qualify-heading">
+      <h2 id="qualify-heading">When a story can run</h2>
+      <div class="card">
+        <p>At least 5 of the 13 tracked outlets covered it.</p>
+        <p>At least one of them is a wire service.</p>
+        <p>At least 48 hours have passed since the story first met those outlet rules.</p>
+        <p>At least one primary document is on file, with real text and a link.</p>
+        <p>At least 2 claims survived as facts. A thin story is held.</p>
+        <p>At most 3 stories are published in a calendar week. Extra qualifying stories wait.</p>
+      </div>
+      <p class="muted">The engine tracks outlets across left, center, right, wire, and international groups. There is no button that forces a story through.</p>
+    </section>
+
+    <section class="wrap section" aria-labelledby="gates-heading">
+      <h2 id="gates-heading">Publish gates</h2>
+      <p class="muted">All 15 gates must pass. If a check fails, the story is held and the preview explains why.</p>
+      <ol class="gate-list">
+        <li><strong>quotes_verified.</strong> Every displayed quote matches the fetched source text.</li>
+        <li><strong>every_sentence_traced.</strong> Every Truth Between the Lies sentence matches a ledger claim.</li>
+        <li><strong>both_providers_ran.</strong> The drafter and the verifier, from different providers, both finished the draft, the review, and the bias pass.</li>
+        <li><strong>no_unresolved_refutation.</strong> Every model rejection was dropped, or backed by a verified primary-source contradiction.</li>
+        <li><strong>minimum_outlets.</strong> Enough tracked outlets covered the story.</li>
+        <li><strong>wire_service_present.</strong> At least one wire service is in the set.</li>
+        <li><strong>primary_document_present.</strong> At least one retrievable primary document is on file.</li>
+        <li><strong>settling_window_elapsed.</strong> The 48-hour settling window has passed.</li>
+        <li><strong>bias_scores_evidenced.</strong> Every published bias score is evidenced, and large model splits were left unscored.</li>
+        <li><strong>ai_label_present.</strong> The AI disclosure and story label are present.</li>
+        <li><strong>high_claims_anchored.</strong> Every High claim was agreed by both models and anchored to a primary source.</li>
+        <li><strong>confidence_floor.</strong> Enough factual claims passed, or the story is held.</li>
+        <li><strong>within_weekly_cap.</strong> The weekly publication cap has not been exceeded.</li>
+        <li><strong>kill_switch_clear.</strong> Publishing has not been halted.</li>
+        <li><strong>fulltext_not_republished.</strong> The output does not republish full source text.</li>
+      </ol>
+    </section>
+
+    <section class="wrap section" aria-labelledby="corrections-heading">
+      <h2 id="corrections-heading">Corrections policy</h2>
+      <div class="card">
+        <p>When a reader disputes one claim, the engine re-checks it against the source text. If the quotes still match, the claim stands and the challenge is logged. The program does not rewrite a claim just because a reader disagrees with the wording.</p>
+        <p>If a quote no longer matches, the claim is removed, the story is held, and the kill switch trips.</p>
+        <p>Publishing stops for every story if a quote that would be shown is not actually in its source, if a High claim lacks both models' agreement and a verified primary-source span, or if the accuracy test misses its target. Ordinary "this story is too thin" holds do not flip the switch.</p>
+        <p>The switch is turned back on only after the cause is checked. The reset reason is written to the corrections log. A later passing accuracy test does not clear the switch by itself.</p>
+      </div>
+    </section>
+
+    <section class="wrap section" aria-labelledby="ai-heading">
+      <h2 id="ai-heading">AI-produced label</h2>
+      <div class="notice">
+        Produced by software. No human reviewed this story before publication. It is an AI-generated comparison, not a statement by any newsroom.
+      </div>
+      <p class="muted">Every published story carries this disclosure. The sample on this site is also marked as fiction used to demonstrate the format.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>Between the Lies · Methodology</p>
+      <p><a href="../">Back to Between the Lies</a></p>
+    </div>
+  </footer>
+</body>
+</html>
