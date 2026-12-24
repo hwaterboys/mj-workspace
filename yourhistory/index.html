@@ -158,9 +158,25 @@ details.stat-group[open] .group-teaser{display:none}
 details.stat-group > summary:focus-visible{outline:2px solid var(--navy);outline-offset:2px;border-radius:4px}
 .stat-list{margin:0 0 6px}
 
+/* Section tabs: Your Lifetime | Genealogy (matches the tab bar on the genealogy pages) */
+.site-tabs{background:var(--navy);color:#fff}
+.site-tabs-inner{max-width:1152px;margin:0 auto;display:flex;align-items:flex-end;gap:4px;padding:8px 16px 0}
+.site-tab{display:inline-block;padding:8px 20px;border-radius:8px 8px 0 0;font-size:.875rem;font-weight:600;text-decoration:none;color:#dbe3f5}
+.site-tab:hover{background:rgba(255,255,255,.1);color:#fff}
+.site-tab.is-active,.site-tab.is-active:hover{background:var(--bg);color:var(--navy)}
+.site-tab:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+@media (max-width:480px){.site-tabs-inner{padding:8px 12px 0}.site-tab{padding:8px 16px}}
+
 </style>
 </head>
 <body>
+<nav class="site-tabs" aria-label="Your History sections">
+  <div class="site-tabs-inner">
+    <a class="site-tab is-active" href="./" aria-current="page">Your Lifetime</a>
+    <a class="site-tab" href="./genealogy/">Genealogy</a>
+  </div>
+</nav>
+
 <header class="hero" id="top">
   <div class="hero-inner">
     <p class="eyebrow">Your Lifetime in History</p>
