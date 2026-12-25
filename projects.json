@@ -4,12 +4,12 @@
   "tagline": "A home for the websites in progress, and the ones already live.",
   "projects": [
     {
-      "name": "$5 Meal Planner",
+      "name": "Five-Dollar Table / $5 Meal Planner",
       "slug": "5mealplanner",
       "icon": "icons/5mealplanner.svg",
-      "status": "preview",
+      "status": "live",
       "externalUrl": null,
-      "summary": "Simple meal plans built around a five-dollar budget."
+      "summary": "Five family dinners a week, about $5 each, with one combined grocery list."
     },
     {
       "name": "Coach",

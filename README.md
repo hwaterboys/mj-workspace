@@ -14,7 +14,7 @@ The site is static. GitHub Pages serves files from the repository root:
 - `CNAME` sets the custom domain to `mjworkspace.com`
 - `.nojekyll` keeps GitHub from running Jekyll, so folders such as `authenticallyyou/_redirects` stay intact
 - prerendered Authentically You routes are real `index.html` files, for example `/authenticallyyou/color/`
-- `404.html` lowercases mixed-case project paths such as `/AuthenticallyYou` and boots the Authentically You SPA shell for unknown client routes
+- `404.html` lowercases mixed-case project paths such as `/AuthenticallyYou`, sends `/fivedollartable/` to `/5mealplanner/`, and boots the Authentically You SPA shell for unknown client routes
 - Authentically You model files live in `authenticallyyou/models/`
 
 Until DNS for `mjworkspace.com` points at GitHub Pages, the project URL is `https://hwaterboys.github.io/mj-workspace/`. The site uses root-absolute paths (`/styles.css`, `/authenticallyyou/`), so it is meant to be opened on the custom domain.
@@ -165,7 +165,7 @@ When a project later moves to its own domain, you can change its config entry fr
 
 In progress:
 
-- `$5 Meal Planner` → `/5mealplanner`
+- `Five-Dollar Table / $5 Meal Planner` → `/5mealplanner` (alias `/fivedollartable/` redirects here)
 - `Coach` → `/coach`
 - `Travel Website` → `/travel`
 - `Best Deals` → `/bestdeals` (static export of the Best Deals site)

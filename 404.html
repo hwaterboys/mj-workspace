@@ -19,7 +19,12 @@
         datinginfo: true,
         subscriptionhiketracker: true,
         authenticallyyou: true,
-        betweenthelies: true
+        betweenthelies: true,
+        religion: true
+      };
+
+      var ALIASES = {
+        fivedollartable: "5mealplanner"
       };
 
       var path = window.location.pathname || "/";
@@ -33,6 +38,16 @@
         var trimmed = requestPath.replace(/\/+$/, "");
         var base = trimmed.split("/").pop() || "";
         return base.indexOf(".") !== -1;
+      }
+
+      if (ALIASES[lower]) {
+        parts[1] = ALIASES[lower];
+        var aliasNext = parts.join("/") || "/";
+        if (parts.length === 2 || (parts.length === 3 && parts[2] === "")) {
+          aliasNext = "/" + ALIASES[lower] + "/";
+        }
+        window.location.replace(aliasNext + search + hash);
+        return;
       }
 
       if (PROJECTS[lower] && slug !== lower) {

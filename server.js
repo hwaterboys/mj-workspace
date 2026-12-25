@@ -11,6 +11,9 @@ const PORT = Number(process.env.PORT) || 4173;
 const HOST = process.env.HOST || "0.0.0.0";
 const config = JSON.parse(fs.readFileSync(path.join(ROOT, "projects.json"), "utf8"));
 const PROJECT_SLUGS = new Set(config.projects.map((project) => project.slug));
+const PROJECT_ALIASES = {
+  fivedollartable: "5mealplanner"
+};
 
 const MIME = {
   ".html": "text/html; charset=utf-8",
@@ -66,6 +69,7 @@ function projectSlug(pathname) {
   const first = splitPath(pathname)[0];
   if (!first) return null;
   const lower = first.toLowerCase();
+  if (PROJECT_ALIASES[lower]) return PROJECT_ALIASES[lower];
   return PROJECT_SLUGS.has(lower) ? lower : null;
 }
 
@@ -74,10 +78,14 @@ function canonicalPath(pathname) {
   if (!slug) return pathname;
 
   const parts = pathname.split("/");
+  const first = splitPath(pathname)[0] || "";
   const hadTrailingSlash = pathname.endsWith("/") && pathname !== "/";
   parts[1] = slug;
 
   const onlySlug = splitPath(pathname).length === 1;
+  if (PROJECT_ALIASES[first.toLowerCase()] && onlySlug) {
+    return `/${slug}/`;
+  }
   if (onlySlug && !hadTrailingSlash) {
     return `/${slug}/`;
   }

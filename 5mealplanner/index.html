@@ -1,34 +1,327 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>$5 Meal Planner · MJ Workspace</title>
-  <meta name="description" content="Preview coming soon for $5 Meal Planner.">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,650&family=Source+Sans+3:wght@400;560;650&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="stylesheet" href="/placeholder.css">
+  <title>Five-Dollar Table / $5 Meal Planner · Free weekly $5 family dinner plans</title>
+  <meta name="description" content="A free weekly plan of five dinners for a family of four at about $5 or less per dinner, with one combined grocery list. Sign up with just your name and email.">
+  <link rel="canonical" href="https://mjworkspace.com/5mealplanner/">
+  <meta property="og:title" content="Five-Dollar Table">
+  <meta property="og:description" content="Five dinners a week for a family of four, about $5 each, with one grocery list. Free by email.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mjworkspace.com/5mealplanner/">
+  <meta property="og:site_name" content="Five-Dollar Table">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Five-Dollar Table">
+  <meta name="twitter:description" content="Five dinners a week for a family of four, about $5 each, with one grocery list. Free by email.">
+  <meta name="theme-color" content="#b5432a">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body class="placeholder-body">
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="/">
-        <img src="/favicon.svg" alt="" width="36" height="36">
-        <span>MJ Workspace</span>
+      <a class="brand" href="./" aria-label="Five-Dollar Table home">
+        <span class="brand-mark" aria-hidden="true">$5</span>
+        <span class="brand-name">Five-Dollar Table</span>
       </a>
-      <a class="back-link" href="/">Back to workspace</a>
+      <nav aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#sample-week">Sample week</a></li>
+          <li><a href="#groups">For groups</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="/">MJ Workspace</a></li>
+          <li><a class="btn btn-small" href="#signup">Get the plan</a></li>
+        </ul>
+      </nav>
     </div>
   </header>
 
-  <main class="placeholder-main wrap">
-    <img class="placeholder-icon" src="/icons/5mealplanner.svg" alt="" width="96" height="96">
-    <p class="eyebrow">Preview slot · /5mealplanner/</p>
-    <h1>$5 Meal Planner</h1>
-    <p class="lede">Preview coming soon. The $5 Meal Planner website will appear here.</p>
-    <a class="button" href="/">Back to workspace</a>
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Free weekly meal plan · $5 Meal Planner</p>
+          <h1 id="hero-title">Five family dinners a week, about&nbsp;$5&nbsp;each.</h1>
+          <p class="lede">Every week you get five dinners for a family of four, built to cost about $5 or less per dinner, plus one combined grocery list so the cart stays small. It’s free. All we need is your name and email.</p>
+          <ul class="hero-points">
+            <li>5 dinners for a family of four</li>
+            <li>One combined grocery list</li>
+            <li>Delivered free by email every week</li>
+          </ul>
+        </div>
+
+        <div class="card signup-card" id="signup">
+          <form class="signup-form" data-list="households" method="post" action="#" novalidate>
+            <h2 class="form-title">Get this week’s plan free</h2>
+            <p class="form-sub">No payment. No app. Unsubscribe anytime.</p>
+            <p class="preview-note">Preview mode: signups are saved locally in this browser until an email service is connected. Nothing is sent to a server yet.</p>
+
+            <div class="field">
+              <label for="su-name">Name</label>
+              <input id="su-name" name="name" type="text" autocomplete="name" maxlength="100" required aria-describedby="su-name-err">
+              <p class="field-error" id="su-name-err" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="su-email">Email</label>
+              <input id="su-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="254" required aria-describedby="su-email-err">
+              <p class="field-error" id="su-email-err" aria-live="polite"></p>
+            </div>
+            <div class="field field-check">
+              <input id="su-consent" name="consent" type="checkbox" value="true" required aria-describedby="su-consent-err">
+              <label for="su-consent">Yes, email me the free Five-Dollar Table weekly plan. I can unsubscribe anytime.</label>
+              <p class="field-error" id="su-consent-err" aria-live="polite"></p>
+            </div>
+            <div class="hp" aria-hidden="true">
+              <label for="su-website">Leave this empty</label>
+              <input id="su-website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+            <input type="hidden" name="source" value="hero">
+            <button class="btn btn-primary btn-block" type="submit">Send me the free plan</button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+            <p class="fine-print">We never sell or share your email. See our <a href="privacy.html">privacy policy</a>.</p>
+            <noscript>
+              <p class="form-status is-error">This preview saves signups in your browser. Please enable JavaScript to use the form.</p>
+            </noscript>
+          </form>
+          <div class="thanks" hidden tabindex="-1">
+            <p class="thanks-icon" aria-hidden="true">✓</p>
+            <h2 class="thanks-title">You’re in!</h2>
+            <p class="thanks-msg"></p>
+            <p><a href="#sample-week">Peek at a sample week →</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARKET NOTE -->
+    <section class="stat-band" aria-label="Why now">
+      <div class="wrap">
+        <p>Per <a href="https://www.axios.com/2026/11/25/thanksgiving-tiktok-budget-cooking-chefs" rel="noopener" target="_blank">Axios (Nov 25, 2026)</a>, TikTok searches for "budget meal" by U.S. users rose 770% in the four weeks before Thanksgiving 2026 vs. the same period in 2025.</p>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section" id="how" aria-labelledby="how-title">
+      <div class="wrap">
+        <h2 id="how-title" class="section-title">How it works</h2>
+        <ol class="steps">
+          <li class="step">
+            <span class="step-num" aria-hidden="true">1</span>
+            <h3>Sign up free</h3>
+            <p>Just your name and email. No card, no trial clock, no app to download.</p>
+          </li>
+          <li class="step">
+            <span class="step-num" aria-hidden="true">2</span>
+            <h3>Get the week by email</h3>
+            <p>Five dinners for a family of four and one combined grocery list arrive in your inbox each week.</p>
+          </li>
+          <li class="step">
+            <span class="step-num" aria-hidden="true">3</span>
+            <h3>Shop once, cook all week</h3>
+            <p>Shop at the store you already use. Ingredients are shared across nights so nothing goes to waste.</p>
+          </li>
+        </ol>
+        <p class="coming-note"><strong>Coming soon:</strong> local store pricing where an official source exists, and short cooking videos for each dinner.</p>
+      </div>
+    </section>
+
+    <!-- SAMPLE WEEK -->
+    <section class="section section-alt" id="sample-week" aria-labelledby="week-title">
+      <div class="wrap">
+        <h2 id="week-title" class="section-title">A sample week</h2>
+        <p class="section-lede">Five dinners for four, averaging about <strong>$4.19</strong> per dinner at national average prices.</p>
+
+        <div class="week-grid">
+          <div class="menu-card card">
+            <p class="menu-head" aria-hidden="true"><span>Dinner for four</span><span>Est. cost</span></p>
+            <ol class="menu-list" aria-label="Five dinners with estimated cost">
+            <li><span class="night">Night 1</span><span class="dish">Tomato rice and beans</span><span class="price">$3.82</span></li>
+            <li><span class="night">Night 2</span><span class="dish">Spaghetti with tomato and cheese</span><span class="price">$4.41</span></li>
+            <li><span class="night">Night 3</span><span class="dish">Cheesy potato and egg skillet</span><span class="price">$4.55</span></li>
+            <li><span class="night">Night 4</span><span class="dish">Roasted chicken legs and potatoes</span><span class="price">$4.48</span></li>
+            <li><span class="night">Night 5</span><span class="dish">Scrambled eggs on toast, with bananas</span><span class="price">$3.68</span></li>
+            <li class="menu-total"><span class="night">Week</span><span class="dish">Five dinners, ingredients shared</span><span class="price">$20.94</span></li>
+            </ol>
+          </div>
+
+          <div class="card grocery-card">
+            <h3 id="grocery-title">Combined grocery list</h3>
+            <div class="table-scroll" role="region" aria-labelledby="grocery-title" tabindex="0">
+              <table class="data grocery">
+                <caption class="visually-hidden">Combined grocery list with estimated prices</caption>
+                <thead>
+                  <tr><th scope="col">Item</th><th scope="col">Qty</th><th scope="col" class="num unit">Unit price</th><th scope="col" class="num">Estimate</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>Dried beans, any type</td><td>1 lb</td><td class="num unit">$1.68/lb</td><td class="num">$1.68</td></tr>
+                  <tr><td>White long-grain rice</td><td>1 lb</td><td class="num unit">$1.10/lb</td><td class="num">$1.10</td></tr>
+                  <tr><td>Spaghetti or macaroni</td><td>1 lb</td><td class="num unit">$1.38/lb</td><td class="num">$1.38</td></tr>
+                  <tr><td>White potatoes</td><td>3 lb</td><td class="num unit">$0.99/lb</td><td class="num">$2.97</td></tr>
+                  <tr><td>Eggs, grade A large</td><td>1 dozen</td><td class="num unit">$2.32/doz</td><td class="num">$2.32</td></tr>
+                  <tr><td>Chicken legs, bone-in</td><td>2 lb</td><td class="num unit">$1.75/lb</td><td class="num">$3.49</td></tr>
+                  <tr><td>Field-grown tomatoes</td><td>1.5 lb</td><td class="num unit">$2.08/lb</td><td class="num">$3.13</td></tr>
+                  <tr><td>White bread</td><td>1 lb</td><td class="num unit">$1.86/lb</td><td class="num">$1.86</td></tr>
+                  <tr><td>American processed cheese</td><td>0.5 lb</td><td class="num unit">$4.71/lb</td><td class="num">$2.35</td></tr>
+                  <tr><td>Bananas</td><td>1 lb</td><td class="num unit">$0.66/lb</td><td class="num">$0.66</td></tr>
+                </tbody>
+                <tfoot>
+                  <tr><th scope="row" colspan="2">Week total (estimate)</th><td class="unit"></td><td class="num"><strong>$20.94</strong></td></tr>
+                </tfoot>
+              </table>
+            </div>
+            <p class="unit-note">Unit prices are shown on larger screens.</p>
+          </div>
+        </div>
+
+        <div class="estimate-note" role="note">
+          <p><strong>All prices are estimates.</strong> They use U.S. city-average retail prices from the <a href="https://www.bls.gov/regions/mid-atlantic/data/averageretailfoodandenergyprices_usandmidwest_table.htm" rel="noopener" target="_blank">Bureau of Labor Statistics for October 2026</a>, not a specific store or ZIP code. Line estimates use the unrounded published figures, then round. Pantry staples (oil, salt, pepper, onion, garlic, dried spices) are assumed on hand and aren’t in the totals, so a kitchen stocking those from zero would spend more in week one. Some items are only sold in larger packs, which raises the checkout total and leaves leftovers. Sales and discount stores can come in lower; high-cost areas can come in higher.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- GROUPS -->
+    <section class="section" id="groups" aria-labelledby="groups-title">
+      <div class="wrap groups-grid">
+        <div>
+          <p class="eyebrow">Coming soon</p>
+          <h2 id="groups-title" class="section-title">For churches, schools, food pantries, and community groups</h2>
+          <p>If you cook for families or send meals home, you can share the free weekly email with the families you serve today. We’re planning group tools for later, such as printable plans, sharing rights, and a short facilitator guide.</p>
+          <p>Nothing to buy now. Join the interest list and we’ll reach out when group tools are ready.</p>
+          <p class="coming-note">Paid household plans and organization plans are not available yet. The weekly plan is free.</p>
+        </div>
+
+        <div class="card">
+          <form class="signup-form" data-list="orgs" method="post" action="#" novalidate>
+            <h3 class="form-title">Organization interest list</h3>
+            <p class="preview-note">Preview mode: interest-list entries are saved locally in this browser until an email service is connected.</p>
+            <div class="field">
+              <label for="org-name">Your name</label>
+              <input id="org-name" name="name" type="text" autocomplete="name" maxlength="100" required aria-describedby="org-name-err">
+              <p class="field-error" id="org-name-err" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="org-email">Email</label>
+              <input id="org-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="254" required aria-describedby="org-email-err">
+              <p class="field-error" id="org-email-err" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="org-org">Organization name</label>
+              <input id="org-org" name="orgName" type="text" autocomplete="organization" maxlength="150" required aria-describedby="org-org-err">
+              <p class="field-error" id="org-org-err" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="org-type">Type <span class="optional">(optional)</span></label>
+              <select id="org-type" name="orgType">
+                <option value="">Choose one</option>
+                <option value="church">Church or faith group</option>
+                <option value="school">School</option>
+                <option value="food-pantry">Food pantry or meal ministry</option>
+                <option value="community-group">Community group</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="field field-check">
+              <input id="org-consent" name="consent" type="checkbox" value="true" required aria-describedby="org-consent-err">
+              <label for="org-consent">Yes, email me about Five-Dollar Table group tools and the free weekly plan. I can unsubscribe anytime.</label>
+              <p class="field-error" id="org-consent-err" aria-live="polite"></p>
+            </div>
+            <div class="hp" aria-hidden="true">
+              <label for="org-website">Leave this empty</label>
+              <input id="org-website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+            <input type="hidden" name="source" value="groups">
+            <button class="btn btn-secondary btn-block" type="submit">Join the interest list</button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+            <noscript>
+              <p class="form-status is-error">This preview saves signups in your browser. Please enable JavaScript to use the form.</p>
+            </noscript>
+          </form>
+          <div class="thanks" hidden tabindex="-1">
+            <p class="thanks-icon" aria-hidden="true">✓</p>
+            <h3 class="thanks-title">Thank you!</h3>
+            <p class="thanks-msg"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-alt" id="faq" aria-labelledby="faq-title">
+      <div class="wrap narrow">
+        <h2 id="faq-title" class="section-title">Questions</h2>
+        <details>
+          <summary>Is it really free?</summary>
+          <p>Yes. The full weekly plan, with five dinners and a combined grocery list, is free. You sign up with a name and email, and there’s no payment, trial, or upgrade at launch.</p>
+        </details>
+        <details>
+          <summary>Will every dinner cost exactly $5 or less?</summary>
+          <p>We build each week to land at about $5 or less per dinner for a family of four, using national average prices. Your store and area may be higher or lower, and we label every price as an estimate. If a week can’t hit about $5 at the prices on hand, we’ll say so instead of stretching the math.</p>
+        </details>
+        <details>
+          <summary>What counts as a “family of four”?</summary>
+          <p>Each dinner is sized to feed four people. Smaller households can halve recipes or plan on leftovers; bigger ones can scale up.</p>
+        </details>
+        <details>
+          <summary>Which stores do the prices come from?</summary>
+          <p>Right now, estimates use U.S. city-average prices from the Bureau of Labor Statistics. Local store pricing is coming later, where an official or licensed price source exists. You can shop wherever you already do.</p>
+        </details>
+        <details>
+          <summary>Are pantry staples included in the cost?</summary>
+          <p>No. Oil, salt, pepper, onion, garlic, and dried spices are assumed to be on hand and aren’t counted in the totals.</p>
+        </details>
+        <details>
+          <summary>Will there be videos?</summary>
+          <p>Yes, short cooking videos for each dinner are planned. Signing up is the easiest way to hear when they’re out.</p>
+        </details>
+        <details>
+          <summary>Can our church, school, or pantry use it?</summary>
+          <p>Yes. You can share the free weekly email with the families you serve. Group tools are coming later, and you can <a href="#groups">join the interest list</a>.</p>
+        </details>
+        <details>
+          <summary>How do I unsubscribe?</summary>
+          <p>Every email has an unsubscribe link. Click it and you’re off the list, no questions asked.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="section cta-band" aria-labelledby="cta-title">
+      <div class="wrap narrow center">
+        <h2 id="cta-title">What’s for dinner this week? We’ve got it.</h2>
+        <p>Five dinners, one grocery list, free in your inbox.</p>
+        <a class="btn btn-primary" href="#signup">Get the free plan</a>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-footer" id="privacy">
+    <div class="wrap footer-grid">
+      <div>
+        <p class="brand-name footer-brand">Five-Dollar Table</p>
+        <p>Free weekly dinner plans for a family of four at about $5 a dinner.</p>
+        <p><a href="/">Back to MJ Workspace</a></p>
+      </div>
+      <div>
+        <h2 class="footer-h">Privacy, in plain words</h2>
+        <ul class="footer-list">
+          <li>We collect only your name and email (plus your organization’s name if you join the group list).</li>
+          <li>We use it only to send the weekly plan and Five-Dollar Table updates you asked for.</li>
+          <li>We never sell, rent, or share your information.</li>
+          <li>Every email includes an unsubscribe link and our mailing address. Unsubscribe anytime and we’ll stop promptly.</li>
+          <li>On this GitHub Pages preview, form entries stay in your browser until an email service is connected. Read the full <a href="privacy.html">privacy policy</a>.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>Prices shown are estimates based on BLS U.S. city averages, October 2026. © <span data-year>2026</span> Five-Dollar Table.</p>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
 </body>
 </html>
