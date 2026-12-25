@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Methodology · Between the Lies</title>
-  <meta name="description" content="Story layout, confidence rules, bias rubric, publish gates, corrections policy, and the AI-produced label for Between the Lies.">
+  <meta name="description" content="Story layout, confidence rules, bias rubric, verified outlet lean ratings, publish gates, corrections policy, and the AI-produced label for Between the Lies.">
   <link rel="icon" href="../../icons/betweenthelies.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,6 +23,8 @@
         <a href="../">Home</a>
         <a href="./" aria-current="page">Methodology</a>
         <a href="../sample/">Sample story</a>
+        <a href="../corrections/">Corrections</a>
+        <a href="../challenge/">Challenge</a>
         <a href="../../">MJ Workspace</a>
       </nav>
     </div>
@@ -114,9 +116,118 @@
         <article class="card"><h3>Placement and coverage</h3><p class="muted">How prominently and how heavily the outlet covered the story, compared with the rest of the set.</p></article>
         <article class="card"><h3>Framing</h3><p class="muted">The angle that organizes the story, such as safety, cost, or delay, shown with a quote.</p></article>
       </div>
-      <div class="notice">
-        Outlet left, center, and right lean ratings used inside the engine are unverified placeholders. They are a starting sketch, not established fact. This public site does not present those ratings as verified.
+    </section>
+
+    <section class="wrap section" aria-labelledby="lean-heading">
+      <h2 id="lean-heading">Verified outlet lean ratings</h2>
+      <p class="muted">The 13 tracked outlets are rated on a 5-tier lean scale: Left, Lean Left, Center, Lean Right, and Right. These ratings were verified on December 25, 2026 against AllSides and Ad Fontes Media. Outlet lean is separate from the six-factor bias scores on a single story.</p>
+      <div class="table-wrap card">
+        <table class="lean-table">
+          <thead>
+            <tr>
+              <th>Outlet</th>
+              <th>Verified Lean</th>
+              <th>AllSides Rating</th>
+              <th>Ad Fontes Media Rating</th>
+              <th>Notes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>MS NOW (formerly MSNBC)</td>
+              <td>Left</td>
+              <td><a href="https://www.allsides.com/news-source/msnbc-media-bias" target="_blank" rel="noopener noreferrer">Left (-5.08)</a></td>
+              <td><a href="https://adfontesmedia.com/msnbc-bias-and-reliability/" target="_blank" rel="noopener noreferrer">Strong Left (-13.73)</a></td>
+              <td>Both raters agree; MSNBC rebranded to MS NOW (ms.now).</td>
+            </tr>
+            <tr>
+              <td>CNN</td>
+              <td>Lean Left</td>
+              <td><a href="https://www.allsides.com/news-source/cnn-media-bias" target="_blank" rel="noopener noreferrer">Lean Left (-1.30)</a></td>
+              <td><a href="https://adfontesmedia.com/cnn-bias-and-reliability/" target="_blank" rel="noopener noreferrer">Skews Left (-6.25)</a></td>
+              <td>Both raters agree on online news (AllSides rates CNN Opinion separately as Left).</td>
+            </tr>
+            <tr>
+              <td>The New York Times</td>
+              <td>Lean Left</td>
+              <td><a href="https://www.allsides.com/news-source/new-york-times-news-media-bias" target="_blank" rel="noopener noreferrer">Lean Left (-2.44)</a></td>
+              <td><a href="https://adfontesmedia.com/new-york-times-bias-and-reliability/" target="_blank" rel="noopener noreferrer">Skews Left (-7.81)</a></td>
+              <td>Both raters agree on news coverage (AllSides rates NYT Opinion separately as Left).</td>
+            </tr>
+            <tr>
+              <td>The Washington Post</td>
+              <td>Lean Left</td>
+              <td><a href="https://www.allsides.com/news-source/washington-post-media-bias" target="_blank" rel="noopener noreferrer">Lean Left (-1.90)</a></td>
+              <td><a href="https://adfontesmedia.com/washington-post-bias-and-reliability/" target="_blank" rel="noopener noreferrer">Skews Left (-6.95)</a></td>
+              <td>Both raters agree.</td>
+            </tr>
+            <tr>
+              <td>NBC News</td>
+              <td>Lean Left</td>
+              <td><a href="https://www.allsides.com/news-source/nbc-news-media-bias" target="_blank" rel="noopener noreferrer">Lean Left (-1.48)</a></td>
+              <td><a href="https://adfontesmedia.com/nbc-bias-and-reliability/" target="_blank" rel="noopener noreferrer">Middle (-4.72)</a></td>
+              <td><strong class="note-disagree">Raters disagree</strong> (AllSides: Lean Left; Ad Fontes: Middle).</td>
+            </tr>
+            <tr>
+              <td>NPR</td>
+              <td>Lean Left</td>
+              <td><a href="https://www.allsides.com/news-source/npr-media-bias" target="_blank" rel="noopener noreferrer">Lean Left (-1.88)</a></td>
+              <td><a href="https://adfontesmedia.com/npr-bias-and-reliability/" target="_blank" rel="noopener noreferrer">Middle (-4.38)</a></td>
+              <td><strong class="note-disagree">Raters disagree</strong> (AllSides: Lean Left; Ad Fontes: Middle).</td>
+            </tr>
+            <tr>
+              <td>Associated Press</td>
+              <td>Center</td>
+              <td><a href="https://www.allsides.com/news-source/associated-press-media-bias" target="_blank" rel="noopener noreferrer">Lean Left (-2.93)</a></td>
+              <td><a href="https://adfontesmedia.com/ap-bias-and-reliability/" target="_blank" rel="noopener noreferrer">Middle (-2.64)</a></td>
+              <td><strong class="note-disagree">Raters disagree</strong> (AllSides rates AP U.S. political news Lean Left; Ad Fontes rates Middle).</td>
+            </tr>
+            <tr>
+              <td>Reuters</td>
+              <td>Center</td>
+              <td><a href="https://www.allsides.com/news-source/reuters-media-bias" target="_blank" rel="noopener noreferrer">Center (-0.78)</a></td>
+              <td><a href="https://adfontesmedia.com/reuters-bias-and-reliability/" target="_blank" rel="noopener noreferrer">Middle (-1.38)</a></td>
+              <td>Both raters agree.</td>
+            </tr>
+            <tr>
+              <td>BBC</td>
+              <td>Center</td>
+              <td><a href="https://www.allsides.com/news-source/bbc-news-media-bias" target="_blank" rel="noopener noreferrer">Center (-0.76)</a></td>
+              <td><a href="https://adfontesmedia.com/bbc-bias-and-reliability/" target="_blank" rel="noopener noreferrer">Middle (-1.27)</a></td>
+              <td>Both raters agree.</td>
+            </tr>
+            <tr>
+              <td>The Wall Street Journal</td>
+              <td>Center</td>
+              <td><a href="https://www.allsides.com/news-source/wall-street-journal-media-bias" target="_blank" rel="noopener noreferrer">Center (0.33)</a></td>
+              <td><a href="https://adfontesmedia.com/wall-street-journal-bias-and-reliability/" target="_blank" rel="noopener noreferrer">Middle (4.23)</a></td>
+              <td>Both raters agree on news coverage (AllSides rates WSJ Opinion separately as Lean Right).</td>
+            </tr>
+            <tr>
+              <td>The Hill</td>
+              <td>Center</td>
+              <td><a href="https://www.allsides.com/news-source/hill-media-bias" target="_blank" rel="noopener noreferrer">Center (-0.95)</a></td>
+              <td><a href="https://adfontesmedia.com/hill-bias-and-reliability/" target="_blank" rel="noopener noreferrer">Middle (-1.60)</a></td>
+              <td>Both raters agree.</td>
+            </tr>
+            <tr>
+              <td>Fox News</td>
+              <td>Right</td>
+              <td><a href="https://www.allsides.com/news-source/fox-news-media-bias" target="_blank" rel="noopener noreferrer">Right (3.13)</a></td>
+              <td><a href="https://adfontesmedia.com/fox-news-bias-and-reliability/" target="_blank" rel="noopener noreferrer">Skews Right (11.42)</a></td>
+              <td>Both place it right of center (AllSides: Right; Ad Fontes: Skews Right).</td>
+            </tr>
+            <tr>
+              <td>Newsmax</td>
+              <td>Right</td>
+              <td><a href="https://www.allsides.com/news-source/newsmax" target="_blank" rel="noopener noreferrer">Lean Right (2.76, low confidence)</a></td>
+              <td><a href="https://adfontesmedia.com/newsmax-bias-and-reliability/" target="_blank" rel="noopener noreferrer">Strong Right (13.32)</a></td>
+              <td><strong class="note-disagree">Raters disagree on strength</strong> (AllSides: Lean Right, low confidence; Ad Fontes: Strong Right).</td>
+            </tr>
+          </tbody>
+        </table>
       </div>
+      <p class="muted">If a published lean rating looks wrong, or a rater has posted an update, <a href="../challenge/">challenge the outlet lean rating</a> with the primary rating page.</p>
     </section>
 
     <section class="wrap section" aria-labelledby="qualify-heading">
@@ -161,6 +272,7 @@
         <p>If a quote no longer matches, the claim is removed, the story is held, and the kill switch trips.</p>
         <p>Publishing stops for every story if a quote that would be shown is not actually in its source, if a High claim lacks both models' agreement and a verified primary-source span, or if the accuracy test misses its target. Ordinary "this story is too thin" holds do not flip the switch.</p>
         <p>The switch is turned back on only after the cause is checked. The reset reason is written to the corrections log. A later passing accuracy test does not clear the switch by itself.</p>
+        <p>The public <a href="../corrections/">Corrections Log</a> records factual errors, misquoted excerpts, and bias-score revisions with timestamps. Readers can <a href="../challenge/">challenge a claim or flag an error</a>.</p>
       </div>
     </section>
 
@@ -176,7 +288,13 @@
   <footer class="site-footer">
     <div class="wrap footer-inner">
       <p>Between the Lies · Methodology</p>
-      <p><a href="../">Back to Between the Lies</a></p>
+      <nav class="footer-links" aria-label="Between the Lies footer">
+        <a href="../">Home</a>
+        <a href="./" aria-current="page">Methodology</a>
+        <a href="../sample/">Sample story</a>
+        <a href="../corrections/">Corrections</a>
+        <a href="../challenge/">Challenge</a>
+      </nav>
     </div>
   </footer>
 </body>
