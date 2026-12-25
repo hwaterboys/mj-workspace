@@ -63,6 +63,7 @@ npm run check
 | `projects.json` | Single config for every tile: name, slug, icon, status, external URL |
 | `index.html` | Homepage generated from `projects.json` |
 | `/<slug>/` | One folder per in-progress project. This is the slot for that site |
+| `apps/bestdeals-src/` | Best Deals Next.js source. Rebuild with `npm run export:hub` in that folder |
 | `icons/` | SVG icons used by the homepage tiles |
 | `generate.js` | Rebuilds the homepage and creates a placeholder when a new project folder is missing |
 | `server.js` | Local static server with project-path redirects, SPA fallback, and streamed large files |
@@ -145,6 +146,19 @@ Constraints:
 
 `generate.js` will not overwrite a project `index.html` unless that file is still the generated placeholder.
 
+## Rebuild SubScope
+
+SubScope lives in `/subscriptionhiketracker`. Source and rebuild steps are in `_src/subscope/README.md`.
+
+```bash
+cd _src/subscope
+npm install
+npm run build
+rm -rf ../../subscriptionhiketracker
+mkdir -p ../../subscriptionhiketracker
+cp -a out/. ../../subscriptionhiketracker/
+```
+
 When a project later moves to its own domain, you can change its config entry from `projects` to `liveSites` and set `externalUrl`. Then run `npm run generate`.
 
 ## Current projects
@@ -154,11 +168,11 @@ In progress:
 - `$5 Meal Planner` → `/5mealplanner`
 - `Coach` → `/coach`
 - `Travel Website` → `/travel`
-- `Best Deals` → `/bestdeals`
+- `Best Deals` → `/bestdeals` (static export of the Best Deals site)
 - `Cars Website` → `/cars`
 - `Your History` → `/yourhistory`
 - `Dating Information Website` → `/datinginfo`
-- `Subscription Hike Tracker` → `/subscriptionhiketracker`
+- `SubScope` (Subscription Hike Tracker) → `/subscriptionhiketracker`
 - `Authentically You` → `/authenticallyyou`
 - `Between the Lies` → `/betweenthelies`
 

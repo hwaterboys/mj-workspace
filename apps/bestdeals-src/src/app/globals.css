@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-fraunces), ui-serif, Georgia, "Times New Roman",
+    serif;
+
+  --color-ink: #16130e;
+  --color-ink-soft: #524a3e;
+  --color-paper: #f3eee4;
+  --color-paper-2: #e8e0d2;
+  --color-card: #fffdf8;
+  --color-gold: #b5790e;
+  --color-gold-bright: #e3a31a;
+  --color-forest: #1a5c38;
+  --color-forest-bright: #0f7a45;
+  --color-coral: #c2410c;
+  --color-line: #ddd4c4;
+  --color-sample: #7a3b00;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  html,
+  body {
+    background: #f3eee4;
+    color: #16130e;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-image: radial-gradient(rgba(22, 19, 14, 0.035) 0.7px, transparent 0.7px);
+    background-size: 8px 8px;
+    min-height: 100%;
+  }
+
+  a {
+    text-underline-offset: 3px;
+  }
+
+  :focus-visible {
+    outline: 2px solid #b5790e;
+    outline-offset: 3px;
+  }
+}
+
+.ticket-notch {
+  mask-image: radial-gradient(circle at 0 50%, transparent 10px, black 10.5px),
+    radial-gradient(circle at 100% 50%, transparent 10px, black 10.5px);
+  mask-composite: intersect;
+  -webkit-mask-image: radial-gradient(circle at 0 50%, transparent 10px, black 10.5px),
+    radial-gradient(circle at 100% 50%, transparent 10px, black 10.5px);
+  -webkit-mask-composite: destination-in;
+}

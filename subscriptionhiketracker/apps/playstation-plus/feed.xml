@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>SubScope — PlayStation Plus changes</title>
+  <subtitle>Subscription price hikes, new paywalls and features moved to premium. Every entry is sourced.</subtitle>
+  <id>https://mjworkspace.com/subscriptionhiketracker/subscriptions/playstation-plus/feed.xml</id>
+  <link rel="self" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/playstation-plus/feed.xml"/>
+  <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/playstation-plus"/>
+  <updated>2023-08-30T00:00:00.000Z</updated>
+  <author><name>SubScope</name></author>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/playstation-plus#playstation-plus-2023-08-hike</id>
+    <category term="subscriptions"/>
+    <title>PlayStation Plus: 12-month plans up as much as $40 (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/playstation-plus#playstation-plus-2023-08-hike"/>
+    <link rel="related" href="https://www.polygon.com/23852373/playstation-plus-price-increase-yearly-cost-12-month/"/>
+    <published>2023-08-30T00:00:00Z</published>
+    <updated>2023-08-30T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Essential (12 months): $59.99/yr → &lt;b&gt;$79.99/yr&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium (12 months): $119.99/yr → &lt;b&gt;$159.99/yr&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Effective Sept 6, 2023 for new purchases and renewals of 12-month plans.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.polygon.com/23852373/playstation-plus-price-increase-yearly-cost-12-month/&quot;&gt;Polygon&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

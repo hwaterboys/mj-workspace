@@ -626,18 +626,12 @@ function collectCoachUrls(data) {
 }
 
 function writeSitemap(coachUrls) {
-  const hub = [
-    "/",
-    "/5mealplanner/",
-    "/travel/",
-    "/bestdeals/",
-    "/cars/",
-    "/yourhistory/",
-    "/datinginfo/",
-    "/subscriptionhiketracker/",
-    "/authenticallyyou/",
-    "/betweenthelies/"
-  ];
+  const config = JSON.parse(fs.readFileSync(path.join(ROOT, "projects.json"), "utf8"));
+  const hub = ["/"].concat(
+    config.projects
+      .filter((project) => project.slug !== "coach")
+      .map((project) => `/${project.slug}/`)
+  );
   const urls = hub
     .map((loc) => `  <url><loc>${SITE}${loc}</loc><lastmod>${TODAY}</lastmod></url>`)
     .concat(
@@ -657,9 +651,11 @@ ${urls}
 function writeRobots() {
   const txt = `User-agent: *
 Allow: /
+Disallow: /cars/search/
 
 Sitemap: https://mjworkspace.com/sitemap.xml
 Sitemap: https://mjworkspace.com/authenticallyyou/sitemap.xml
+Sitemap: https://mjworkspace.com/cars/sitemap.xml
 `;
   fs.writeFileSync(path.join(ROOT, "robots.txt"), txt);
 }

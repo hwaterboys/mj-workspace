@@ -1,0 +1,29 @@
+2:"$Sreact.fragment"
+3:"/bestdeals/_next/static/chunks/28ybvw75lirfi.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+c:"/bestdeals/_next/static/chunks/2jkoix_kfx-ro.js"
+d:I[74576,["$3","$c"],"DealListing"]
+e:I[97367,["$3"],"OutletBoundary"]
+f:"$Sreact.suspense"
+12:"ViewportBoundary"
+13:I[97367,["$3"],"$12"]
+14:"MetadataBoundary"
+15:I[97367,["$3"],"$14"]
+16:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"mx-auto max-w-7xl px-4 sm:px-6 py-10","children":[["$","p",null,{"className":"text-xs uppercase tracking-[0.25em] text-gold font-semibold","children":"Category"}],["$","h1",null,{"className":"font-display text-4xl sm:text-5xl mt-2","children":"Freebies & Coupons"}],["$","p",null,{"className":"mt-3 max-w-2xl text-ink-soft","children":"Free samples, welcome coupons, and no-cost offers."}],["$","p",null,{"className":"mt-1 text-xs text-sample uppercase tracking-wide","children":"Example data — not live promotions"}],["$","div",null,{"className":"mt-8","children":["$","$Ld",null,{"deals":[{"id":"free-skincare","slug":"free-skincare-sample-kit","title":"Free Skincare Sample Kit","description":"Sample beauty freebie with shipping possibly required. This is an example listing, not a live sample offer.","storeId":"target","categoryId":"freebies","originalPrice":18,"dealPrice":0,"currency":"USD","priceLabel":"Free","image":"/images/deals/skincare-sample.svg","destinationUrl":"https://www.target.com/","expiresAt":"2026-12-31T17:59:00-06:00","createdAt":"2026-11-22T11:00:00-06:00","isSample":true,"tags":["freebie","sample"],"status":"active","source":"manual","expiresInDays":26},{"id":"free-coupon","slug":"welcome-grocery-coupon","title":"Welcome Grocery Coupon — $10 Off $10","description":"Sample new-account grocery coupon structure. Example only; terms would apply on a real offer.","storeId":"walmart","categoryId":"freebies","originalPrice":10,"dealPrice":0,"currency":"USD","priceLabel":"Free $10 coupon","image":"/images/deals/grocery-coupon.svg","destinationUrl":"https://www.walmart.com/","expiresAt":"2027-01-03T22:47:32.121Z","createdAt":"2026-12-02T11:00:00-06:00","isSample":true,"tags":["coupon","grocery"],"status":"active","source":"manual","expiresInDays":11}],"hideCategory":true,"heading":"Freebies & Coupons deals","headingLevel":"h2"}]}]]}],[["$","script","script-0",{"src":"/bestdeals/_next/static/chunks/2jkoix_kfx-ro.js","async":true}]],["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$8"}}]]
+9:[["children",{"s":{"n":"slug","t":"d","k":"freebies","s":[]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$7","s":"$8"},"c":"$Qb"}]]
+1:[["children",{"s":"category","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Freebies & Coupons · Best Deals"}],["$","meta","1",{"name":"description","content":"Free samples, welcome coupons, and no-cost offers. Sample / example offers only."}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","link","3",{"rel":"canonical","href":"https://mjworkspace.com/bestdeals/category/freebies/"}],["$","meta","4",{"property":"og:title","content":"Freebies & Coupons"}],["$","meta","5",{"property":"og:description","content":"Free samples, welcome coupons, and no-cost offers. Sample / example offers only."}],["$","meta","6",{"property":"og:url","content":"https://mjworkspace.com/bestdeals/category/freebies/"}],["$","meta","7",{"property":"og:site_name","content":"Best Deals"}],["$","meta","8",{"property":"og:image","content":"https://mjworkspace.com/bestdeals/og/category-freebies.png"}],["$","meta","9",{"property":"og:image:width","content":"1200"}],["$","meta","10",{"property":"og:image:height","content":"630"}],["$","meta","11",{"property":"og:image:alt","content":"Freebies & Coupons"}],["$","meta","12",{"property":"og:type","content":"website"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Freebies & Coupons"}],["$","meta","15",{"name":"twitter:description","content":"Free samples, welcome coupons, and no-cost offers. Sample / example offers only."}],["$","meta","16",{"name":"twitter:image","content":"https://mjworkspace.com/bestdeals/og/category-freebies.png"}],["$","link","17",{"rel":"icon","href":"/bestdeals/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","18",{"rel":"icon","href":"/bestdeals/icon.svg?icon.3fb0ptohwyx4_.svg","sizes":"any","type":"image/svg+xml"}],["$","$L16","19",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$8"}},"a":"$@18","u":"$@19","b":"u0zApKIhnbGx0UUXxj-ou"}
+10:null
+19:true
+8:300
+8:C
+18:0
+a:"$undefined"
+6:"$undefined"
+17:"$undefined"
+11:"$undefined"

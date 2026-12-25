@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /familysearch/
+
+Host: https://mjworkspace.com/yourhistory/genealogy
+Sitemap: https://mjworkspace.com/yourhistory/genealogy/sitemap.xml

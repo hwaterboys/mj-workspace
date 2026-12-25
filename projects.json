@@ -20,12 +20,12 @@
       "summary": "At-home sports drills by age, with a 20-minute practice builder."
     },
     {
-      "name": "Travel Website",
+      "name": "CityTrip (travel guide)",
       "slug": "travel",
       "icon": "icons/travel.svg",
       "status": "preview",
       "externalUrl": null,
-      "summary": "Trip ideas, itineraries, and places worth the journey."
+      "summary": "Free US city travel guides with maps, photos, prices, and a trip planner for 25 cities."
     },
     {
       "name": "Best Deals",
@@ -33,15 +33,15 @@
       "icon": "icons/bestdeals.svg",
       "status": "preview",
       "externalUrl": null,
-      "summary": "A roundup of deals worth a second look."
+      "summary": "Sample daily deals for cruises, travel, tech, stores, and more."
     },
     {
-      "name": "Cars Website",
+      "name": "Cars by Year",
       "slug": "cars",
       "icon": "icons/cars.svg",
       "status": "preview",
       "externalUrl": null,
-      "summary": "Cars, comparisons, and notes from the road."
+      "summary": "The best seller, biggest story, and top auction car of every year since 1900."
     },
     {
       "name": "Your History",
@@ -52,20 +52,20 @@
       "summary": "Enter your birth year or birthdate to see the history of every year you’ve lived."
     },
     {
-      "name": "Dating Information Website",
+      "name": "TheRightPlace",
       "slug": "datinginfo",
       "icon": "icons/datinginfo.svg",
       "status": "preview",
       "externalUrl": null,
-      "summary": "Clear, practical information about dating."
+      "summary": "Relationship-focused guidance on where to meet someone who shares your values."
     },
     {
-      "name": "Subscription Hike Tracker",
+      "name": "SubScope",
       "slug": "subscriptionhiketracker",
       "icon": "icons/subscriptionhiketracker.svg",
       "status": "preview",
       "externalUrl": null,
-      "summary": "Track subscription price increases before they add up."
+      "summary": "Subscription price hikes, TradeOff prescription costs, and labeled sample deals."
     },
     {
       "name": "Authentically You",
@@ -82,6 +82,14 @@
       "status": "preview",
       "externalUrl": null,
       "summary": "Compare how outlets cover the same story, with quoted bias evidence and primary-source facts."
+    },
+    {
+      "name": "Common Ground in Christ",
+      "slug": "religion",
+      "icon": "icons/religion.svg",
+      "status": "preview",
+      "externalUrl": null,
+      "summary": "What the world's faiths share, in the light of Jesus Christ."
     }
   ],
   "liveSites": [

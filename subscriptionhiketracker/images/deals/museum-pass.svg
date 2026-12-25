@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 800 500" role="img" aria-label="Museum Pass sample illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2a2438"/>
+      <stop offset="100%" stop-color="#4a3e6a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="700" cy="-20" r="220" fill="#e0c878" opacity="0.18"/>
+  <circle cx="40" cy="480" r="160" fill="#e0c878" opacity="0.12"/>
+  
+  <rect x="220" y="180" width="360" height="260" fill="rgba(255,255,255,0.12)"/>
+  <polygon points="200,180 400,80 600,180" fill="rgba(255,255,255,0.18)"/>
+  <rect x="280" y="230" width="50" height="50" fill="rgba(255,255,255,0.18)"/>
+  <rect x="370" y="230" width="50" height="50" fill="rgba(255,255,255,0.18)"/>
+  <rect x="460" y="230" width="50" height="50" fill="rgba(255,255,255,0.18)"/>
+  <rect x="370" y="330" width="60" height="110" fill="rgba(255,255,255,0.2)"/>
+
+  <text x="48" y="70" fill="#f8efd4" font-family="Georgia, 'Times New Roman', serif" font-size="18" letter-spacing="4" opacity="0.85">SAMPLE DEAL</text>
+  <text x="48" y="430" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="600">Museum Pass</text>
+  <text x="48" y="468" fill="#f8efd4" font-family="system-ui, sans-serif" font-size="20" opacity="0.9">Weekend 2-for-1</text>
+</svg>

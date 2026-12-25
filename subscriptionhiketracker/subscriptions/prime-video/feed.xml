@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>SubScope — Amazon Prime Video changes</title>
+  <subtitle>Subscription price hikes, new paywalls and features moved to premium. Every entry is sourced.</subtitle>
+  <id>https://mjworkspace.com/subscriptionhiketracker/subscriptions/prime-video/feed.xml</id>
+  <link rel="self" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/prime-video/feed.xml"/>
+  <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/prime-video"/>
+  <updated>2026-03-13T00:00:00.000Z</updated>
+  <author><name>SubScope</name></author>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/prime-video#prime-video-2026-03-ultra</id>
+    <category term="subscriptions"/>
+    <title>Amazon Prime Video: Ad-free add-on up to $4.99, renamed &quot;Ultra&quot; (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/prime-video#prime-video-2026-03-ultra"/>
+    <link rel="related" href="https://www.cnbc.com/2026/03/13/amazon-to-hike-price-of-ad-free-prime-video-tier-by-2-a-month.html"/>
+    <published>2026-03-13T00:00:00Z</published>
+    <updated>2026-03-13T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Ad-free add-on: +$2.99/mo → &lt;b&gt;+$4.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The ad-free option was renamed Prime Video Ultra and adds 4K, Dolby Atmos, five streams and 100 downloads.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.cnbc.com/2026/03/13/amazon-to-hike-price-of-ad-free-prime-video-tier-by-2-a-month.html&quot;&gt;CNBC&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/prime-video#prime-video-2026-03-4k</id>
+    <category term="subscriptions"/>
+    <title>Amazon Prime Video: 4K/UHD pulled from the included ads tier (Moved to premium)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/prime-video#prime-video-2026-03-4k"/>
+    <link rel="related" href="https://arstechnica.com/gadgets/2026/03/amazon-will-increase-ad-free-prime-video-prices-by-2-per-month-on-april-10/"/>
+    <published>2026-03-13T00:00:00Z</published>
+    <updated>2026-03-13T00:00:00Z</updated>
+    <category term="moved_to_premium" label="Moved to premium"/>
+    <content type="html">&lt;p&gt;Prime members on the included ad-supported tier lost 4K support on April 10, 2026; it now needs the $4.99/mo Ultra add-on.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://arstechnica.com/gadgets/2026/03/amazon-will-increase-ad-free-prime-video-prices-by-2-per-month-on-april-10/&quot;&gt;Ars Technica&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/prime-video#prime-video-2024-02-dolby</id>
+    <category term="subscriptions"/>
+    <title>Amazon Prime Video: Dolby Vision and Dolby Atmos moved to the ad-free add-on (Moved to premium)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/prime-video#prime-video-2024-02-dolby"/>
+    <link rel="related" href="https://www.theverge.com/24071417/amazon-prime-video-no-dolby-vision-atmos"/>
+    <published>2024-02-12T00:00:00Z</published>
+    <updated>2024-02-12T00:00:00Z</updated>
+    <category term="moved_to_premium" label="Moved to premium"/>
+    <content type="html">&lt;p&gt;Subscribers who don't pay the $2.99/mo ad-free add-on now get HDR10+ and Dolby Digital 5.1 instead of Dolby Vision and Dolby Atmos. Amazon confirmed the change only after press reports.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.theverge.com/24071417/amazon-prime-video-no-dolby-vision-atmos&quot;&gt;The Verge&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/prime-video#prime-video-2024-01-ads</id>
+    <category term="subscriptions"/>
+    <title>Amazon Prime Video: Ads added to every plan; ad-free now costs extra (New paywall)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/prime-video#prime-video-2024-01-ads"/>
+    <link rel="related" href="https://arstechnica.com/gadgets/2024/02/prime-video-cuts-dolby-vision-atmos-support-from-ad-tier-and-didnt-tell-subs/"/>
+    <published>2024-01-29T00:00:00Z</published>
+    <updated>2024-01-29T00:00:00Z</updated>
+    <category term="new_paywall" label="New paywall"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Ad-free add-on: Included → &lt;b&gt;+$2.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Instead of launching a cheaper ad tier, Amazon put ads into the existing Prime Video subscription and charged $2.99/mo extra to remove them.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://arstechnica.com/gadgets/2024/02/prime-video-cuts-dolby-vision-atmos-support-from-ad-tier-and-didnt-tell-subs/&quot;&gt;Ars Technica&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>SubScope — Netflix changes</title>
+  <subtitle>Subscription price hikes, new paywalls and features moved to premium. Every entry is sourced.</subtitle>
+  <id>https://mjworkspace.com/subscriptionhiketracker/subscriptions/netflix/feed.xml</id>
+  <link rel="self" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/netflix/feed.xml"/>
+  <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/netflix"/>
+  <updated>2026-03-26T00:00:00.000Z</updated>
+  <author><name>SubScope</name></author>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/netflix#netflix-2026-03-hike</id>
+    <category term="subscriptions"/>
+    <title>Netflix: Every plan up again, including extra members (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/netflix#netflix-2026-03-hike"/>
+    <link rel="related" href="https://www.cbsnews.com/news/netflix-price-increase-2026-subscription-fees/"/>
+    <published>2026-03-26T00:00:00Z</published>
+    <updated>2026-03-26T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Standard with ads: $7.99/mo → &lt;b&gt;$8.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Standard: $17.99/mo → &lt;b&gt;$19.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium: $24.99/mo → &lt;b&gt;$26.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Extra member (no ads): $8.99/mo → &lt;b&gt;$9.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Second hike in about 14 months. Extra members with ads went from $6.99 to $7.99. New prices applied to new members right away; existing members were notified in the following weeks.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.cbsnews.com/news/netflix-price-increase-2026-subscription-fees/&quot;&gt;CBS News&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/netflix#netflix-2025-01-hike</id>
+    <category term="subscriptions"/>
+    <title>Netflix: Price hike across most plans, including the first on the ad tier (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/netflix#netflix-2025-01-hike"/>
+    <link rel="related" href="https://www.cnbc.com/2025/01/21/netflix-raises-prices.html"/>
+    <published>2025-01-21T00:00:00Z</published>
+    <updated>2025-01-21T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Standard with ads: $6.99/mo → &lt;b&gt;$7.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Standard: $15.49/mo → &lt;b&gt;$17.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium: $22.99/mo → &lt;b&gt;$24.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Extra member (outside household): $7.99/mo → &lt;b&gt;$8.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Announced alongside Q4 2024 earnings. Also applied in Canada, Portugal and Argentina.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.cnbc.com/2025/01/21/netflix-raises-prices.html&quot;&gt;CNBC&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/netflix#netflix-2023-10-hike</id>
+    <category term="subscriptions"/>
+    <title>Netflix: Basic and Premium prices raised (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/netflix#netflix-2023-10-hike"/>
+    <link rel="related" href="https://www.theverge.com/2023/10/18/23922319/netflix-q3-earnings-2023-price-hike-increase-basic-premium"/>
+    <published>2023-10-18T00:00:00Z</published>
+    <updated>2023-10-18T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Basic (existing members only): $9.99/mo → &lt;b&gt;$11.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium: $19.99/mo → &lt;b&gt;$22.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Basic was already closed to new members by then; the hike applied to existing Basic subscribers. Standard ($15.49) and Standard with Ads ($6.99) were unchanged.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.theverge.com/2023/10/18/23922319/netflix-q3-earnings-2023-price-hike-increase-basic-premium&quot;&gt;The Verge&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/netflix#netflix-2023-07-basic-removed</id>
+    <category term="subscriptions"/>
+    <title>Netflix: Basic ad-free plan dropped for new members (Moved to premium)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/netflix#netflix-2023-07-basic-removed"/>
+    <link rel="related" href="https://arstechnica.com/gadgets/2023/07/netflix-kills-basic-plan-making-its-cheapest-ad-free-tier-15-49/"/>
+    <published>2023-07-19T00:00:00Z</published>
+    <updated>2023-07-19T00:00:00Z</updated>
+    <category term="moved_to_premium" label="Moved to premium"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Cheapest ad-free plan for new members: $9.99/mo (Basic) → &lt;b&gt;$15.49/mo (Standard)&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The $9.99 Basic plan is no longer available to new or rejoining US members. Existing Basic subscribers were grandfathered until they change plans or cancel.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://arstechnica.com/gadgets/2023/07/netflix-kills-basic-plan-making-its-cheapest-ad-free-tier-15-49/&quot;&gt;Ars Technica&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/netflix#netflix-2023-05-paid-sharing</id>
+    <category term="subscriptions"/>
+    <title>Netflix: Sharing outside your household now costs extra (New paywall)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/netflix#netflix-2023-05-paid-sharing"/>
+    <link rel="related" href="https://www.theverge.com/2023/5/23/23734725/netflix-password-sharing-us-pricing-streaming"/>
+    <published>2023-05-23T00:00:00Z</published>
+    <updated>2023-05-23T00:00:00Z</updated>
+    <category term="new_paywall" label="New paywall"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Extra member (outside household): — → &lt;b&gt;$7.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Netflix began enforcing paid sharing in the US. Standard subscribers can add one extra member and Premium up to two, each for $7.99/mo. Basic and Standard with Ads plans cannot add extra members.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.theverge.com/2023/5/23/23734725/netflix-password-sharing-us-pricing-streaming&quot;&gt;The Verge&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/netflix#netflix-2022-01-hike</id>
+    <category term="subscriptions"/>
+    <title>Netflix: All plans up $1 to $2; 4K Premium hits $19.99 (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/netflix#netflix-2022-01-hike"/>
+    <link rel="related" href="https://www.cnbc.com/2022/01/14/netflix-raises-prices-in-us-and-canada-stock-pops.html"/>
+    <published>2022-01-14T00:00:00Z</published>
+    <updated>2022-01-14T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Basic: $8.99/mo → &lt;b&gt;$9.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Standard: $13.99/mo → &lt;b&gt;$15.49/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium: $17.99/mo → &lt;b&gt;$19.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Effective immediately for new members; existing members got 30 days notice.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.cnbc.com/2022/01/14/netflix-raises-prices-in-us-and-canada-stock-pops.html&quot;&gt;CNBC&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/netflix#netflix-2020-10-hike</id>
+    <category term="subscriptions"/>
+    <title>Netflix: Standard and Premium up; Basic unchanged (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/netflix#netflix-2020-10-hike"/>
+    <link rel="related" href="https://www.cnbc.com/2020/10/29/netflix-raises-prices-of-its-standard-and-premium-monthly-plans.html"/>
+    <published>2020-10-29T00:00:00Z</published>
+    <updated>2020-10-29T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Standard: $12.99/mo → &lt;b&gt;$13.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium: $15.99/mo → &lt;b&gt;$17.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Basic: $8.99/mo → &lt;b&gt;$8.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;New members paid the new prices immediately; existing members were notified 30 days before their bill changed.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.cnbc.com/2020/10/29/netflix-raises-prices-of-its-standard-and-premium-monthly-plans.html&quot;&gt;CNBC&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/netflix#netflix-2019-01-hike</id>
+    <category term="subscriptions"/>
+    <title>Netflix: Every US plan goes up, the biggest hike yet (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/netflix#netflix-2019-01-hike"/>
+    <link rel="related" href="https://www.npr.org/2019/01/15/685741087/netflix-increases-subscription-prices-as-it-churns-out-original-content"/>
+    <published>2019-01-15T00:00:00Z</published>
+    <updated>2019-01-15T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Basic: $7.99/mo → &lt;b&gt;$8.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Standard: $10.99/mo → &lt;b&gt;$12.99/mo&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Premium: $13.99/mo → &lt;b&gt;$15.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Netflix raised all three US plans. New members paid immediately and existing members moved over in the following months.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.npr.org/2019/01/15/685741087/netflix-increases-subscription-prices-as-it-churns-out-original-content&quot;&gt;NPR&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

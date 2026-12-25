@@ -1,0 +1,74 @@
+[
+  {
+    "id": "aparicio-2023",
+    "topic": "retail",
+    "title": "The pricing strategies of online grocery retailers",
+    "authors": "Aparicio, Metzman & Rigobon",
+    "publisher": "Quantitative Marketing and Economics",
+    "date": "2023-11-28",
+    "url": "https://link.springer.com/article/10.1007/s11129-023-09273-w",
+    "findings": [
+      "Walmart Grocery and AmazonFresh set different prices for the same product depending on the delivery ZIP code.",
+      "Example: a 12-pack of Diet Coke on Walmart Grocery was sometimes $5.50 in New York and $3.40 in Atlanta at the same time (and sometimes $5.50 in both).",
+      "Across both retailers, about 25% of products had price differences between delivery ZIP codes above 20%; about 30% had little or no difference."
+    ],
+    "examples": [
+      {
+        "item": "Diet Coke, 12-pack",
+        "retailer": "Walmart Grocery (online)",
+        "location": "New York",
+        "price": "$5.50",
+        "when": "Study period (as published 2023)"
+      },
+      {
+        "item": "Diet Coke, 12-pack",
+        "retailer": "Walmart Grocery (online)",
+        "location": "Atlanta",
+        "price": "$3.40",
+        "when": "Same time as NY price"
+      }
+    ]
+  },
+  {
+    "id": "cavallo-2018",
+    "topic": "retail",
+    "title": "More Amazon Effects: Online Competition and Pricing Behaviors",
+    "authors": "Alberto Cavallo",
+    "publisher": "NBER Working Paper 25138 (summary in NBER Digest)",
+    "date": "2018-12-27",
+    "url": "https://www.nber.org/digest/jan19/e-commerce-and-pricing-behavior-traditional-retailers",
+    "findings": [
+      "Across ZIP codes, prices at Walmart, Safeway and Best Buy (combined) were identical 78% of the time, compared with 91% for Amazon.",
+      "Almost all of the geographic variation was in food and beverages; electronics were priced nearly uniformly.",
+      "Walmart products easy to find on Amazon were more likely to be priced the same everywhere."
+    ]
+  },
+  {
+    "id": "dellavigna-gentzkow",
+    "topic": "retail",
+    "title": "Uniform Pricing in U.S. Retail Chains",
+    "authors": "DellaVigna & Gentzkow",
+    "publisher": "NBER Working Paper 23996 / Quarterly Journal of Economics (2019)",
+    "date": "2018-02-22",
+    "url": "https://www.nber.org/digest/mar18/effects-uniform-pricing-us-retail-chains",
+    "findings": [
+      "Using 2006–14 store scanner data, most of 73 food chains plus mass-merchandise and drug chains charged nearly the same prices across stores, despite big differences in local income.",
+      "For 11 food chains and two drugstore chains, prices varied by large geographic zones.",
+      "Mass-merchandise and drug chains roughly doubled their pricing flexibility between 2006–08 and 2012–14."
+    ]
+  },
+  {
+    "id": "ct-zone-pricing-2009",
+    "topic": "gas",
+    "title": "Zone Pricing (OLR Research Report 2009-R-0011)",
+    "authors": "Connecticut Office of Legislative Research",
+    "publisher": "Connecticut General Assembly",
+    "date": "2009-01-02",
+    "url": "https://www.cga.ct.gov/2009/rpt/2009-R-0011.htm",
+    "findings": [
+      "Zone pricing: suppliers sell the same brand and grade of gasoline to stations at different wholesale prices depending on a private \"price zone\", which feeds into different pump prices.",
+      "Mobil told Connecticut legislators in 1997 it had 46 price zones in the state, with differences of 2 to 5 cents a gallon at the time.",
+      "Suppliers don't disclose zone boundaries or price differences; a 2001 FTC statement found no evidence that refiners coordinated their zones."
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>SubScope — YouTube TV changes</title>
+  <subtitle>Subscription price hikes, new paywalls and features moved to premium. Every entry is sourced.</subtitle>
+  <id>https://mjworkspace.com/subscriptionhiketracker/subscriptions/youtube-tv/feed.xml</id>
+  <link rel="self" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/youtube-tv/feed.xml"/>
+  <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/youtube-tv"/>
+  <updated>2024-12-12T00:00:00.000Z</updated>
+  <author><name>SubScope</name></author>
+  <entry>
+    <id>https://mjworkspace.com/subscriptionhiketracker/apps/youtube-tv#youtube-tv-2024-12-hike</id>
+    <category term="subscriptions"/>
+    <title>YouTube TV: Base plan up $10 to $82.99 (Price hike)</title>
+    <link rel="alternate" href="https://mjworkspace.com/subscriptionhiketracker/subscriptions/youtube-tv#youtube-tv-2024-12-hike"/>
+    <link rel="related" href="https://www.theverge.com/2024/12/12/24319585/youtube-tv-2024-subscription-price-increase-82-99"/>
+    <published>2024-12-12T00:00:00Z</published>
+    <updated>2024-12-12T00:00:00Z</updated>
+    <category term="price_hike" label="Price hike"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Base plan: $72.99/mo → &lt;b&gt;$82.99/mo&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Immediate for new subscribers; existing subscribers from their first bill after Jan 13, 2025.&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://www.theverge.com/2024/12/12/24319585/youtube-tv-2024-subscription-price-increase-82-99&quot;&gt;The Verge&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

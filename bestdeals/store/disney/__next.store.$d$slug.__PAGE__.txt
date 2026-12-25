@@ -1,0 +1,29 @@
+2:"$Sreact.fragment"
+3:"/bestdeals/_next/static/chunks/28ybvw75lirfi.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+c:"/bestdeals/_next/static/chunks/2jkoix_kfx-ro.js"
+d:I[74576,["$3","$c"],"DealListing"]
+e:I[97367,["$3"],"OutletBoundary"]
+f:"$Sreact.suspense"
+12:"ViewportBoundary"
+13:I[97367,["$3"],"$12"]
+14:"MetadataBoundary"
+15:I[97367,["$3"],"$14"]
+16:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"mx-auto max-w-7xl px-4 sm:px-6 py-10","children":[["$","p",null,{"className":"text-xs uppercase tracking-[0.25em] text-gold font-semibold","children":"Store"}],["$","h1",null,{"className":"font-display text-4xl sm:text-5xl mt-2","children":"Disney+"}],["$","p",null,{"className":"mt-3 max-w-2xl text-ink-soft","children":["Example offers tagged to ","Disney+",". Prices are demonstration data, not live store promotions."]}],["$","div",null,{"className":"mt-8","children":["$","$Ld",null,{"deals":[{"id":"sub-disney-bundle","slug":"streaming-bundle-3-months","title":"Streaming Bundle — 3 Months","description":"Sample discounted prepaid quarter of a family streaming bundle. Not a live subscription offer.","storeId":"disney","categoryId":"subscriptions","originalPrice":45,"dealPrice":19.99,"currency":"USD","image":"/images/deals/streaming-bundle.svg","destinationUrl":"https://www.disneyplus.com/","expiresAt":"2026-12-25T20:59:00-06:00","createdAt":"2026-11-28T15:00:00-06:00","isSample":true,"audiences":["student"],"tags":["streaming","bundle"],"status":"active","source":"manual","expiresInDays":20}],"heading":"Disney+ sample deals","headingLevel":"h2"}]}]]}],[["$","script","script-0",{"src":"/bestdeals/_next/static/chunks/2jkoix_kfx-ro.js","async":true}]],["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$8"}}]]
+9:[["children",{"s":{"n":"slug","t":"d","k":"disney","s":[]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$7","s":"$8"},"c":"$Qb"}]]
+1:[["children",{"s":"store","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Disney+ deals · Best Deals"}],["$","meta","1",{"name":"description","content":"Sample Best Deals listings associated with Disney+. Example data only."}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","link","3",{"rel":"canonical","href":"https://mjworkspace.com/bestdeals/store/disney/"}],["$","meta","4",{"property":"og:title","content":"Disney+ deals"}],["$","meta","5",{"property":"og:description","content":"Sample Best Deals listings associated with Disney+. Example data only."}],["$","meta","6",{"property":"og:url","content":"https://mjworkspace.com/bestdeals/store/disney/"}],["$","meta","7",{"property":"og:site_name","content":"Best Deals"}],["$","meta","8",{"property":"og:image","content":"https://mjworkspace.com/bestdeals/og/store-disney.png"}],["$","meta","9",{"property":"og:image:width","content":"1200"}],["$","meta","10",{"property":"og:image:height","content":"630"}],["$","meta","11",{"property":"og:image:alt","content":"Disney+ deals"}],["$","meta","12",{"property":"og:type","content":"website"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Disney+ deals"}],["$","meta","15",{"name":"twitter:description","content":"Sample Best Deals listings associated with Disney+. Example data only."}],["$","meta","16",{"name":"twitter:image","content":"https://mjworkspace.com/bestdeals/og/store-disney.png"}],["$","link","17",{"rel":"icon","href":"/bestdeals/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","18",{"rel":"icon","href":"/bestdeals/icon.svg?icon.3fb0ptohwyx4_.svg","sizes":"any","type":"image/svg+xml"}],["$","$L16","19",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$8"}},"a":"$@18","u":"$@19","b":"u0zApKIhnbGx0UUXxj-ou"}
+10:null
+19:true
+8:300
+8:C
+18:0
+a:"$undefined"
+6:"$undefined"
+17:"$undefined"
+11:"$undefined"

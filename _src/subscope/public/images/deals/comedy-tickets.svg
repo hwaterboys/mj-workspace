@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 800 500" role="img" aria-label="Comedy Night sample illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2a1020"/>
+      <stop offset="100%" stop-color="#6a2048"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="700" cy="-20" r="220" fill="#f0b060" opacity="0.18"/>
+  <circle cx="40" cy="480" r="160" fill="#f0b060" opacity="0.12"/>
+  
+  <rect x="370" y="140" width="60" height="160" rx="30" fill="rgba(255,255,255,0.2)"/>
+  <path d="M330 240 C 330 320, 470 320, 470 240" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="12"/>
+  <line x1="400" y1="320" x2="400" y2="400" stroke="rgba(255,255,255,0.3)" stroke-width="12"/>
+  <line x1="340" y1="400" x2="460" y2="400" stroke="rgba(255,255,255,0.3)" stroke-width="12" stroke-linecap="round"/>
+
+  <text x="48" y="70" fill="#ffe8c8" font-family="Georgia, 'Times New Roman', serif" font-size="18" letter-spacing="4" opacity="0.85">SAMPLE DEAL</text>
+  <text x="48" y="430" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="600">Comedy Night</text>
+  <text x="48" y="468" fill="#ffe8c8" font-family="system-ui, sans-serif" font-size="20" opacity="0.9">Two tickets</text>
+</svg>

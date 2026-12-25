@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://mjworkspace.com/bestdeals/sitemap.xml
