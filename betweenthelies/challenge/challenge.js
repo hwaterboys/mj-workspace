@@ -49,13 +49,21 @@
   }
 
   function showErrors(errors) {
+    errorsBox.replaceChildren();
     if (!errors.length) {
       errorsBox.hidden = true;
-      errorsBox.textContent = "";
       return;
     }
+    var list = document.createElement("ul");
+    errors.forEach(function (message) {
+      var item = document.createElement("li");
+      item.textContent = message;
+      list.appendChild(item);
+    });
+    errorsBox.appendChild(list);
     errorsBox.hidden = false;
-    errorsBox.textContent = errors.join(" ");
+    errorsBox.focus({ preventScroll: true });
+    errorsBox.scrollIntoView({ block: "start", behavior: "instant" });
   }
 
   function formatChallenge(data) {
@@ -183,7 +191,8 @@
     setCopyStatus("", false);
 
     preview.hidden = false;
-    preview.focus();
+    preview.focus({ preventScroll: true });
+    preview.scrollIntoView({ block: "start", behavior: "instant" });
   });
 
   copyButton.addEventListener("click", copyChallenge);

@@ -429,12 +429,27 @@ th, td {
 }
 
 .form-errors {
-  margin: 0;
+  margin: 0 0 16px;
   padding: 12px 14px;
   border-radius: 12px;
   background: var(--warn-bg);
   color: var(--warn);
   border: 1px solid #e2b48a;
+  scroll-margin-top: 96px;
+}
+
+.form-errors ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.form-errors:focus {
+  outline: 2px solid var(--warn);
+  outline-offset: 2px;
+}
+
+.preview-panel {
+  scroll-margin-top: 96px;
 }
 
 .form-errors[hidden],
@@ -472,6 +487,8 @@ th, td {
   .footer-inner { align-items: flex-start; flex-direction: column; padding: 14px 0; }
   .nav { width: 100%; }
   .footer-links { justify-content: flex-start; }
+  .form-errors,
+  .preview-panel { scroll-margin-top: 148px; }
 }
 
 @media (max-width: 640px) {
