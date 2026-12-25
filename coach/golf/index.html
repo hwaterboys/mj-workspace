@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Golf at-home drills · Coach: At-Home Sports Drills</title>
+  <meta name="description" content="At-home Golf drills by age, with step-by-step instructions, safety notes, filters, and a 20-minute practice builder.">
+  <link rel="canonical" href="https://mjworkspace.com/coach/golf/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Coach: At-Home Sports Drills">
+  <meta property="og:title" content="Golf at-home drills · Coach: At-Home Sports Drills">
+  <meta property="og:description" content="At-home Golf drills by age, with step-by-step instructions, safety notes, filters, and a 20-minute practice builder.">
+  <meta property="og:url" content="https://mjworkspace.com/coach/golf/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Golf at-home drills · Coach: At-Home Sports Drills">
+  <meta name="twitter:description" content="At-home Golf drills by age, with step-by-step instructions, safety notes, filters, and a 20-minute practice builder.">
+  <link rel="icon" href="/coach/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/coach/css/styles.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"MJ Workspace","item":"https://mjworkspace.com/"},{"@type":"ListItem","position":2,"name":"Coach","item":"https://mjworkspace.com/coach/"},{"@type":"ListItem","position":3,"name":"Golf","item":"https://mjworkspace.com/coach/golf/"}]}</script>
+</head>
+<body data-page="sport" data-sport="golf">
+  <div class="print-header" aria-hidden="true">Coach: At-Home Sports Drills · At-home drills</div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/coach/" aria-label="Coach: At-Home Sports Drills home">
+        <span class="brand-mark" aria-hidden="true">C</span>
+        <span class="brand-text">Coach: <strong>At-Home Sports Drills</strong></span>
+      </a>
+      <nav class="header-nav" aria-label="Main">
+        <a class="hub-link" href="/">MJ Workspace</a>
+        <a class="nav-btn" href="/coach/">Find drills</a>
+        <a class="nav-btn" id="favNavBtn" href="/coach/favorites/">
+          ★ Favorites <span class="fav-count" id="favCount">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+  <nav class="breadcrumbs wrap" aria-label="Breadcrumb"><ol><li><a href="/">MJ Workspace</a></li><li><a href="/coach/">Coach</a></li><li aria-current="page">Golf</li></ol></nav>
+  <main id="main">
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="wrap hero-inner">
+        <p class="eyebrow">Golf · home practice</p>
+        <h1 id="heroTitle">Golf drills</h1>
+        <p class="lede">Practical golf drills for home, matched to age, with steps, tips, and safety notes.</p>
+        <form class="search-card" id="searchForm" autocomplete="off" novalidate>
+          <div class="field field-sport">
+            <label for="sportInput">Sport</label>
+            <div class="combo" id="sportCombo">
+              <input id="sportInput" type="text" placeholder="e.g. Basketball, soccer, baseball…" role="combobox"
+                     aria-autocomplete="list" aria-expanded="false" aria-controls="sportList" spellcheck="false" value="Golf">
+              <ul id="sportList" class="combo-list" role="listbox" aria-label="Sport suggestions" hidden></ul>
+            </div>
+          </div>
+          <div class="field field-age">
+            <label for="ageInput">Athlete's age</label>
+            <div class="age-row">
+              <input id="ageInput" type="number" min="3" max="99" inputmode="numeric" placeholder="Age">
+              <span class="or" aria-hidden="true">or</span>
+              <div class="age-groups" role="radiogroup" aria-label="Age group" id="ageGroups"><a class="age-chip" role="radio" aria-checked="false" data-group="5-7" href="/coach/golf/5-7/">5-7</a><a class="age-chip" role="radio" aria-checked="false" data-group="8-10" href="/coach/golf/8-10/">8-10</a><a class="age-chip" role="radio" aria-checked="false" data-group="11-13" href="/coach/golf/11-13/">11-13</a><a class="age-chip" role="radio" aria-checked="false" data-group="14-18" href="/coach/golf/14-18/">14-18</a><a class="age-chip" role="radio" aria-checked="false" data-group="adult" href="/coach/golf/adult/">Adult</a></div>
+            </div>
+          </div>
+          <button class="btn btn-primary btn-go" type="submit">Show drills <span aria-hidden="true">→</span></button>
+          <p class="form-msg" id="formMsg" role="alert"></p>
+        </form>
+      </div>
+    </section>
+    <section class="wrap results" id="results" aria-labelledby="resultsTitle">
+      <div class="results-head">
+        <div>
+          <p class="eyebrow dark" id="resultsEyebrow">All ages</p>
+          <h2 id="resultsTitle" class="results-title"><span aria-hidden="true">⛳</span> Golf drills</h2>
+          <p class="results-sub" id="resultsCount" aria-live="polite">9 drills you can do at home</p>
+        </div>
+        <div class="results-actions">
+          <button type="button" class="btn btn-accent" id="buildPracticeBtn">⚡ Build a 20-minute home practice</button>
+          <button type="button" class="btn btn-ghost" id="printAllBtn">🖨 Print drills</button>
+        </div>
+      </div>
+      <div class="notice" id="unknownNotice" hidden role="status"></div>
+      <div class="notice notice-safety" id="safetyNotice" hidden></div>
+      <p class="age-links"><a class="age-chip" href="/coach/golf/5-7/">Ages 5–7</a><a class="age-chip" href="/coach/golf/8-10/">Ages 8–10</a><a class="age-chip" href="/coach/golf/11-13/">Ages 11–13</a><a class="age-chip" href="/coach/golf/14-18/">Ages 14–18</a><a class="age-chip" href="/coach/golf/adult/">Adult (19+)</a></p>
+      <form class="filters" id="filters" aria-label="Filter drills">
+        <div class="filter">
+          <label for="fAge">Age group</label>
+          <select id="fAge"><option value="all" selected>All ages</option><option value="5-7">Ages 5–7</option><option value="8-10">Ages 8–10</option><option value="11-13">Ages 11–13</option><option value="14-18">Ages 14–18</option><option value="adult">Adult (19+)</option></select>
+        </div>
+        <div class="filter">
+          <label for="fCategory">Skill</label>
+          <select id="fCategory"><option value="">All skills</option><option value="Putting">Putting</option><option value="Chipping">Chipping</option><option value="Full Swing">Full Swing</option><option value="Mobility">Mobility</option></select>
+        </div>
+        <div class="filter">
+          <label for="fEquip">Equipment</label>
+          <select id="fEquip">
+            <option value="">Any equipment</option>
+            <option value="none">No equipment</option>
+            <option value="household">Household items or less</option>
+            <option value="gear">Basic sports gear</option>
+          </select>
+        </div>
+        <div class="filter">
+          <label for="fSpace">Where</label>
+          <select id="fSpace">
+            <option value="">Indoor or outdoor</option>
+            <option value="indoor">Indoor</option>
+            <option value="outdoor">Outdoor (backyard / driveway)</option>
+          </select>
+        </div>
+        <div class="filter">
+          <label for="fDuration">Time</label>
+          <select id="fDuration">
+            <option value="">Any length</option>
+            <option value="short">5 min or less</option>
+            <option value="medium">6–8 min</option>
+            <option value="long">9+ min</option>
+          </select>
+        </div>
+        <button type="button" class="btn btn-link" id="resetFilters">Reset filters</button>
+      </form>
+      <section class="practice" id="practicePlan" hidden aria-labelledby="practiceTitle" tabindex="-1"></section>
+      <div class="drill-grid" id="drillGrid">
+        <article class="drill-card" id="card-golf-gate" data-id="golf-gate" style="--cat:#1d4ed8;--cat-bg:#e6efff" aria-labelledby="t-golf-gate">
+        <div class="drill-top"><div class="drill-tags">
+          
+          <span class="tag tag-cat">Putting</span><span class="tag tag-Beginner">Beginner</span></div>
+          <h3 class="drill-name" id="t-golf-gate"><a href="/coach/golf/drills/putting-gate-drill/">Putting Gate Drill</a></h3>
+          <dl class="meta">
+            <div><dt>Ages</dt><dd>5+</dd></div>
+            <div><dt>Time</dt><dd>~6 min</dd></div>
+            <div><dt>Space</dt><dd>Indoor</dd></div>
+            <div><dt>Gear</dt><dd>Basic sports gear</dd></div>
+            <div class="full"><dt>Need</dt><dd>Putter, Golf ball, 2 books, cans, or tees</dd></div>
+            <div class="full"><dt>Reps</dt><dd>3 x 10 putts</dd></div>
+          </dl></div>
+        <details><summary>How to do it</summary><div class="drill-body">
+          <h4>Steps</h4><ol><li>On carpet, set two books just wider than your putter head (about an inch each side).</li><li>Place the ball between them.</li><li>Putt toward a target (a cup on its side or a coin) without touching the books.</li><li>Keep your eyes over the ball and rock your shoulders like a pendulum.</li></ol>
+          <h4>Coaching tips</h4><ul><li>Keep your head still until the ball is gone.</li></ul>
+          <h4>Common mistakes</h4><ul><li>Flicking the wrists; decelerating through the ball.</li></ul>
+          <div class="safety-box"><h4>Safety</h4><p style="margin:0">Indoor-friendly: putting only.</p></div>
+          <div class="progress-box"><h4>Level up</h4><p style="margin:0">Narrow the gate; move the target farther away.</p></div>
+        </div></details>
+        <div class="drill-actions">
+          <button type="button" class="btn btn-ghost btn-sm fav-btn" data-fav="golf-gate" aria-pressed="false" aria-label="Save Putting Gate Drill to favorites">☆ Save</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-print="golf-gate" aria-label="Print Putting Gate Drill">🖨 Print</button>
+          <a class="btn btn-ghost btn-sm" href="/coach/golf/drills/putting-gate-drill/">View drill</a>
+        </div></article>
+        <article class="drill-card" id="card-golf-ladder" data-id="golf-ladder" style="--cat:#1d4ed8;--cat-bg:#e6efff" aria-labelledby="t-golf-ladder">
+        <div class="drill-top"><div class="drill-tags">
+          
+          <span class="tag tag-cat">Putting</span><span class="tag tag-Intermediate">Intermediate</span></div>
+          <h3 class="drill-name" id="t-golf-ladder"><a href="/coach/golf/drills/distance-ladder-putting/">Distance Ladder Putting</a></h3>
+          <dl class="meta">
+            <div><dt>Ages</dt><dd>8+</dd></div>
+            <div><dt>Time</dt><dd>~6 min</dd></div>
+            <div><dt>Space</dt><dd>Indoor</dd></div>
+            <div><dt>Gear</dt><dd>Basic sports gear</dd></div>
+            <div class="full"><dt>Need</dt><dd>Putter, Golf balls, Tape</dd></div>
+            <div class="full"><dt>Reps</dt><dd>3 rounds</dd></div>
+          </dl></div>
+        <details><summary>How to do it</summary><div class="drill-body">
+          <h4>Steps</h4><ol><li>Tape lines on the carpet at 3, 6, 9, and 12 feet.</li><li>Putt one ball to stop just past each line, in order.</li><li>If a ball goes short or too far past the next line, restart.</li><li>Then go back down the ladder.</li></ol>
+          <h4>Coaching tips</h4><ul><li>Same rhythm every putt — change the size of the backstroke, not the speed.</li></ul>
+          <h4>Common mistakes</h4><ul><li>Hitting at the ball; jabbing short putts.</li></ul>
+          <div class="safety-box"><h4>Safety</h4><p style="margin:0">Indoor-friendly.</p></div>
+          <div class="progress-box"><h4>Level up</h4><p style="margin:0">Do it with your eyes closed after setting up.</p></div>
+        </div></details>
+        <div class="drill-actions">
+          <button type="button" class="btn btn-ghost btn-sm fav-btn" data-fav="golf-ladder" aria-pressed="false" aria-label="Save Distance Ladder Putting to favorites">☆ Save</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-print="golf-ladder" aria-label="Print Distance Ladder Putting">🖨 Print</button>
+          <a class="btn btn-ghost btn-sm" href="/coach/golf/drills/distance-ladder-putting/">View drill</a>
+        </div></article>
+        <article class="drill-card" id="card-golf-mirror" data-id="golf-mirror" style="--cat:#166534;--cat-bg:#e2f7ea" aria-labelledby="t-golf-mirror">
+        <div class="drill-top"><div class="drill-tags">
+          
+          <span class="tag tag-cat">Full Swing</span><span class="tag tag-Beginner">Beginner</span></div>
+          <h3 class="drill-name" id="t-golf-mirror"><a href="/coach/golf/drills/mirror-setup-and-posture/">Mirror Setup &amp; Posture</a></h3>
+          <dl class="meta">
+            <div><dt>Ages</dt><dd>5+</dd></div>
+            <div><dt>Time</dt><dd>~4 min</dd></div>
+            <div><dt>Space</dt><dd>Indoor</dd></div>
+            <div><dt>Gear</dt><dd>Household items</dd></div>
+            <div class="full"><dt>Need</dt><dd>Club (or broom handle), Mirror</dd></div>
+            <div class="full"><dt>Reps</dt><dd>10 setups</dd></div>
+          </dl></div>
+        <details><summary>How to do it</summary><div class="drill-body">
+          <h4>Steps</h4><ol><li>Face a mirror, feet about shoulder-width.</li><li>Grip: hands together, V's pointing toward your back shoulder.</li><li>Bend from the hips, back straight, knees slightly flexed, arms hanging naturally.</li><li>Turn sideways to the mirror and check: spine straight, weight in the middle of your feet.</li><li>Step away and repeat.</li></ol>
+          <h4>Coaching tips</h4><ul><li>Take a photo of your best setup to compare.</li></ul>
+          <h4>Common mistakes</h4><ul><li>Rounded back; standing too close or too far from the ball.</li></ul>
+          <div class="safety-box"><h4>Safety</h4><p style="margin:0">No swinging indoors — setups only.</p></div>
+          <div class="progress-box"><h4>Level up</h4><p style="margin:0">Add slow half-backswings with a broom handle in a large room.</p></div>
+        </div></details>
+        <div class="drill-actions">
+          <button type="button" class="btn btn-ghost btn-sm fav-btn" data-fav="golf-mirror" aria-pressed="false" aria-label="Save Mirror Setup &amp; Posture to favorites">☆ Save</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-print="golf-mirror" aria-label="Print Mirror Setup &amp; Posture">🖨 Print</button>
+          <a class="btn btn-ghost btn-sm" href="/coach/golf/drills/mirror-setup-and-posture/">View drill</a>
+        </div></article>
+        <article class="drill-card" id="card-golf-basket" data-id="golf-basket" style="--cat:#9a3412;--cat-bg:#ffece3" aria-labelledby="t-golf-basket">
+        <div class="drill-top"><div class="drill-tags">
+          
+          <span class="tag tag-cat">Chipping</span><span class="tag tag-Intermediate">Intermediate</span></div>
+          <h3 class="drill-name" id="t-golf-basket"><a href="/coach/golf/drills/chip-into-a-laundry-basket/">Chip into a Laundry Basket</a></h3>
+          <dl class="meta">
+            <div><dt>Ages</dt><dd>8+</dd></div>
+            <div><dt>Time</dt><dd>~8 min</dd></div>
+            <div><dt>Space</dt><dd>Backyard</dd></div>
+            <div><dt>Gear</dt><dd>Basic sports gear</dd></div>
+            <div class="full"><dt>Need</dt><dd>Wedge, Foam or plastic practice balls, Laundry basket</dd></div>
+            <div class="full"><dt>Reps</dt><dd>3 rounds of 10</dd></div>
+          </dl></div>
+        <details><summary>How to do it</summary><div class="drill-body">
+          <h4>Steps</h4><ol><li>Set a laundry basket or bucket 10–20 feet away.</li><li>Narrow stance, ball slightly back of center, weight a bit forward.</li><li>Make a small pendulum stroke with firm wrists.</li><li>Land the ball in the basket (or near it).</li><li>Change distances each round.</li></ol>
+          <h4>Coaching tips</h4><ul><li>Let the loft of the club lift the ball — don't scoop.</li></ul>
+          <h4>Common mistakes</h4><ul><li>Wrists flipping at impact; weight falling back.</li></ul>
+          <div class="safety-box"><h4>Safety</h4><p style="margin:0">Use foam or plastic balls in the yard; clear the swing area.</p></div>
+          <div class="progress-box"><h4>Level up</h4><p style="margin:0">Move the basket farther or partially behind a 'bunker' (a pillow).</p></div>
+        </div></details>
+        <div class="drill-actions">
+          <button type="button" class="btn btn-ghost btn-sm fav-btn" data-fav="golf-basket" aria-pressed="false" aria-label="Save Chip into a Laundry Basket to favorites">☆ Save</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-print="golf-basket" aria-label="Print Chip into a Laundry Basket">🖨 Print</button>
+          <a class="btn btn-ghost btn-sm" href="/coach/golf/drills/chip-into-a-laundry-basket/">View drill</a>
+        </div></article>
+        <article class="drill-card" id="card-golf-toss-target" data-id="golf-toss-target" style="--cat:#9a3412;--cat-bg:#ffece3" aria-labelledby="t-golf-toss-target">
+        <div class="drill-top"><div class="drill-tags">
+          
+          <span class="tag tag-cat">Chipping</span><span class="tag tag-Beginner">Beginner</span></div>
+          <h3 class="drill-name" id="t-golf-toss-target"><a href="/coach/golf/drills/underhand-toss-distance-game/">Underhand Toss Distance Game</a></h3>
+          <dl class="meta">
+            <div><dt>Ages</dt><dd>5–10</dd></div>
+            <div><dt>Time</dt><dd>~5 min</dd></div>
+            <div><dt>Space</dt><dd>Indoor, Backyard</dd></div>
+            <div><dt>Gear</dt><dd>Household items</dd></div>
+            <div class="full"><dt>Need</dt><dd>Tennis balls or socks, 3 towels or hoops as targets</dd></div>
+            <div class="full"><dt>Reps</dt><dd>3 rounds of 9 tosses</dd></div>
+          </dl></div>
+        <details><summary>How to do it</summary><div class="drill-body">
+          <h4>Steps</h4><ol><li>Lay three towels at short, medium, and long distances (about 5, 10, and 15 feet).</li><li>Stand sideways like a golfer, holding a ball in your trail hand.</li><li>Swing your arm back and through low like a pendulum and toss the ball underhand so it lands and rolls onto a towel.</li><li>Call the target before each toss: 'short', 'medium', or 'long'.</li><li>Score 1 point for each ball that stops on the right towel.</li></ol>
+          <h4>Coaching tips</h4><ul><li>This builds 'feel' for distance — a bigger arm swing sends the ball farther, just like a chip.</li></ul>
+          <h4>Common mistakes</h4><ul><li>Flicking the wrist instead of swinging the arm smoothly.</li></ul>
+          <div class="safety-box"><h4>Safety</h4><p style="margin:0">Use soft balls or socks indoors.</p></div>
+          <div class="progress-box"><h4>Level up</h4><p style="margin:0">Switch to a real chip with foam balls and a junior wedge.</p></div>
+        </div></details>
+        <div class="drill-actions">
+          <button type="button" class="btn btn-ghost btn-sm fav-btn" data-fav="golf-toss-target" aria-pressed="false" aria-label="Save Underhand Toss Distance Game to favorites">☆ Save</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-print="golf-toss-target" aria-label="Print Underhand Toss Distance Game">🖨 Print</button>
+          <a class="btn btn-ghost btn-sm" href="/coach/golf/drills/underhand-toss-distance-game/">View drill</a>
+        </div></article>
+        <article class="drill-card" id="card-golf-towel" data-id="golf-towel" style="--cat:#166534;--cat-bg:#e2f7ea" aria-labelledby="t-golf-towel">
+        <div class="drill-top"><div class="drill-tags">
+          
+          <span class="tag tag-cat">Full Swing</span><span class="tag tag-Intermediate">Intermediate</span></div>
+          <h3 class="drill-name" id="t-golf-towel"><a href="/coach/golf/drills/towel-under-arms-connection-drill/">Towel-Under-Arms Connection Drill</a></h3>
+          <dl class="meta">
+            <div><dt>Ages</dt><dd>11+</dd></div>
+            <div><dt>Time</dt><dd>~5 min</dd></div>
+            <div><dt>Space</dt><dd>Backyard</dd></div>
+            <div><dt>Gear</dt><dd>Basic sports gear</dd></div>
+            <div class="full"><dt>Need</dt><dd>Club, Hand towel</dd></div>
+            <div class="full"><dt>Reps</dt><dd>15 half-swings</dd></div>
+          </dl></div>
+        <details><summary>How to do it</summary><div class="drill-body">
+          <h4>Steps</h4><ol><li>Tuck a small towel across your chest under both armpits.</li><li>Make half-swings (hip-high to hip-high) without letting the towel drop.</li><li>This keeps the arms and body turning together.</li><li>Hit foam balls if available.</li></ol>
+          <h4>Coaching tips</h4><ul><li>Turn your chest; let the arms go along for the ride.</li></ul>
+          <h4>Common mistakes</h4><ul><li>Arms swinging away from the body; swaying side to side.</li></ul>
+          <div class="safety-box"><h4>Safety</h4><p style="margin:0">Make sure nobody is within club distance.</p></div>
+          <div class="progress-box"><h4>Level up</h4><p style="margin:0">Three-quarter swings while keeping the towel.</p></div>
+        </div></details>
+        <div class="drill-actions">
+          <button type="button" class="btn btn-ghost btn-sm fav-btn" data-fav="golf-towel" aria-pressed="false" aria-label="Save Towel-Under-Arms Connection Drill to favorites">☆ Save</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-print="golf-towel" aria-label="Print Towel-Under-Arms Connection Drill">🖨 Print</button>
+          <a class="btn btn-ghost btn-sm" href="/coach/golf/drills/towel-under-arms-connection-drill/">View drill</a>
+        </div></article>
+        <article class="drill-card" id="card-golf-feet-together" data-id="golf-feet-together" style="--cat:#166534;--cat-bg:#e2f7ea" aria-labelledby="t-golf-feet-together">
+        <div class="drill-top"><div class="drill-tags">
+          
+          <span class="tag tag-cat">Full Swing</span><span class="tag tag-Beginner">Beginner</span></div>
+          <h3 class="drill-name" id="t-golf-feet-together"><a href="/coach/golf/drills/feet-together-balance-swings/">Feet-Together Balance Swings</a></h3>
+          <dl class="meta">
+            <div><dt>Ages</dt><dd>8+</dd></div>
+            <div><dt>Time</dt><dd>~5 min</dd></div>
+            <div><dt>Space</dt><dd>Backyard</dd></div>
+            <div><dt>Gear</dt><dd>Basic sports gear</dd></div>
+            <div class="full"><dt>Need</dt><dd>Club, Foam balls (optional)</dd></div>
+            <div class="full"><dt>Reps</dt><dd>15 swings</dd></div>
+          </dl></div>
+        <details><summary>How to do it</summary><div class="drill-body">
+          <h4>Steps</h4><ol><li>Set up with feet touching.</li><li>Make smooth three-quarter swings.</li><li>Hold your finish for 3 seconds — if you lose balance, slow down.</li><li>Hit foam balls if available.</li></ol>
+          <h4>Coaching tips</h4><ul><li>Rhythm over power: a smooth '1-and-2' tempo.</li></ul>
+          <h4>Common mistakes</h4><ul><li>Swinging too hard and stepping out.</li></ul>
+          <div class="safety-box"><h4>Safety</h4><p style="margin:0">Outdoors with clear space.</p></div>
+          <div class="progress-box"><h4>Level up</h4><p style="margin:0">Close your eyes on practice swings.</p></div>
+        </div></details>
+        <div class="drill-actions">
+          <button type="button" class="btn btn-ghost btn-sm fav-btn" data-fav="golf-feet-together" aria-pressed="false" aria-label="Save Feet-Together Balance Swings to favorites">☆ Save</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-print="golf-feet-together" aria-label="Print Feet-Together Balance Swings">🖨 Print</button>
+          <a class="btn btn-ghost btn-sm" href="/coach/golf/drills/feet-together-balance-swings/">View drill</a>
+        </div></article>
+        <article class="drill-card" id="card-golf-pause" data-id="golf-pause" style="--cat:#166534;--cat-bg:#e2f7ea" aria-labelledby="t-golf-pause">
+        <div class="drill-top"><div class="drill-tags">
+          
+          <span class="tag tag-cat">Full Swing</span><span class="tag tag-Intermediate">Intermediate</span></div>
+          <h3 class="drill-name" id="t-golf-pause"><a href="/coach/golf/drills/pause-at-the-top-swings/">Pause-at-the-Top Swings</a></h3>
+          <dl class="meta">
+            <div><dt>Ages</dt><dd>11+</dd></div>
+            <div><dt>Time</dt><dd>~5 min</dd></div>
+            <div><dt>Space</dt><dd>Backyard</dd></div>
+            <div><dt>Gear</dt><dd>Basic sports gear</dd></div>
+            <div class="full"><dt>Need</dt><dd>Club</dd></div>
+            <div class="full"><dt>Reps</dt><dd>10 swings</dd></div>
+          </dl></div>
+        <details><summary>How to do it</summary><div class="drill-body">
+          <h4>Steps</h4><ol><li>Make a full backswing.</li><li>Pause at the top for 2 seconds.</li><li>Start the downswing by shifting your weight to your front foot.</li><li>Swing through to a balanced finish.</li></ol>
+          <h4>Coaching tips</h4><ul><li>Lower body starts the downswing, not the hands.</li></ul>
+          <h4>Common mistakes</h4><ul><li>Throwing the club from the top.</li></ul>
+          <div class="safety-box"><h4>Safety</h4><p style="margin:0">Open space only.</p></div>
+          <div class="progress-box"><h4>Level up</h4><p style="margin:0">Do it with foam balls; film down the line.</p></div>
+        </div></details>
+        <div class="drill-actions">
+          <button type="button" class="btn btn-ghost btn-sm fav-btn" data-fav="golf-pause" aria-pressed="false" aria-label="Save Pause-at-the-Top Swings to favorites">☆ Save</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-print="golf-pause" aria-label="Print Pause-at-the-Top Swings">🖨 Print</button>
+          <a class="btn btn-ghost btn-sm" href="/coach/golf/drills/pause-at-the-top-swings/">View drill</a>
+        </div></article>
+        <article class="drill-card" id="card-golf-rotation" data-id="golf-rotation" style="--cat:#6d28d9;--cat-bg:#f1e8fd" aria-labelledby="t-golf-rotation">
+        <div class="drill-top"><div class="drill-tags">
+          
+          <span class="tag tag-cat">Mobility</span><span class="tag tag-Beginner">Beginner</span></div>
+          <h3 class="drill-name" id="t-golf-rotation"><a href="/coach/golf/drills/club-across-shoulders-rotation/">Club-Across-Shoulders Rotation</a></h3>
+          <dl class="meta">
+            <div><dt>Ages</dt><dd>11+</dd></div>
+            <div><dt>Time</dt><dd>~4 min</dd></div>
+            <div><dt>Space</dt><dd>Indoor, Backyard</dd></div>
+            <div><dt>Gear</dt><dd>Household items</dd></div>
+            <div class="full"><dt>Need</dt><dd>Club or broom handle</dd></div>
+            <div class="full"><dt>Reps</dt><dd>2 x 10 turns each way</dd></div>
+          </dl></div>
+        <details><summary>How to do it</summary><div class="drill-body">
+          <h4>Steps</h4><ol><li>Hold a club across your shoulders behind your neck.</li><li>Get into golf posture.</li><li>Rotate back so the club end points at the ball spot.</li><li>Rotate through to face the target.</li><li>Keep your head steady.</li></ol>
+          <h4>Coaching tips</h4><ul><li>Feel the stretch in your back and hips — smooth, not forced.</li></ul>
+          <h4>Common mistakes</h4><ul><li>Swaying instead of turning.</li></ul>
+          <div class="safety-box"><h4>Safety</h4><p style="margin:0">Go only as far as comfortable.</p></div>
+          <div class="progress-box"><h4>Level up</h4><p style="margin:0">Add a hold at each end for 2 seconds.</p></div>
+        </div></details>
+        <div class="drill-actions">
+          <button type="button" class="btn btn-ghost btn-sm fav-btn" data-fav="golf-rotation" aria-pressed="false" aria-label="Save Club-Across-Shoulders Rotation to favorites">☆ Save</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-print="golf-rotation" aria-label="Print Club-Across-Shoulders Rotation">🖨 Print</button>
+          <a class="btn btn-ghost btn-sm" href="/coach/golf/drills/club-across-shoulders-rotation/">View drill</a>
+        </div></article>
+      </div>
+      <p class="empty" id="emptyMsg" hidden>No drills match those filters. Try <button type="button" class="btn-link inline" id="emptyReset">resetting the filters</button>.</p>
+      <div class="related">
+        <h2 class="section-title">More sports</h2>
+        <nav class="sport-links" aria-label="Other sports"><a class="age-chip" href="/coach/basketball/">🏀 Basketball</a><a class="age-chip" href="/coach/baseball/">⚾ Baseball</a><a class="age-chip" href="/coach/softball/">🥎 Softball</a><a class="age-chip" href="/coach/soccer/">⚽ Soccer</a><a class="age-chip" href="/coach/football/">🏈 Football</a><a class="age-chip" href="/coach/tennis/">🎾 Tennis</a><a class="age-chip" href="/coach/volleyball/">🏐 Volleyball</a><a class="age-chip" href="/coach/hockey/">🏒 Hockey</a><a class="age-chip" href="/coach/track/">🏃 Track &amp; Running</a><a class="age-chip" href="/coach/swimming/">🏊 Swimming (Dryland)</a><a class="age-chip" href="/coach/lacrosse/">🥍 Lacrosse</a><a class="age-chip" href="/coach/pickleball/">🥒 Pickleball</a><a class="age-chip" href="/coach/field-hockey/">🏑 Field Hockey</a><a class="age-chip" href="/coach/wrestling/">🤼 Wrestling</a><a class="age-chip" href="/coach/gymnastics/">🤸 Gymnastics</a><a class="age-chip" href="/coach/cheerleading/">📣 Cheerleading</a><a class="age-chip" href="/coach/martial-arts/">🥋 Martial Arts</a><a class="age-chip" href="/coach/rugby/">🏉 Rugby</a><a class="age-chip" href="/coach/badminton/">🏸 Badminton</a><a class="age-chip" href="/coach/table-tennis/">🏓 Table Tennis</a><a class="age-chip" href="/coach/cross-country/">🌲 Cross Country</a><a class="age-chip" href="/coach/figure-skating/">⛸️ Figure Skating (Off-Ice)</a><a class="age-chip" href="/coach/dance/">💃 Dance</a></nav>
+      </div>
+    </section>
+    <section class="wrap tiles-section" id="tilesSection" aria-labelledby="tilesTitle">
+      <h2 id="tilesTitle" class="section-title">Pick a sport</h2>
+      <div class="sport-tiles" id="sportTiles">
+        <a class="sport-tile" href="/coach/basketball/" data-sport="basketball" style="--tile:#e6efff">
+          <span class="tile-emoji" aria-hidden="true">🏀</span><span class="tile-name">Basketball</span>
+          <span class="tile-count">10 drills</span></a>
+        <a class="sport-tile" href="/coach/baseball/" data-sport="baseball" style="--tile:#ffece3">
+          <span class="tile-emoji" aria-hidden="true">⚾</span><span class="tile-name">Baseball</span>
+          <span class="tile-count">9 drills</span></a>
+        <a class="sport-tile" href="/coach/softball/" data-sport="softball" style="--tile:#e2f7ea">
+          <span class="tile-emoji" aria-hidden="true">🥎</span><span class="tile-name">Softball</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/soccer/" data-sport="soccer" style="--tile:#f1e8fd">
+          <span class="tile-emoji" aria-hidden="true">⚽</span><span class="tile-name">Soccer</span>
+          <span class="tile-count">9 drills</span></a>
+        <a class="sport-tile" href="/coach/football/" data-sport="football" style="--tile:#fde6f1">
+          <span class="tile-emoji" aria-hidden="true">🏈</span><span class="tile-name">Football</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/tennis/" data-sport="tennis" style="--tile:#e0f5f7">
+          <span class="tile-emoji" aria-hidden="true">🎾</span><span class="tile-name">Tennis</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/volleyball/" data-sport="volleyball" style="--tile:#e6efff">
+          <span class="tile-emoji" aria-hidden="true">🏐</span><span class="tile-name">Volleyball</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/hockey/" data-sport="hockey" style="--tile:#ffece3">
+          <span class="tile-emoji" aria-hidden="true">🏒</span><span class="tile-name">Hockey</span>
+          <span class="tile-count">9 drills</span></a>
+        <a class="sport-tile" href="/coach/golf/" data-sport="golf" style="--tile:#e2f7ea">
+          <span class="tile-emoji" aria-hidden="true">⛳</span><span class="tile-name">Golf</span>
+          <span class="tile-count">9 drills</span></a>
+        <a class="sport-tile" href="/coach/track/" data-sport="track" style="--tile:#f1e8fd">
+          <span class="tile-emoji" aria-hidden="true">🏃</span><span class="tile-name">Track &amp; Running</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/swimming/" data-sport="swimming" style="--tile:#fde6f1">
+          <span class="tile-emoji" aria-hidden="true">🏊</span><span class="tile-name">Swimming (Dryland)</span>
+          <span class="tile-count">9 drills</span></a>
+        <a class="sport-tile" href="/coach/lacrosse/" data-sport="lacrosse" style="--tile:#e0f5f7">
+          <span class="tile-emoji" aria-hidden="true">🥍</span><span class="tile-name">Lacrosse</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/pickleball/" data-sport="pickleball" style="--tile:#e6efff">
+          <span class="tile-emoji" aria-hidden="true">🥒</span><span class="tile-name">Pickleball</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/field-hockey/" data-sport="field-hockey" style="--tile:#ffece3">
+          <span class="tile-emoji" aria-hidden="true">🏑</span><span class="tile-name">Field Hockey</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/wrestling/" data-sport="wrestling" style="--tile:#e2f7ea">
+          <span class="tile-emoji" aria-hidden="true">🤼</span><span class="tile-name">Wrestling</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/gymnastics/" data-sport="gymnastics" style="--tile:#f1e8fd">
+          <span class="tile-emoji" aria-hidden="true">🤸</span><span class="tile-name">Gymnastics</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/cheerleading/" data-sport="cheerleading" style="--tile:#fde6f1">
+          <span class="tile-emoji" aria-hidden="true">📣</span><span class="tile-name">Cheerleading</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/martial-arts/" data-sport="martial-arts" style="--tile:#e0f5f7">
+          <span class="tile-emoji" aria-hidden="true">🥋</span><span class="tile-name">Martial Arts</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/rugby/" data-sport="rugby" style="--tile:#e6efff">
+          <span class="tile-emoji" aria-hidden="true">🏉</span><span class="tile-name">Rugby</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/badminton/" data-sport="badminton" style="--tile:#ffece3">
+          <span class="tile-emoji" aria-hidden="true">🏸</span><span class="tile-name">Badminton</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/table-tennis/" data-sport="table-tennis" style="--tile:#e2f7ea">
+          <span class="tile-emoji" aria-hidden="true">🏓</span><span class="tile-name">Table Tennis</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/cross-country/" data-sport="cross-country" style="--tile:#f1e8fd">
+          <span class="tile-emoji" aria-hidden="true">🌲</span><span class="tile-name">Cross Country</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/figure-skating/" data-sport="figure-skating" style="--tile:#fde6f1">
+          <span class="tile-emoji" aria-hidden="true">⛸️</span><span class="tile-name">Figure Skating (Off-Ice)</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/dance/" data-sport="dance" style="--tile:#e0f5f7">
+          <span class="tile-emoji" aria-hidden="true">💃</span><span class="tile-name">Dance</span>
+          <span class="tile-count">8 drills</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="/coach/">Find drills</a>
+        <a href="/coach/about/">About</a>
+        <a href="/coach/privacy/">Privacy</a>
+        <a href="/">MJ Workspace</a>
+      </nav>
+      <p><strong>Coach: At-Home Sports Drills</strong> — general training ideas for home practice. Adults should supervise young athletes, check that the space is safe, and stop any drill that causes pain. This isn't medical advice. Follow your coach's, league's, and doctor's guidance.</p>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/coach/data/drills.js"></script>
+  <script src="/coach/data/more-sports.js"></script>
+  <script src="/coach/js/app.js"></script>
+</body>
+</html>

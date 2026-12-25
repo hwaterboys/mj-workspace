@@ -2,4 +2,6 @@ User-agent: *
 Allow: /
 Disallow: /cars/search/
 
+Sitemap: https://mjworkspace.com/sitemap.xml
+Sitemap: https://mjworkspace.com/authenticallyyou/sitemap.xml
 Sitemap: https://mjworkspace.com/cars/sitemap.xml

@@ -3,32 +3,226 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Coach · MJ Workspace</title>
-  <meta name="description" content="Preview coming soon for Coach.">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,650&family=Source+Sans+3:wght@400;560;650&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="stylesheet" href="/placeholder.css">
+  <title>Coach: At-Home Sports Drills</title>
+  <meta name="description" content="Pick a sport and an age to get at-home drills with step-by-step instructions, safety notes, and a 20-minute practice builder.">
+  <link rel="canonical" href="https://mjworkspace.com/coach/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Coach: At-Home Sports Drills">
+  <meta property="og:title" content="Coach: At-Home Sports Drills">
+  <meta property="og:description" content="Pick a sport and an age to get at-home drills with step-by-step instructions, safety notes, and a 20-minute practice builder.">
+  <meta property="og:url" content="https://mjworkspace.com/coach/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Coach: At-Home Sports Drills">
+  <meta name="twitter:description" content="Pick a sport and an age to get at-home drills with step-by-step instructions, safety notes, and a 20-minute practice builder.">
+  <link rel="icon" href="/coach/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/coach/css/styles.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"MJ Workspace","item":"https://mjworkspace.com/"},{"@type":"ListItem","position":2,"name":"Coach","item":"https://mjworkspace.com/coach/"}]}</script>
 </head>
-<body class="placeholder-body">
+<body data-page="home">
+  <div class="print-header" aria-hidden="true">Coach: At-Home Sports Drills · At-home drills</div>
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="/">
-        <img src="/favicon.svg" alt="" width="36" height="36">
-        <span>MJ Workspace</span>
+      <a class="brand" href="/coach/" aria-label="Coach: At-Home Sports Drills home">
+        <span class="brand-mark" aria-hidden="true">C</span>
+        <span class="brand-text">Coach: <strong>At-Home Sports Drills</strong></span>
       </a>
-      <a class="back-link" href="/">Back to workspace</a>
+      <nav class="header-nav" aria-label="Main">
+        <a class="hub-link" href="/">MJ Workspace</a>
+        <a class="nav-btn" href="/coach/" aria-current="page">Find drills</a>
+        <a class="nav-btn" id="favNavBtn" href="/coach/favorites/">
+          ★ Favorites <span class="fav-count" id="favCount">0</span>
+        </a>
+      </nav>
     </div>
   </header>
-
-  <main class="placeholder-main wrap">
-    <img class="placeholder-icon" src="/icons/coach.svg" alt="" width="96" height="96">
-    <p class="eyebrow">Preview slot · /coach/</p>
-    <h1>Coach</h1>
-    <p class="lede">Preview coming soon. The Coach website will appear here.</p>
-    <a class="button" href="/">Back to workspace</a>
+  <nav class="breadcrumbs wrap" aria-label="Breadcrumb"><ol><li><a href="/">MJ Workspace</a></li><li aria-current="page">Coach</li></ol></nav>
+  <main id="main">
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="wrap hero-inner">
+        <p class="eyebrow">Driveway. Backyard. Living room.</p>
+        <h1 id="heroTitle">At-home drills for <span class="hl">every athlete</span>.</h1>
+        <p class="lede">Enter a sport and an age. Get practical drills you can do at home, with step-by-step instructions, coaching tips, and safety notes.</p>
+        <form class="search-card" id="searchForm" autocomplete="off" novalidate>
+          <div class="field field-sport">
+            <label for="sportInput">Sport</label>
+            <div class="combo" id="sportCombo">
+              <input id="sportInput" type="text" placeholder="e.g. Basketball, soccer, baseball…" role="combobox"
+                     aria-autocomplete="list" aria-expanded="false" aria-controls="sportList" spellcheck="false">
+              <ul id="sportList" class="combo-list" role="listbox" aria-label="Sport suggestions" hidden></ul>
+            </div>
+          </div>
+          <div class="field field-age">
+            <label for="ageInput">Athlete's age</label>
+            <div class="age-row">
+              <input id="ageInput" type="number" min="3" max="99" inputmode="numeric" placeholder="Age">
+              <span class="or" aria-hidden="true">or</span>
+              <div class="age-groups" role="radiogroup" aria-label="Age group" id="ageGroups"><button type="button" class="age-chip" role="radio" aria-checked="false" data-group="5-7">5-7</button><button type="button" class="age-chip" role="radio" aria-checked="false" data-group="8-10">8-10</button><button type="button" class="age-chip" role="radio" aria-checked="false" data-group="11-13">11-13</button><button type="button" class="age-chip" role="radio" aria-checked="false" data-group="14-18">14-18</button><button type="button" class="age-chip" role="radio" aria-checked="false" data-group="adult">Adult</button></div>
+            </div>
+          </div>
+          <button class="btn btn-primary btn-go" type="submit">Show drills <span aria-hidden="true">→</span></button>
+          <p class="form-msg" id="formMsg" role="alert"></p>
+        </form>
+      </div>
+    </section>
+    <section class="wrap tiles-section" id="tilesSection" aria-labelledby="tilesTitle">
+      <h2 id="tilesTitle" class="section-title">Pick a sport</h2>
+      <div class="sport-tiles" id="sportTiles">
+        <a class="sport-tile" href="/coach/basketball/" data-sport="basketball" style="--tile:#e6efff">
+          <span class="tile-emoji" aria-hidden="true">🏀</span><span class="tile-name">Basketball</span>
+          <span class="tile-count">10 drills</span></a>
+        <a class="sport-tile" href="/coach/baseball/" data-sport="baseball" style="--tile:#ffece3">
+          <span class="tile-emoji" aria-hidden="true">⚾</span><span class="tile-name">Baseball</span>
+          <span class="tile-count">9 drills</span></a>
+        <a class="sport-tile" href="/coach/softball/" data-sport="softball" style="--tile:#e2f7ea">
+          <span class="tile-emoji" aria-hidden="true">🥎</span><span class="tile-name">Softball</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/soccer/" data-sport="soccer" style="--tile:#f1e8fd">
+          <span class="tile-emoji" aria-hidden="true">⚽</span><span class="tile-name">Soccer</span>
+          <span class="tile-count">9 drills</span></a>
+        <a class="sport-tile" href="/coach/football/" data-sport="football" style="--tile:#fde6f1">
+          <span class="tile-emoji" aria-hidden="true">🏈</span><span class="tile-name">Football</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/tennis/" data-sport="tennis" style="--tile:#e0f5f7">
+          <span class="tile-emoji" aria-hidden="true">🎾</span><span class="tile-name">Tennis</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/volleyball/" data-sport="volleyball" style="--tile:#e6efff">
+          <span class="tile-emoji" aria-hidden="true">🏐</span><span class="tile-name">Volleyball</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/hockey/" data-sport="hockey" style="--tile:#ffece3">
+          <span class="tile-emoji" aria-hidden="true">🏒</span><span class="tile-name">Hockey</span>
+          <span class="tile-count">9 drills</span></a>
+        <a class="sport-tile" href="/coach/golf/" data-sport="golf" style="--tile:#e2f7ea">
+          <span class="tile-emoji" aria-hidden="true">⛳</span><span class="tile-name">Golf</span>
+          <span class="tile-count">9 drills</span></a>
+        <a class="sport-tile" href="/coach/track/" data-sport="track" style="--tile:#f1e8fd">
+          <span class="tile-emoji" aria-hidden="true">🏃</span><span class="tile-name">Track &amp; Running</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/swimming/" data-sport="swimming" style="--tile:#fde6f1">
+          <span class="tile-emoji" aria-hidden="true">🏊</span><span class="tile-name">Swimming (Dryland)</span>
+          <span class="tile-count">9 drills</span></a>
+        <a class="sport-tile" href="/coach/lacrosse/" data-sport="lacrosse" style="--tile:#e0f5f7">
+          <span class="tile-emoji" aria-hidden="true">🥍</span><span class="tile-name">Lacrosse</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/pickleball/" data-sport="pickleball" style="--tile:#e6efff">
+          <span class="tile-emoji" aria-hidden="true">🥒</span><span class="tile-name">Pickleball</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/field-hockey/" data-sport="field-hockey" style="--tile:#ffece3">
+          <span class="tile-emoji" aria-hidden="true">🏑</span><span class="tile-name">Field Hockey</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/wrestling/" data-sport="wrestling" style="--tile:#e2f7ea">
+          <span class="tile-emoji" aria-hidden="true">🤼</span><span class="tile-name">Wrestling</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/gymnastics/" data-sport="gymnastics" style="--tile:#f1e8fd">
+          <span class="tile-emoji" aria-hidden="true">🤸</span><span class="tile-name">Gymnastics</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/cheerleading/" data-sport="cheerleading" style="--tile:#fde6f1">
+          <span class="tile-emoji" aria-hidden="true">📣</span><span class="tile-name">Cheerleading</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/martial-arts/" data-sport="martial-arts" style="--tile:#e0f5f7">
+          <span class="tile-emoji" aria-hidden="true">🥋</span><span class="tile-name">Martial Arts</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/rugby/" data-sport="rugby" style="--tile:#e6efff">
+          <span class="tile-emoji" aria-hidden="true">🏉</span><span class="tile-name">Rugby</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/badminton/" data-sport="badminton" style="--tile:#ffece3">
+          <span class="tile-emoji" aria-hidden="true">🏸</span><span class="tile-name">Badminton</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/table-tennis/" data-sport="table-tennis" style="--tile:#e2f7ea">
+          <span class="tile-emoji" aria-hidden="true">🏓</span><span class="tile-name">Table Tennis</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/cross-country/" data-sport="cross-country" style="--tile:#f1e8fd">
+          <span class="tile-emoji" aria-hidden="true">🌲</span><span class="tile-name">Cross Country</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/figure-skating/" data-sport="figure-skating" style="--tile:#fde6f1">
+          <span class="tile-emoji" aria-hidden="true">⛸️</span><span class="tile-name">Figure Skating (Off-Ice)</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/dance/" data-sport="dance" style="--tile:#e0f5f7">
+          <span class="tile-emoji" aria-hidden="true">💃</span><span class="tile-name">Dance</span>
+          <span class="tile-count">8 drills</span></a>
+      </div>
+    </section>
+    <section class="wrap results" id="results" hidden aria-labelledby="resultsTitle">
+      <div class="results-head">
+        <div>
+          <p class="eyebrow dark" id="resultsEyebrow"></p>
+          <h2 id="resultsTitle" class="results-title"></h2>
+          <p class="results-sub" id="resultsCount" aria-live="polite"></p>
+        </div>
+        <div class="results-actions">
+          <button type="button" class="btn btn-accent" id="buildPracticeBtn">⚡ Build a 20-minute home practice</button>
+          <button type="button" class="btn btn-ghost" id="printAllBtn">🖨 Print drills</button>
+        </div>
+      </div>
+      <div class="notice" id="unknownNotice" hidden role="status"></div>
+      <div class="notice notice-safety" id="safetyNotice" hidden></div>
+      <form class="filters" id="filters" aria-label="Filter drills">
+        <div class="filter">
+          <label for="fAge">Age group</label>
+          <select id="fAge"><option value="all" selected>All ages</option><option value="5-7">Ages 5–7</option><option value="8-10">Ages 8–10</option><option value="11-13">Ages 11–13</option><option value="14-18">Ages 14–18</option><option value="adult">Adult (19+)</option></select>
+        </div>
+        <div class="filter">
+          <label for="fCategory">Skill</label>
+          <select id="fCategory"><option value="">All skills</option></select>
+        </div>
+        <div class="filter">
+          <label for="fEquip">Equipment</label>
+          <select id="fEquip">
+            <option value="">Any equipment</option>
+            <option value="none">No equipment</option>
+            <option value="household">Household items or less</option>
+            <option value="gear">Basic sports gear</option>
+          </select>
+        </div>
+        <div class="filter">
+          <label for="fSpace">Where</label>
+          <select id="fSpace">
+            <option value="">Indoor or outdoor</option>
+            <option value="indoor">Indoor</option>
+            <option value="outdoor">Outdoor (backyard / driveway)</option>
+          </select>
+        </div>
+        <div class="filter">
+          <label for="fDuration">Time</label>
+          <select id="fDuration">
+            <option value="">Any length</option>
+            <option value="short">5 min or less</option>
+            <option value="medium">6–8 min</option>
+            <option value="long">9+ min</option>
+          </select>
+        </div>
+        <button type="button" class="btn btn-link" id="resetFilters">Reset filters</button>
+      </form>
+      <section class="practice" id="practicePlan" hidden aria-labelledby="practiceTitle" tabindex="-1"></section>
+      <div class="drill-grid" id="drillGrid"></div>
+      <p class="empty" id="emptyMsg" hidden>No drills match those filters. Try <button type="button" class="btn-link inline" id="emptyReset">resetting the filters</button>.</p>
+    </section>
+    <section class="wrap results" id="favorites" hidden aria-labelledby="favTitle">
+      <div class="drill-grid" id="favGrid"></div>
+    </section>
+    <section class="wrap how" aria-labelledby="howTitle" id="howSection">
+      <h2 id="howTitle" class="section-title">How it works</h2>
+      <ol class="how-steps">
+        <li><span class="how-num">1</span><strong>Pick a sport &amp; age.</strong> Drills are matched to the athlete's age group.</li>
+        <li><span class="how-num">2</span><strong>Filter for your space.</strong> No gear? Living room only? Short on time? Narrow it down.</li>
+        <li><span class="how-num">3</span><strong>Build a practice.</strong> One tap gives a 20-minute plan: warm-up, skills, cool-down.</li>
+      </ol>
+    </section>
   </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="/coach/">Find drills</a>
+        <a href="/coach/about/">About</a>
+        <a href="/coach/privacy/">Privacy</a>
+        <a href="/">MJ Workspace</a>
+      </nav>
+      <p><strong>Coach: At-Home Sports Drills</strong> — general training ideas for home practice. Adults should supervise young athletes, check that the space is safe, and stop any drill that causes pain. This isn't medical advice. Follow your coach's, league's, and doctor's guidance.</p>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/coach/data/drills.js"></script>
+  <script src="/coach/data/more-sports.js"></script>
+  <script src="/coach/js/app.js"></script>
 </body>
 </html>

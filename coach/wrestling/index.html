@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wrestling at-home drills · Coach: At-Home Sports Drills</title>
+  <meta name="description" content="At-home Wrestling drills by age, with step-by-step instructions, safety notes, filters, and a 20-minute practice builder.">
+  <link rel="canonical" href="https://mjworkspace.com/coach/wrestling/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Coach: At-Home Sports Drills">
+  <meta property="og:title" content="Wrestling at-home drills · Coach: At-Home Sports Drills">
+  <meta property="og:description" content="At-home Wrestling drills by age, with step-by-step instructions, safety notes, filters, and a 20-minute practice builder.">
+  <meta property="og:url" content="https://mjworkspace.com/coach/wrestling/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Wrestling at-home drills · Coach: At-Home Sports Drills">
+  <meta name="twitter:description" content="At-home Wrestling drills by age, with step-by-step instructions, safety notes, filters, and a 20-minute practice builder.">
+  <link rel="icon" href="/coach/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/coach/css/styles.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"MJ Workspace","item":"https://mjworkspace.com/"},{"@type":"ListItem","position":2,"name":"Coach","item":"https://mjworkspace.com/coach/"},{"@type":"ListItem","position":3,"name":"Wrestling","item":"https://mjworkspace.com/coach/wrestling/"}]}</script>
+</head>
+<body data-page="sport" data-sport="wrestling">
+  <div class="print-header" aria-hidden="true">Coach: At-Home Sports Drills · At-home drills</div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/coach/" aria-label="Coach: At-Home Sports Drills home">
+        <span class="brand-mark" aria-hidden="true">C</span>
+        <span class="brand-text">Coach: <strong>At-Home Sports Drills</strong></span>
+      </a>
+      <nav class="header-nav" aria-label="Main">
+        <a class="hub-link" href="/">MJ Workspace</a>
+        <a class="nav-btn" href="/coach/">Find drills</a>
+        <a class="nav-btn" id="favNavBtn" href="/coach/favorites/">
+          ★ Favorites <span class="fav-count" id="favCount">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+  <nav class="breadcrumbs wrap" aria-label="Breadcrumb"><ol><li><a href="/">MJ Workspace</a></li><li><a href="/coach/">Coach</a></li><li aria-current="page">Wrestling</li></ol></nav>
+  <main id="main">
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="wrap hero-inner">
+        <p class="eyebrow">Wrestling · home practice</p>
+        <h1 id="heroTitle">Wrestling drills</h1>
+        <p class="lede">Practical wrestling drills for home, matched to age, with steps, tips, and safety notes.</p>
+        <form class="search-card" id="searchForm" autocomplete="off" novalidate>
+          <div class="field field-sport">
+            <label for="sportInput">Sport</label>
+            <div class="combo" id="sportCombo">
+              <input id="sportInput" type="text" placeholder="e.g. Basketball, soccer, baseball…" role="combobox"
+                     aria-autocomplete="list" aria-expanded="false" aria-controls="sportList" spellcheck="false" value="Wrestling">
+              <ul id="sportList" class="combo-list" role="listbox" aria-label="Sport suggestions" hidden></ul>
+            </div>
+          </div>
+          <div class="field field-age">
+            <label for="ageInput">Athlete's age</label>
+            <div class="age-row">
+              <input id="ageInput" type="number" min="3" max="99" inputmode="numeric" placeholder="Age">
+              <span class="or" aria-hidden="true">or</span>
+              <div class="age-groups" role="radiogroup" aria-label="Age group" id="ageGroups"><a class="age-chip" role="radio" aria-checked="false" data-group="5-7" href="/coach/wrestling/5-7/">5-7</a><a class="age-chip" role="radio" aria-checked="false" data-group="8-10" href="/coach/wrestling/8-10/">8-10</a><a class="age-chip" role="radio" aria-checked="false" data-group="11-13" href="/coach/wrestling/11-13/">11-13</a><a class="age-chip" role="radio" aria-checked="false" data-group="14-18" href="/coach/wrestling/14-18/">14-18</a><a class="age-chip" role="radio" aria-checked="false" data-group="adult" href="/coach/wrestling/adult/">Adult</a></div>
+            </div>
+          </div>
+          <button class="btn btn-primary btn-go" type="submit">Show drills <span aria-hidden="true">→</span></button>
+          <p class="form-msg" id="formMsg" role="alert"></p>
+        </form>
+      </div>
+    </section>
+    <section class="wrap results" id="results" aria-labelledby="resultsTitle">
+      <div class="results-head">
+        <div>
+          <p class="eyebrow dark" id="resultsEyebrow">All ages</p>
+          <h2 id="resultsTitle" class="results-title"><span aria-hidden="true">🤼</span> Wrestling drills</h2>
+          <p class="results-sub" id="resultsCount" aria-live="polite">8 drills you can do at home</p>
+        </div>
+        <div class="results-actions">
+          <button type="button" class="btn btn-accent" id="buildPracticeBtn">⚡ Build a 20-minute home practice</button>
+          <button type="button" class="btn btn-ghost" id="printAllBtn">🖨 Print drills</button>
+        </div>
+      </div>
+      <div class="notice" id="unknownNotice" hidden role="status"></div>
+      <div class="notice notice-safety" id="safetyNotice"><strong>Safety first</strong>Wrestling at home: these are solo drills only — stance, motion, sprawls, and shots on a pillow or dummy. No live wrestling, throws, or takedowns with siblings or partners at home. Practice on a mat, carpet, or grass with furniture moved away, and save live work for practice with a coach and proper mats.</div>
+      <p class="age-links"><a class="age-chip" href="/coach/wrestling/5-7/">Ages 5–7</a><a class="age-chip" href="/coach/wrestling/8-10/">Ages 8–10</a><a class="age-chip" href="/coach/wrestling/11-13/">Ages 11–13</a><a class="age-chip" href="/coach/wrestling/14-18/">Ages 14–18</a><a class="age-chip" href="/coach/wrestling/adult/">Adult (19+)</a></p>
+      <form class="filters" id="filters" aria-label="Filter drills">
+        <div class="filter">
+          <label for="fAge">Age group</label>
+          <select id="fAge"><option value="all" selected>All ages</option><option value="5-7">Ages 5–7</option><option value="8-10">Ages 8–10</option><option value="11-13">Ages 11–13</option><option value="14-18">Ages 14–18</option><option value="adult">Adult (19+)</option></select>
+        </div>
+        <div class="filter">
+          <label for="fCategory">Skill</label>
+          <select id="fCategory"><option value="">All skills</option><option value="Stance &amp; Motion">Stance &amp; Motion</option><option value="Shots &amp; Penetration">Shots &amp; Penetration</option><option value="Defense">Defense</option><option value="Conditioning">Conditioning</option></select>
+        </div>
+        <div class="filter">
+          <label for="fEquip">Equipment</label>
+          <select id="fEquip">
+            <option value="">Any equipment</option>
+            <option value="none">No equipment</option>
+            <option value="household">Household items or less</option>
+            <option value="gear">Basic sports gear</option>
+          </select>
+        </div>
+        <div class="filter">
+          <label for="fSpace">Where</label>
+          <select id="fSpace">
+            <option value="">Indoor or outdoor</option>
+            <option value="indoor">Indoor</option>
+            <option value="outdoor">Outdoor (backyard / driveway)</option>
+          </select>
+        </div>
+        <div class="filter">
+          <label for="fDuration">Time</label>
+          <select id="fDuration">
+            <option value="">Any length</option>
+            <option value="short">5 min or less</option>
+            <option value="medium">6–8 min</option>
+            <option value="long">9+ min</option>
+          </select>
+        </div>
+        <button type="button" class="btn btn-link" id="resetFilters">Reset filters</button>
+      </form>
+      <section class="practice" id="practicePlan" hidden aria-labelledby="practiceTitle" tabindex="-1"></section>
+      <div class="drill-grid" id="drillGrid">
+        <article class="drill-card" id="card-wr-stance" data-id="wr-stance" style="--cat:#1d4ed8;--cat-bg:#e6efff" aria-labelledby="t-wr-stance">
+        <div class="drill-top"><div class="drill-tags">
+          
+          <span class="tag tag-cat">Stance &amp; Motion</span><span class="tag tag-Beginner">Beginner</span></div>
+          <h3 class="drill-name" id="t-wr-stance"><a href="/coach/wrestling/drills/stance-and-motion/">Stance &amp; Motion</a></h3>
+          <dl class="meta">
+            <div><dt>Ages</dt><dd>5+</dd></div>
+            <div><dt>Time</dt><dd>~5 min</dd></div>
+            <div><dt>Space</dt><dd>Indoor, Backyard</dd></div>
+            <div><dt>Gear</dt><dd>No equipment</dd></div>
+            <div class="full"><dt>Need</dt><dd>None</dd></div>
+            <div class="full"><dt>Reps</dt><dd>4 x 30 seconds</dd></div>
+          </dl></div>
+        <details><summary>How to do it</summary><div class="drill-body">
+          <h4>Steps</h4><ol><li>Feet a bit wider than shoulders, one foot slightly forward (staggered stance).</li><li>Knees bent, hips down, back straight, head up, elbows in, hands in front.</li><li>Move forward, backward, and sideways with short steps without crossing your feet.</li><li>A partner or parent calls directions.</li></ol>
+          <h4>Coaching tips</h4><ul><li>'Head up, hips down, elbows in.'</li></ul>
+          <h4>Common mistakes</h4><ul><li>Bending at the waist; standing up while moving.</li></ul>
+          <div class="safety-box"><h4>Safety</h4><p style="margin:0">Clear space; carpet or mat.</p></div>
+          <div class="progress-box"><h4>Level up</h4><p style="margin:0">Add circling and level changes on command.</p></div>
+        </div></details>
+        <div class="drill-actions">
+          <button type="button" class="btn btn-ghost btn-sm fav-btn" data-fav="wr-stance" aria-pressed="false" aria-label="Save Stance &amp; Motion to favorites">☆ Save</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-print="wr-stance" aria-label="Print Stance &amp; Motion">🖨 Print</button>
+          <a class="btn btn-ghost btn-sm" href="/coach/wrestling/drills/stance-and-motion/">View drill</a>
+        </div></article>
+        <article class="drill-card" id="card-wr-level-change" data-id="wr-level-change" style="--cat:#1d4ed8;--cat-bg:#e6efff" aria-labelledby="t-wr-level-change">
+        <div class="drill-top"><div class="drill-tags">
+          
+          <span class="tag tag-cat">Stance &amp; Motion</span><span class="tag tag-Beginner">Beginner</span></div>
+          <h3 class="drill-name" id="t-wr-level-change"><a href="/coach/wrestling/drills/level-changes/">Level Changes</a></h3>
+          <dl class="meta">
+            <div><dt>Ages</dt><dd>5+</dd></div>
+            <div><dt>Time</dt><dd>~4 min</dd></div>
+            <div><dt>Space</dt><dd>Indoor, Backyard</dd></div>
+            <div><dt>Gear</dt><dd>No equipment</dd></div>
+            <div class="full"><dt>Need</dt><dd>None</dd></div>
+            <div class="full"><dt>Reps</dt><dd>3 x 10</dd></div>
+          </dl></div>
+        <details><summary>How to do it</summary><div class="drill-body">
+          <h4>Steps</h4><ol><li>From your stance, drop your hips by bending your knees (not your back).</li><li>Keep head up and hands in front.</li><li>Return to your stance.</li><li>Do it on a clap or call.</li></ol>
+          <h4>Coaching tips</h4><ul><li>Change level with your legs — your back stays straight.</li></ul>
+          <h4>Common mistakes</h4><ul><li>Dropping the head; leaning forward.</li></ul>
+          <div class="safety-box"><h4>Safety</h4><p style="margin:0">Low-impact; any soft surface.</p></div>
+          <div class="progress-box"><h4>Level up</h4><p style="margin:0">Add a penetration step after the level change.</p></div>
+        </div></details>
+        <div class="drill-actions">
+          <button type="button" class="btn btn-ghost btn-sm fav-btn" data-fav="wr-level-change" aria-pressed="false" aria-label="Save Level Changes to favorites">☆ Save</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-print="wr-level-change" aria-label="Print Level Changes">🖨 Print</button>
+          <a class="btn btn-ghost btn-sm" href="/coach/wrestling/drills/level-changes/">View drill</a>
+        </div></article>
+        <article class="drill-card" id="card-wr-penetration" data-id="wr-penetration" style="--cat:#9a3412;--cat-bg:#ffece3" aria-labelledby="t-wr-penetration">
+        <div class="drill-top"><div class="drill-tags">
+          
+          <span class="tag tag-cat">Shots &amp; Penetration</span><span class="tag tag-Intermediate">Intermediate</span></div>
+          <h3 class="drill-name" id="t-wr-penetration"><a href="/coach/wrestling/drills/penetration-steps/">Penetration Steps</a></h3>
+          <dl class="meta">
+            <div><dt>Ages</dt><dd>8+</dd></div>
+            <div><dt>Time</dt><dd>~5 min</dd></div>
+            <div><dt>Space</dt><dd>Indoor, Backyard</dd></div>
+            <div><dt>Gear</dt><dd>Household items</dd></div>
+            <div class="full"><dt>Need</dt><dd>Mat, carpet, or grass, Knee pads (optional)</dd></div>
+            <div class="full"><dt>Reps</dt><dd>3 x 8 each side</dd></div>
+          </dl></div>
+        <details><summary>How to do it</summary><div class="drill-body">
+          <h4>Steps</h4><ol><li>From stance, change levels.</li><li>Step deep with your lead foot between your imaginary opponent's feet.</li><li>Drop the lead knee softly to the mat as you drive forward.</li><li>Bring the back foot up and return to stance.</li></ol>
+          <h4>Coaching tips</h4><ul><li>Back straight, head up — drive through, don't reach.</li></ul>
+          <h4>Common mistakes</h4><ul><li>Banging the knee down; reaching with the arms.</li></ul>
+          <div class="safety-box"><h4>Safety</h4><p style="margin:0">Use a soft surface and lower the knee under control. Knee pads help.</p></div>
+          <div class="progress-box"><h4>Level up</h4><p style="margin:0">Chain three steps across the room.</p></div>
+        </div></details>
+        <div class="drill-actions">
+          <button type="button" class="btn btn-ghost btn-sm fav-btn" data-fav="wr-penetration" aria-pressed="false" aria-label="Save Penetration Steps to favorites">☆ Save</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-print="wr-penetration" aria-label="Print Penetration Steps">🖨 Print</button>
+          <a class="btn btn-ghost btn-sm" href="/coach/wrestling/drills/penetration-steps/">View drill</a>
+        </div></article>
+        <article class="drill-card" id="card-wr-pillow-shots" data-id="wr-pillow-shots" style="--cat:#9a3412;--cat-bg:#ffece3" aria-labelledby="t-wr-pillow-shots">
+        <div class="drill-top"><div class="drill-tags">
+          
+          <span class="tag tag-cat">Shots &amp; Penetration</span><span class="tag tag-Intermediate">Intermediate</span></div>
+          <h3 class="drill-name" id="t-wr-pillow-shots"><a href="/coach/wrestling/drills/double-leg-shots-on-a-pillow-stack/">Double-Leg Shots on a Pillow Stack</a></h3>
+          <dl class="meta">
+            <div><dt>Ages</dt><dd>8+</dd></div>
+            <div><dt>Time</dt><dd>~6 min</dd></div>
+            <div><dt>Space</dt><dd>Indoor</dd></div>
+            <div><dt>Gear</dt><dd>Household items</dd></div>
+            <div class="full"><dt>Need</dt><dd>Couch cushions or pillows stacked (or a grappling dummy), Mat or carpet</dd></div>
+            <div class="full"><dt>Reps</dt><dd>3 x 6</dd></div>
+          </dl></div>
+        <details><summary>How to do it</summary><div class="drill-body">
+          <h4>Steps</h4><ol><li>Stack pillows or cushions against a couch or wall at waist height.</li><li>From stance, level change and penetration step.</li><li>Wrap both arms around the 'legs' (the stack), head on the side, chest tight.</li><li>Drive forward and finish to the side while keeping your chest on the cushions, then return to stance.</li></ol>
+          <h4>Coaching tips</h4><ul><li>Head up and to the side, hips under you as you drive.</li></ul>
+          <h4>Common mistakes</h4><ul><li>Head down; arms grabbing before the step.</li></ul>
+          <div class="safety-box"><h4>Safety</h4><p style="margin:0">Cushions and dummies only — never practice shots on a sibling or partner at home. Move tables and hard furniture away.</p></div>
+          <div class="progress-box"><h4>Level up</h4><p style="margin:0">Single-leg shots; time how many good shots you do in 30 seconds (ages 14+).</p></div>
+        </div></details>
+        <div class="drill-actions">
+          <button type="button" class="btn btn-ghost btn-sm fav-btn" data-fav="wr-pillow-shots" aria-pressed="false" aria-label="Save Double-Leg Shots on a Pillow Stack to favorites">☆ Save</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-print="wr-pillow-shots" aria-label="Print Double-Leg Shots on a Pillow Stack">🖨 Print</button>
+          <a class="btn btn-ghost btn-sm" href="/coach/wrestling/drills/double-leg-shots-on-a-pillow-stack/">View drill</a>
+        </div></article>
+        <article class="drill-card" id="card-wr-sprawl" data-id="wr-sprawl" style="--cat:#166534;--cat-bg:#e2f7ea" aria-labelledby="t-wr-sprawl">
+        <div class="drill-top"><div class="drill-tags">
+          
+          <span class="tag tag-cat">Defense</span><span class="tag tag-Beginner">Beginner</span></div>
+          <h3 class="drill-name" id="t-wr-sprawl"><a href="/coach/wrestling/drills/sprawls/">Sprawls</a></h3>
+          <dl class="meta">
+            <div><dt>Ages</dt><dd>6+</dd></div>
+            <div><dt>Time</dt><dd>~4 min</dd></div>
+            <div><dt>Space</dt><dd>Indoor, Backyard</dd></div>
+            <div><dt>Gear</dt><dd>Household items</dd></div>
+            <div class="full"><dt>Need</dt><dd>Mat, carpet, or grass</dd></div>
+            <div class="full"><dt>Reps</dt><dd>3 x 8</dd></div>
+          </dl></div>
+        <details><summary>How to do it</summary><div class="drill-body">
+          <h4>Steps</h4><ol><li>Start in stance.</li><li>On a clap, throw your legs back and drop your hips to the mat.</li><li>Land on your hands/forearms with your chest up and legs wide.</li><li>Pop back up to stance quickly.</li></ol>
+          <h4>Coaching tips</h4><ul><li>Hips heavy, legs back and wide.</li></ul>
+          <h4>Common mistakes</h4><ul><li>Landing on your knees; slow recovery.</li></ul>
+          <div class="safety-box"><h4>Safety</h4><p style="margin:0">Soft surface; younger kids go slowly and land on hands.</p></div>
+          <div class="progress-box"><h4>Level up</h4><p style="margin:0">Sprawl, then circle (go behind) to a cushion.</p></div>
+        </div></details>
+        <div class="drill-actions">
+          <button type="button" class="btn btn-ghost btn-sm fav-btn" data-fav="wr-sprawl" aria-pressed="false" aria-label="Save Sprawls to favorites">☆ Save</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-print="wr-sprawl" aria-label="Print Sprawls">🖨 Print</button>
+          <a class="btn btn-ghost btn-sm" href="/coach/wrestling/drills/sprawls/">View drill</a>
+        </div></article>
+        <article class="drill-card" id="card-wr-stand-up" data-id="wr-stand-up" style="--cat:#166534;--cat-bg:#e2f7ea" aria-labelledby="t-wr-stand-up">
+        <div class="drill-top"><div class="drill-tags">
+          
+          <span class="tag tag-cat">Defense</span><span class="tag tag-Intermediate">Intermediate</span></div>
+          <h3 class="drill-name" id="t-wr-stand-up"><a href="/coach/wrestling/drills/bottom-stand-ups/">Bottom Stand-Ups</a></h3>
+          <dl class="meta">
+            <div><dt>Ages</dt><dd>8+</dd></div>
+            <div><dt>Time</dt><dd>~5 min</dd></div>
+            <div><dt>Space</dt><dd>Indoor</dd></div>
+            <div><dt>Gear</dt><dd>Household items</dd></div>
+            <div class="full"><dt>Need</dt><dd>Mat or carpet</dd></div>
+            <div class="full"><dt>Reps</dt><dd>3 x 6</dd></div>
+          </dl></div>
+        <details><summary>How to do it</summary><div class="drill-body">
+          <h4>Steps</h4><ol><li>Start on hands and knees (referee's bottom position).</li><li>Drive your inside elbow back and post your outside foot.</li><li>Stand up with your back straight, hands controlling an imaginary opponent's hands at your waist.</li><li>Turn to face and return to stance.</li></ol>
+          <h4>Coaching tips</h4><ul><li>Back straight and head up the whole time.</li></ul>
+          <h4>Common mistakes</h4><ul><li>Leaning forward; leaving hands on the mat.</li></ul>
+          <div class="safety-box"><h4>Safety</h4><p style="margin:0">Solo only; soft surface.</p></div>
+          <div class="progress-box"><h4>Level up</h4><p style="margin:0">Do sit-outs and switches (ages 11+).</p></div>
+        </div></details>
+        <div class="drill-actions">
+          <button type="button" class="btn btn-ghost btn-sm fav-btn" data-fav="wr-stand-up" aria-pressed="false" aria-label="Save Bottom Stand-Ups to favorites">☆ Save</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-print="wr-stand-up" aria-label="Print Bottom Stand-Ups">🖨 Print</button>
+          <a class="btn btn-ghost btn-sm" href="/coach/wrestling/drills/bottom-stand-ups/">View drill</a>
+        </div></article>
+        <article class="drill-card" id="card-wr-shadow" data-id="wr-shadow" style="--cat:#6d28d9;--cat-bg:#f1e8fd" aria-labelledby="t-wr-shadow">
+        <div class="drill-top"><div class="drill-tags">
+          
+          <span class="tag tag-cat">Conditioning</span><span class="tag tag-Intermediate">Intermediate</span></div>
+          <h3 class="drill-name" id="t-wr-shadow"><a href="/coach/wrestling/drills/shadow-wrestling/">Shadow Wrestling</a></h3>
+          <dl class="meta">
+            <div><dt>Ages</dt><dd>11+</dd></div>
+            <div><dt>Time</dt><dd>~5 min</dd></div>
+            <div><dt>Space</dt><dd>Indoor, Backyard</dd></div>
+            <div><dt>Gear</dt><dd>Household items</dd></div>
+            <div class="full"><dt>Need</dt><dd>Mat or open floor</dd></div>
+            <div class="full"><dt>Reps</dt><dd>3 x 1 minute, 1 minute rest</dd></div>
+          </dl></div>
+        <details><summary>How to do it</summary><div class="drill-body">
+          <h4>Steps</h4><ol><li>Move in stance as if wrestling a match.</li><li>Mix hand fighting motions, level changes, penetration steps, sprawls, and stand-ups.</li><li>Keep moving the whole minute.</li><li>Rest and repeat.</li></ol>
+          <h4>Coaching tips</h4><ul><li>Visualize a real opponent's reactions.</li></ul>
+          <h4>Common mistakes</h4><ul><li>Standing still; sloppy stance when tired.</li></ul>
+          <div class="safety-box"><h4>Safety</h4><p style="margin:0">Clear the area; stop if dizzy.</p></div>
+          <div class="progress-box"><h4>Level up</h4><p style="margin:0">Two-minute periods to match match length.</p></div>
+        </div></details>
+        <div class="drill-actions">
+          <button type="button" class="btn btn-ghost btn-sm fav-btn" data-fav="wr-shadow" aria-pressed="false" aria-label="Save Shadow Wrestling to favorites">☆ Save</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-print="wr-shadow" aria-label="Print Shadow Wrestling">🖨 Print</button>
+          <a class="btn btn-ghost btn-sm" href="/coach/wrestling/drills/shadow-wrestling/">View drill</a>
+        </div></article>
+        <article class="drill-card" id="card-wr-bear-crawl" data-id="wr-bear-crawl" style="--cat:#6d28d9;--cat-bg:#f1e8fd" aria-labelledby="t-wr-bear-crawl">
+        <div class="drill-top"><div class="drill-tags">
+          
+          <span class="tag tag-cat">Conditioning</span><span class="tag tag-Beginner">Beginner</span></div>
+          <h3 class="drill-name" id="t-wr-bear-crawl"><a href="/coach/wrestling/drills/mat-crawls-bear-crab-spider/">Mat Crawls (Bear, Crab, Spider)</a></h3>
+          <dl class="meta">
+            <div><dt>Ages</dt><dd>5+</dd></div>
+            <div><dt>Time</dt><dd>~4 min</dd></div>
+            <div><dt>Space</dt><dd>Indoor, Backyard</dd></div>
+            <div><dt>Gear</dt><dd>No equipment</dd></div>
+            <div class="full"><dt>Need</dt><dd>None</dd></div>
+            <div class="full"><dt>Reps</dt><dd>2 lengths each</dd></div>
+          </dl></div>
+        <details><summary>How to do it</summary><div class="drill-body">
+          <h4>Steps</h4><ol><li>Bear crawl forward and back.</li><li>Crab walk forward and back.</li><li>Spider crawl: low push-up position, bring knee toward elbow as you move.</li><li>Rest 20 seconds between.</li></ol>
+          <h4>Coaching tips</h4><ul><li>Hips low, core tight.</li></ul>
+          <h4>Common mistakes</h4><ul><li>Hips high in the air.</li></ul>
+          <div class="safety-box"><h4>Safety</h4><p style="margin:0">Carpet or grass for wrists.</p></div>
+          <div class="progress-box"><h4>Level up</h4><p style="margin:0">Race the clock.</p></div>
+        </div></details>
+        <div class="drill-actions">
+          <button type="button" class="btn btn-ghost btn-sm fav-btn" data-fav="wr-bear-crawl" aria-pressed="false" aria-label="Save Mat Crawls (Bear, Crab, Spider) to favorites">☆ Save</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-print="wr-bear-crawl" aria-label="Print Mat Crawls (Bear, Crab, Spider)">🖨 Print</button>
+          <a class="btn btn-ghost btn-sm" href="/coach/wrestling/drills/mat-crawls-bear-crab-spider/">View drill</a>
+        </div></article>
+      </div>
+      <p class="empty" id="emptyMsg" hidden>No drills match those filters. Try <button type="button" class="btn-link inline" id="emptyReset">resetting the filters</button>.</p>
+      <div class="related">
+        <h2 class="section-title">More sports</h2>
+        <nav class="sport-links" aria-label="Other sports"><a class="age-chip" href="/coach/basketball/">🏀 Basketball</a><a class="age-chip" href="/coach/baseball/">⚾ Baseball</a><a class="age-chip" href="/coach/softball/">🥎 Softball</a><a class="age-chip" href="/coach/soccer/">⚽ Soccer</a><a class="age-chip" href="/coach/football/">🏈 Football</a><a class="age-chip" href="/coach/tennis/">🎾 Tennis</a><a class="age-chip" href="/coach/volleyball/">🏐 Volleyball</a><a class="age-chip" href="/coach/hockey/">🏒 Hockey</a><a class="age-chip" href="/coach/golf/">⛳ Golf</a><a class="age-chip" href="/coach/track/">🏃 Track &amp; Running</a><a class="age-chip" href="/coach/swimming/">🏊 Swimming (Dryland)</a><a class="age-chip" href="/coach/lacrosse/">🥍 Lacrosse</a><a class="age-chip" href="/coach/pickleball/">🥒 Pickleball</a><a class="age-chip" href="/coach/field-hockey/">🏑 Field Hockey</a><a class="age-chip" href="/coach/gymnastics/">🤸 Gymnastics</a><a class="age-chip" href="/coach/cheerleading/">📣 Cheerleading</a><a class="age-chip" href="/coach/martial-arts/">🥋 Martial Arts</a><a class="age-chip" href="/coach/rugby/">🏉 Rugby</a><a class="age-chip" href="/coach/badminton/">🏸 Badminton</a><a class="age-chip" href="/coach/table-tennis/">🏓 Table Tennis</a><a class="age-chip" href="/coach/cross-country/">🌲 Cross Country</a><a class="age-chip" href="/coach/figure-skating/">⛸️ Figure Skating (Off-Ice)</a><a class="age-chip" href="/coach/dance/">💃 Dance</a></nav>
+      </div>
+    </section>
+    <section class="wrap tiles-section" id="tilesSection" aria-labelledby="tilesTitle">
+      <h2 id="tilesTitle" class="section-title">Pick a sport</h2>
+      <div class="sport-tiles" id="sportTiles">
+        <a class="sport-tile" href="/coach/basketball/" data-sport="basketball" style="--tile:#e6efff">
+          <span class="tile-emoji" aria-hidden="true">🏀</span><span class="tile-name">Basketball</span>
+          <span class="tile-count">10 drills</span></a>
+        <a class="sport-tile" href="/coach/baseball/" data-sport="baseball" style="--tile:#ffece3">
+          <span class="tile-emoji" aria-hidden="true">⚾</span><span class="tile-name">Baseball</span>
+          <span class="tile-count">9 drills</span></a>
+        <a class="sport-tile" href="/coach/softball/" data-sport="softball" style="--tile:#e2f7ea">
+          <span class="tile-emoji" aria-hidden="true">🥎</span><span class="tile-name">Softball</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/soccer/" data-sport="soccer" style="--tile:#f1e8fd">
+          <span class="tile-emoji" aria-hidden="true">⚽</span><span class="tile-name">Soccer</span>
+          <span class="tile-count">9 drills</span></a>
+        <a class="sport-tile" href="/coach/football/" data-sport="football" style="--tile:#fde6f1">
+          <span class="tile-emoji" aria-hidden="true">🏈</span><span class="tile-name">Football</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/tennis/" data-sport="tennis" style="--tile:#e0f5f7">
+          <span class="tile-emoji" aria-hidden="true">🎾</span><span class="tile-name">Tennis</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/volleyball/" data-sport="volleyball" style="--tile:#e6efff">
+          <span class="tile-emoji" aria-hidden="true">🏐</span><span class="tile-name">Volleyball</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/hockey/" data-sport="hockey" style="--tile:#ffece3">
+          <span class="tile-emoji" aria-hidden="true">🏒</span><span class="tile-name">Hockey</span>
+          <span class="tile-count">9 drills</span></a>
+        <a class="sport-tile" href="/coach/golf/" data-sport="golf" style="--tile:#e2f7ea">
+          <span class="tile-emoji" aria-hidden="true">⛳</span><span class="tile-name">Golf</span>
+          <span class="tile-count">9 drills</span></a>
+        <a class="sport-tile" href="/coach/track/" data-sport="track" style="--tile:#f1e8fd">
+          <span class="tile-emoji" aria-hidden="true">🏃</span><span class="tile-name">Track &amp; Running</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/swimming/" data-sport="swimming" style="--tile:#fde6f1">
+          <span class="tile-emoji" aria-hidden="true">🏊</span><span class="tile-name">Swimming (Dryland)</span>
+          <span class="tile-count">9 drills</span></a>
+        <a class="sport-tile" href="/coach/lacrosse/" data-sport="lacrosse" style="--tile:#e0f5f7">
+          <span class="tile-emoji" aria-hidden="true">🥍</span><span class="tile-name">Lacrosse</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/pickleball/" data-sport="pickleball" style="--tile:#e6efff">
+          <span class="tile-emoji" aria-hidden="true">🥒</span><span class="tile-name">Pickleball</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/field-hockey/" data-sport="field-hockey" style="--tile:#ffece3">
+          <span class="tile-emoji" aria-hidden="true">🏑</span><span class="tile-name">Field Hockey</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/wrestling/" data-sport="wrestling" style="--tile:#e2f7ea">
+          <span class="tile-emoji" aria-hidden="true">🤼</span><span class="tile-name">Wrestling</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/gymnastics/" data-sport="gymnastics" style="--tile:#f1e8fd">
+          <span class="tile-emoji" aria-hidden="true">🤸</span><span class="tile-name">Gymnastics</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/cheerleading/" data-sport="cheerleading" style="--tile:#fde6f1">
+          <span class="tile-emoji" aria-hidden="true">📣</span><span class="tile-name">Cheerleading</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/martial-arts/" data-sport="martial-arts" style="--tile:#e0f5f7">
+          <span class="tile-emoji" aria-hidden="true">🥋</span><span class="tile-name">Martial Arts</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/rugby/" data-sport="rugby" style="--tile:#e6efff">
+          <span class="tile-emoji" aria-hidden="true">🏉</span><span class="tile-name">Rugby</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/badminton/" data-sport="badminton" style="--tile:#ffece3">
+          <span class="tile-emoji" aria-hidden="true">🏸</span><span class="tile-name">Badminton</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/table-tennis/" data-sport="table-tennis" style="--tile:#e2f7ea">
+          <span class="tile-emoji" aria-hidden="true">🏓</span><span class="tile-name">Table Tennis</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/cross-country/" data-sport="cross-country" style="--tile:#f1e8fd">
+          <span class="tile-emoji" aria-hidden="true">🌲</span><span class="tile-name">Cross Country</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/figure-skating/" data-sport="figure-skating" style="--tile:#fde6f1">
+          <span class="tile-emoji" aria-hidden="true">⛸️</span><span class="tile-name">Figure Skating (Off-Ice)</span>
+          <span class="tile-count">8 drills</span></a>
+        <a class="sport-tile" href="/coach/dance/" data-sport="dance" style="--tile:#e0f5f7">
+          <span class="tile-emoji" aria-hidden="true">💃</span><span class="tile-name">Dance</span>
+          <span class="tile-count">8 drills</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="/coach/">Find drills</a>
+        <a href="/coach/about/">About</a>
+        <a href="/coach/privacy/">Privacy</a>
+        <a href="/">MJ Workspace</a>
+      </nav>
+      <p><strong>Coach: At-Home Sports Drills</strong> — general training ideas for home practice. Adults should supervise young athletes, check that the space is safe, and stop any drill that causes pain. This isn't medical advice. Follow your coach's, league's, and doctor's guidance.</p>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/coach/data/drills.js"></script>
+  <script src="/coach/data/more-sports.js"></script>
+  <script src="/coach/js/app.js"></script>
+</body>
+</html>
