@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Corrections Log · Between the Lies</title>
+  <meta name="description" content="Public corrections policy and log for Between the Lies. Factual errors, misquoted excerpts, and bias-score revisions are timestamped and kept openly, with no silent edits.">
+  <link rel="icon" href="../../icons/betweenthelies.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,650&family=Source+Sans+3:wght@400;560;650&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../">
+        <img src="../../icons/betweenthelies.svg" alt="" width="36" height="36">
+        <span>Between the Lies</span>
+      </a>
+      <nav class="nav" aria-label="Between the Lies">
+        <a href="../">Home</a>
+        <a href="../methodology/">Methodology</a>
+        <a href="../sample/">Sample story</a>
+        <a href="./" aria-current="page">Corrections</a>
+        <a href="../challenge/">Challenge</a>
+        <a href="../../">MJ Workspace</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap">
+      <p class="eyebrow">Open record</p>
+      <h1>Corrections Log</h1>
+      <p class="lede">When Between the Lies gets a fact, a quote, or a score wrong, the change is written down, timestamped, and kept in public. The original error is not quietly overwritten.</p>
+      <div class="notice">
+        <strong>Challenge a claim or flag an error.</strong>
+        Readers can dispute a published claim, quote, bias score, missing source, or outlet lean rating on the
+        <a href="../challenge/">Reader Challenge</a> page. Challenges that include a direct primary source are reviewed first.
+      </div>
+      <div class="actions">
+        <a class="button" href="../challenge/">Flag a claim</a>
+        <a class="button-secondary" href="../methodology/">Read the methodology</a>
+      </div>
+    </section>
+
+    <section class="wrap section" aria-labelledby="policy-heading">
+      <h2 id="policy-heading">Corrections policy</h2>
+      <div class="card">
+        <p>A correction is required when a published story contains a factual error, a misquoted excerpt, or a bias-score revision. Each confirmed change is logged with a timestamp and left on this page.</p>
+        <p>Silent edits are not allowed. The public record keeps what changed, why it changed, and the primary source or reason behind the change. A later version of a story does not erase the earlier mistake from this log.</p>
+        <p>Reader disagreement with wording is not, by itself, a correction. When a reader disputes one claim, the engine re-checks it against the source text. If the quotes still match, the claim stands and the challenge is logged. The program does not rewrite a claim just because a reader prefers different language.</p>
+        <p>If a quote no longer matches its source, the claim is removed, the story is held, and the kill switch trips.</p>
+      </div>
+    </section>
+
+    <section class="wrap section" aria-labelledby="severity-heading">
+      <h2 id="severity-heading">Correction severity levels</h2>
+      <p class="muted">Every logged correction is tagged with one of these four levels so readers can see how serious the change was.</p>
+      <div class="table-wrap card">
+        <table>
+          <thead>
+            <tr>
+              <th>Severity</th>
+              <th>What it covers</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="badge badge-minor">Minor clarification</span></td>
+              <td>A wording or labeling fix that does not change a published fact, quote, confidence level, or bias score. The original phrasing is still recorded.</td>
+            </tr>
+            <tr>
+              <td><span class="badge badge-factual">Factual correction</span></td>
+              <td>A published fact, displayed quote, or excerpt was wrong, incomplete, or did not match the source. The corrected text and the source are logged.</td>
+            </tr>
+            <tr>
+              <td><span class="badge badge-revision">Confidence or verdict revision</span></td>
+              <td>A claim’s High, Medium, Low, Disputed, or Unknown status changed, or a published bias score was revised. The previous and new values are both kept.</td>
+            </tr>
+            <tr>
+              <td><span class="badge badge-retraction">Retraction</span></td>
+              <td>A story, or a core published claim, is withdrawn because it cannot stand. The retraction stays on this log even if the story is later rebuilt.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="wrap section" aria-labelledby="kill-heading">
+      <h2 id="kill-heading">Publish-gate kill switch</h2>
+      <div class="notice">
+        When a major error is confirmed, publishing stops. The kill switch is the last publish gate: if it is not clear, no new story goes out.
+      </div>
+      <div class="card stack-gap">
+        <p>Publishing stops for every story if a quote that would be shown is not actually in its source, if a High claim lacks both models' agreement and a verified primary-source span, or if the accuracy test misses its target.</p>
+        <p>Ordinary “this story is too thin” holds do not flip the switch. A confirmed major error does.</p>
+        <p>The switch is turned back on only after the cause is checked. The reset reason is written to this corrections log. A later passing accuracy test does not clear the switch by itself.</p>
+      </div>
+    </section>
+
+    <section class="wrap section" aria-labelledby="log-heading">
+      <h2 id="log-heading">Corrections Log</h2>
+      <div class="card empty-state" role="status">
+        <p><strong>No corrections logged yet — live stories have not started publishing.</strong></p>
+        <p class="muted">This log stays empty until a live comparison is published and a correction is required. Sample fiction on this site is not treated as a live story and does not generate correction entries.</p>
+      </div>
+    </section>
+
+    <section class="wrap section" aria-labelledby="fields-heading">
+      <h2 id="fields-heading">What every future entry will include</h2>
+      <p class="muted">When live stories begin, each correction will be published as a structured entry with these fields. Nothing below is a real correction.</p>
+      <div class="table-wrap card">
+        <table>
+          <thead>
+            <tr>
+              <th>Field</th>
+              <th>What readers will see</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Date</td>
+              <td>The UTC timestamp when the correction was confirmed and logged.</td>
+            </tr>
+            <tr>
+              <td>Story</td>
+              <td>The live story title and a link to the published comparison.</td>
+            </tr>
+            <tr>
+              <td>Severity</td>
+              <td>Minor clarification, Factual correction, Confidence or verdict revision, or Retraction.</td>
+            </tr>
+            <tr>
+              <td>What changed</td>
+              <td>The original published text or score, and the corrected text or score.</td>
+            </tr>
+            <tr>
+              <td>Primary source / reason</td>
+              <td>The bill text, filing, transcript, dataset, article URL, or other documented reason for the change.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <article class="card stack-gap" aria-label="Preview of a future correction entry layout">
+        <p class="eyebrow">Layout preview · not a real correction</p>
+        <h3>Entry fields</h3>
+        <dl class="field-list">
+          <div>
+            <dt>Date</dt>
+            <dd>YYYY-MM-DD HH:MM UTC</dd>
+          </div>
+          <div>
+            <dt>Story</dt>
+            <dd>Live story title · link to the published comparison</dd>
+          </div>
+          <div>
+            <dt>Severity</dt>
+            <dd>One of the four levels above</dd>
+          </div>
+          <div>
+            <dt>What changed</dt>
+            <dd>Original published wording or score → corrected wording or score</dd>
+          </div>
+          <div>
+            <dt>Primary source / reason</dt>
+            <dd>Direct source URL and a short reason for the change</dd>
+          </div>
+        </dl>
+      </article>
+    </section>
+
+    <section class="wrap section" aria-labelledby="challenge-heading">
+      <h2 id="challenge-heading">See something that needs a check?</h2>
+      <div class="callout">
+        <p>Use the Reader Challenge form to flag a confirmed or disputed claim, an outlet quote or excerpt, a bias score, a missing primary source, or an outlet lean rating.</p>
+        <div class="actions">
+          <a class="button" href="../challenge/">Challenge a claim or flag an error</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>Between the Lies · Corrections Log</p>
+      <nav class="footer-links" aria-label="Between the Lies footer">
+        <a href="../">Home</a>
+        <a href="../methodology/">Methodology</a>
+        <a href="../sample/">Sample story</a>
+        <a href="./" aria-current="page">Corrections</a>
+        <a href="../challenge/">Challenge</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
