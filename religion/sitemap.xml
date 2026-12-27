@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url>
 <loc>https://mjworkspace.com/religion/</loc>
-<lastmod>2026-12-26</lastmod>
+<lastmod>2026-12-27</lastmod>
 <changefreq>daily</changefreq>
 <priority>1</priority>
 </url>
@@ -18,7 +18,7 @@
 </url>
 <url>
 <loc>https://mjworkspace.com/religion/blog/</loc>
-<lastmod>2026-12-26</lastmod>
+<lastmod>2026-12-27</lastmod>
 <changefreq>daily</changefreq>
 <priority>0.9</priority>
 </url>
@@ -141,6 +141,12 @@
 <loc>https://mjworkspace.com/religion/blog/religion/taoism-confucianism/</loc>
 <changefreq>weekly</changefreq>
 <priority>0.5</priority>
+</url>
+<url>
+<loc>https://mjworkspace.com/religion/blog/patience-in-trials-job-the-buddha-and-christ/</loc>
+<lastmod>2026-12-27</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
 </url>
 <url>
 <loc>https://mjworkspace.com/religion/blog/joy-in-the-gospel-and-joy-in-every-faith/</loc>
@@ -458,6 +464,11 @@
 <priority>0.4</priority>
 </url>
 <url>
+<loc>https://mjworkspace.com/religion/blog/tag/patience/</loc>
+<changefreq>weekly</changefreq>
+<priority>0.4</priority>
+</url>
+<url>
 <loc>https://mjworkspace.com/religion/blog/tag/peace/</loc>
 <changefreq>weekly</changefreq>
 <priority>0.4</priority>
@@ -598,6 +609,11 @@
 <priority>0.4</priority>
 </url>
 <url>
+<loc>https://mjworkspace.com/religion/blog/tag/job/</loc>
+<changefreq>weekly</changefreq>
+<priority>0.4</priority>
+</url>
+<url>
 <loc>https://mjworkspace.com/religion/blog/tag/joy/</loc>
 <changefreq>weekly</changefreq>
 <priority>0.4</priority>
@@ -659,11 +675,6 @@
 </url>
 <url>
 <loc>https://mjworkspace.com/religion/blog/tag/parents-and-children/</loc>
-<changefreq>weekly</changefreq>
-<priority>0.4</priority>
-</url>
-<url>
-<loc>https://mjworkspace.com/religion/blog/tag/patience/</loc>
 <changefreq>weekly</changefreq>
 <priority>0.4</priority>
 </url>
@@ -739,6 +750,11 @@
 </url>
 <url>
 <loc>https://mjworkspace.com/religion/blog/tag/thanksgiving/</loc>
+<changefreq>weekly</changefreq>
+<priority>0.4</priority>
+</url>
+<url>
+<loc>https://mjworkspace.com/religion/blog/tag/trials/</loc>
 <changefreq>weekly</changefreq>
 <priority>0.4</priority>
 </url>
