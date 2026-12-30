@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url>
 <loc>https://mjworkspace.com/religion/</loc>
-<lastmod>2026-12-29</lastmod>
+<lastmod>2026-12-30</lastmod>
 <changefreq>daily</changefreq>
 <priority>1</priority>
 </url>
@@ -18,7 +18,7 @@
 </url>
 <url>
 <loc>https://mjworkspace.com/religion/blog/</loc>
-<lastmod>2026-12-29</lastmod>
+<lastmod>2026-12-30</lastmod>
 <changefreq>daily</changefreq>
 <priority>0.9</priority>
 </url>
@@ -141,6 +141,12 @@
 <loc>https://mjworkspace.com/religion/blog/religion/taoism-confucianism/</loc>
 <changefreq>weekly</changefreq>
 <priority>0.5</priority>
+</url>
+<url>
+<loc>https://mjworkspace.com/religion/blog/gethsemane-christs-suffering-and-universal-compassion/</loc>
+<lastmod>2026-12-30</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
 </url>
 <url>
 <loc>https://mjworkspace.com/religion/blog/easter-the-resurrection-and-the-hope-of-all-humanity/</loc>
@@ -406,6 +412,11 @@
 <priority>0.4</priority>
 </url>
 <url>
+<loc>https://mjworkspace.com/religion/blog/tag/compassion/</loc>
+<changefreq>weekly</changefreq>
+<priority>0.4</priority>
+</url>
+<url>
 <loc>https://mjworkspace.com/religion/blog/tag/sermon-on-the-mount/</loc>
 <changefreq>weekly</changefreq>
 <priority>0.4</priority>
@@ -417,11 +428,6 @@
 </url>
 <url>
 <loc>https://mjworkspace.com/religion/blog/tag/charity/</loc>
-<changefreq>weekly</changefreq>
-<priority>0.4</priority>
-</url>
-<url>
-<loc>https://mjworkspace.com/religion/blog/tag/compassion/</loc>
 <changefreq>weekly</changefreq>
 <priority>0.4</priority>
 </url>
@@ -536,6 +542,11 @@
 <priority>0.4</priority>
 </url>
 <url>
+<loc>https://mjworkspace.com/religion/blog/tag/atonement/</loc>
+<changefreq>weekly</changefreq>
+<priority>0.4</priority>
+</url>
+<url>
 <loc>https://mjworkspace.com/religion/blog/tag/care-for-creation/</loc>
 <changefreq>weekly</changefreq>
 <priority>0.4</priority>
@@ -597,6 +608,11 @@
 </url>
 <url>
 <loc>https://mjworkspace.com/religion/blog/tag/gandhi/</loc>
+<changefreq>weekly</changefreq>
+<priority>0.4</priority>
+</url>
+<url>
+<loc>https://mjworkspace.com/religion/blog/tag/gethsemane/</loc>
 <changefreq>weekly</changefreq>
 <priority>0.4</priority>
 </url>
