@@ -167,6 +167,118 @@ details.stat-group > summary:focus-visible{outline:2px solid var(--navy);outline
 .site-tab:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
 @media (max-width:480px){.site-tabs-inner{padding:8px 12px 0}.site-tab{padding:8px 16px}}
 
+/* ---------- Lifetime highlights splash ---------- */
+body.has-results .hero{display:none}
+.splash{position:relative;overflow:hidden;color:#fff;background:radial-gradient(900px 480px at 88% -8%,#2f5399 0,transparent 62%),radial-gradient(700px 380px at 0% 110%,#23396e 0,transparent 60%),linear-gradient(165deg,var(--navy),#0b1429)}
+.splash[hidden]{display:none}
+.splash::before,.splash::after{content:"";position:absolute;border-radius:50%;pointer-events:none;opacity:.5}
+.splash::before{width:260px;height:260px;right:-90px;bottom:-110px;border:2px dashed rgba(242,165,65,.35)}
+.splash::after{width:120px;height:120px;left:-40px;top:30%;border:2px solid rgba(255,215,150,.14)}
+.splash-inner{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:22px 20px 18px;min-height:calc(100vh - 46px);min-height:calc(100svh - 46px);display:flex;flex-direction:column;justify-content:center;gap:16px}
+.splash-head{text-align:center}
+.splash-head .eyebrow{margin-bottom:6px}
+.splash h2{font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.12;margin:0 0 6px;color:#fff}
+.splash-sub{margin:0 auto;color:#c9d2e6;font-size:1.02rem;max-width:760px}
+.splash-nums{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.splash-num{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:10px 14px;text-align:center;animation:splashUp .55s both}
+.splash-num b{display:block;font-size:clamp(1.7rem,3.2vw,2.5rem);line-height:1.05;color:var(--accent);font-weight:800;letter-spacing:-.01em}
+.splash-num span{display:block;font-size:.82rem;color:#d5ddef;font-weight:600;margin-top:2px}
+.splash-grid{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:14px;align-items:stretch}
+.splash-card{background:#fff;color:var(--ink);border-radius:16px;padding:14px 16px 12px;box-shadow:0 10px 30px rgba(0,0,0,.22);min-width:0;animation:splashUp .6s .2s both}
+.splash-card h3{margin:0 0 8px;font-size:.76rem;letter-spacing:.09em;text-transform:uppercase;color:var(--navy);font-weight:800}
+.splash-moments{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.splash-moment{display:grid;grid-template-columns:auto auto 1fr;align-items:center;gap:9px;padding:6px 0;border-top:1px dashed #ebe6da;animation:splashUp .5s both}
+.splash-moment:first-child{border-top:0}
+.splash-myear{font-weight:800;color:var(--navy);font-variant-numeric:tabular-nums;font-size:.95rem}
+.splash-mdot{width:8px;height:8px;border-radius:50%;display:inline-block}
+.splash-mtitle{font-weight:600;font-size:.95rem;min-width:0;overflow-wrap:anywhere}
+.splash-prices{display:grid;gap:2px}
+.splash-price{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 0;border-top:1px dashed #ebe6da}
+.splash-price:first-child{border-top:0}
+.splash-plabel{font-weight:600;font-size:.9rem;color:var(--muted)}
+.splash-pvals{display:flex;align-items:center;gap:8px;white-space:nowrap}
+.splash-pthen,.splash-pnow{display:flex;flex-direction:column;align-items:flex-end;line-height:1.1}
+.splash-pthen small,.splash-pnow small{font-size:.66rem;color:var(--muted);font-weight:700}
+.splash-pthen b{font-size:.98rem;color:var(--ink)}
+.splash-pnow b{font-size:.98rem;color:#2b6e3f}
+.splash-parrow{color:var(--accent);font-weight:800}
+.splash-note{margin:6px 0 0;font-size:.7rem;color:var(--muted)}
+.splash-born{margin:0;display:grid;gap:2px}
+.splash-brow{display:grid;grid-template-columns:42% 58%;gap:8px;padding:5px 0;border-top:1px dashed #ebe6da}
+.splash-brow:first-child{border-top:0}
+.splash-brow dt{color:var(--muted);font-weight:600;font-size:.84rem;line-height:1.3}
+.splash-brow dd{margin:0;font-weight:700;font-size:.9rem;line-height:1.3;overflow-wrap:anywhere}
+.splash-brow.missing dd{color:#a7a196}
+.splash-foot{display:flex;flex-direction:column;align-items:center;gap:8px}
+.splash-scroll{display:inline-flex;flex-direction:column;align-items:center;gap:2px;background:transparent;border:0;color:#ffd796;font:inherit;font-weight:700;font-size:1rem;cursor:pointer;padding:4px 12px;border-radius:12px}
+.splash-scroll:hover span:first-child{text-decoration:underline}
+.splash-scroll:focus-visible,.splash-link:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.splash-chev{display:inline-block;font-size:1.5rem;line-height:1;color:var(--accent);animation:splashBob 1.6s ease-in-out infinite}
+.splash-links{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.splash-link{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);color:#fff;border-radius:999px;padding:6px 14px;font:inherit;font-size:.84rem;font-weight:600;cursor:pointer}
+.splash-link:hover{background:rgba(255,255,255,.16)}
+#full-history{scroll-margin-top:12px}
+#full-history:focus{outline:none}
+@keyframes splashUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes splashBob{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
+@media (max-width:900px){
+  .splash-grid{grid-template-columns:1fr 1fr}
+  .splash-card-moments{grid-column:1 / -1}
+  .splash-moments{grid-template-columns:1fr 1fr;gap:0 18px}
+  .splash-moment:nth-child(2){border-top:0}
+}
+@media (max-width:640px){
+  .splash-inner{padding:14px 12px 12px;gap:10px;min-height:calc(100svh - 44px)}
+  .splash h2{font-size:1.45rem}
+  .splash-sub{font-size:.88rem}
+  .splash-nums{grid-template-columns:repeat(4,1fr);gap:6px}
+  .splash-num{padding:7px 4px;border-radius:10px}
+  .splash-num b{font-size:1.45rem}
+  .splash-num span{font-size:.66rem;line-height:1.2}
+  .splash-grid{grid-template-columns:1fr 1fr;gap:8px}
+  .splash-card-moments{grid-column:1 / -1}
+  .splash-moments{grid-template-columns:1fr 1fr;gap:0 10px}
+  .splash-moment:nth-child(2){border-top:0}
+  .splash-price{flex-direction:column;align-items:flex-start;gap:1px}
+  .splash-pvals{align-self:flex-end;gap:5px}
+  .splash-brow{grid-template-columns:1fr;gap:0}
+  .splash-brow:nth-child(n+5){display:grid}
+  .splash-brow:nth-child(n+6){display:none}
+  .splash-card-prices .splash-note{display:none}
+  .splash-card{padding:9px 12px 8px;border-radius:12px}
+  .splash-card h3{margin-bottom:4px;font-size:.68rem}
+  .splash-moments{grid-template-columns:1fr}
+  .splash-moment{padding:4px 0}
+  .splash-moment:nth-child(2){border-top:1px dashed #ebe6da}
+  .splash-moment:nth-child(n+5){display:none}
+  .splash-myear,.splash-mtitle{font-size:.88rem}
+  .splash-price{padding:3px 0}
+  .splash-plabel{font-size:.82rem}
+  .splash-brow{padding:3px 0}
+  .splash-brow dt{font-size:.78rem}
+  .splash-brow dd{font-size:.82rem}
+  .splash-note{font-size:.64rem;margin-top:3px}
+  .splash-scroll{font-size:.92rem}
+  .splash-links{display:none}
+}
+@media (max-height:720px) and (min-width:641px){
+  .splash-inner{gap:10px;padding-top:12px;padding-bottom:10px}
+  .splash-moment,.splash-price,.splash-brow{padding-top:4px;padding-bottom:4px}
+}
+@media (prefers-reduced-motion:reduce){.splash-num,.splash-card,.splash-moment,.splash-chev{animation:none!important}}
+@media (max-width:640px) and (max-height:740px){
+  .splash-inner{gap:7px;padding-top:10px;padding-bottom:8px}
+  .splash h2{font-size:1.3rem}
+  .splash-sub{font-size:.82rem}
+  .splash-num{padding:5px 3px}
+  .splash-num b{font-size:1.3rem}
+  .splash-card{padding:7px 10px 6px}
+  .splash-moment{padding:3px 0}
+  .splash-price{padding:2px 0}
+  .splash-brow{padding:2px 0}
+  .splash-chev{font-size:1.25rem}
+}
+
 </style>
 </head>
 <body>
@@ -220,8 +332,41 @@ details.stat-group > summary:focus-visible{outline:2px solid var(--navy);outline
   </div>
 </header>
 
+<section id="splash" class="splash" hidden aria-labelledby="splash-title">
+  <div class="splash-inner">
+    <header class="splash-head">
+      <p class="eyebrow">Your lifetime highlights</p>
+      <h2 id="splash-title"></h2>
+      <p id="splash-sub" class="splash-sub"></p>
+    </header>
+    <div class="splash-nums" id="splash-nums"></div>
+    <div class="splash-grid">
+      <article class="splash-card splash-card-moments">
+        <h3>Highlights from your lifetime</h3>
+        <ul id="splash-moments" class="splash-moments"></ul>
+      </article>
+      <article class="splash-card splash-card-prices">
+        <h3>Then &amp; now</h3>
+        <div id="splash-prices" class="splash-prices"></div>
+        <p id="splash-price-note" class="splash-note"></p>
+      </article>
+      <article class="splash-card splash-card-born">
+        <h3 id="splash-born-h">The year you were born</h3>
+        <dl id="splash-born" class="splash-born"></dl>
+      </article>
+    </div>
+    <div class="splash-foot">
+      <button type="button" class="splash-scroll" id="splash-scroll"><span>Scroll for your full year-by-year history</span><span class="splash-chev" aria-hidden="true">↓</span></button>
+      <div class="splash-links">
+        <button type="button" id="splash-share" class="splash-link">🔗 Copy share link</button>
+        <button type="button" id="splash-change" class="splash-link">Try another year</button>
+      </div>
+    </div>
+  </div>
+</section>
+
 <main id="results" class="results" hidden>
-  <section class="summary" aria-live="polite">
+  <section class="summary" id="full-history" tabindex="-1" aria-live="polite">
     <div class="summary-text">
       <h2 id="summary-title"></h2>
       <p id="summary-sub"></p>
@@ -1282,6 +1427,7 @@ window.LIFETIME_STATS = {"cpi":{"1913":9.9,"1914":10.0,"1915":10.1,"1916":10.9,"
     renderFilters();
     applyFilters();
     renderSources(); syncToggleLabels();
+    renderSplash(birth);
     results.hidden = false;
     document.body.classList.add("has-results");
     observeDecades();
@@ -1599,7 +1745,7 @@ window.LIFETIME_STATS = {"cpi":{"1913":9.9,"1914":10.0,"1915":10.1,"1916":10.9,"
     var v = readForm();
     if (v.error) { err.textContent = v.error; (v.year ? monthSel : input).focus(); return; }
     show(v.year, v.date || null, true);
-    setTimeout(function () { results.scrollIntoView({ behavior: "smooth", block: "start" }); }, 30);
+    setTimeout(function () { window.scrollTo({ top: 0, behavior: "smooth" }); }, 30);
   });
   input.addEventListener("input", function () { err.textContent = ""; });
   monthSel.addEventListener("change", function () {
@@ -1622,12 +1768,12 @@ window.LIFETIME_STATS = {"cpi":{"1913":9.9,"1914":10.0,"1915":10.1,"1916":10.9,"
         if (v.error) return;
         show(v.year, null, true);
       }
-      setTimeout(function () { results.scrollIntoView({ behavior: "smooth", block: "start" }); }, 30);
+      setTimeout(function () { window.scrollTo({ top: 0, behavior: "smooth" }); }, 30);
     });
   });
 
   $("reset-btn").addEventListener("click", function () {
-    results.hidden = true; document.body.classList.remove("has-results");
+    results.hidden = true; $("splash").hidden = true; document.body.classList.remove("has-results");
     currentDate = null;
     fillForm("", null);
     setUrl(null, null, true); document.title = "Your Lifetime in History";
@@ -1653,6 +1799,10 @@ window.LIFETIME_STATS = {"cpi":{"1913":9.9,"1914":10.0,"1915":10.1,"1916":10.9,"
   window.addEventListener("scroll", function () { toTop.hidden = window.scrollY < 800; }, { passive: true });
   toTop.addEventListener("click", function () { window.scrollTo({ top: 0, behavior: "smooth" }); });
 
+  Array.prototype.forEach.call(document.querySelectorAll('a[href="#top"]'), function (a) {
+    a.addEventListener("click", function (e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); });
+  });
+
   window.addEventListener("popstate", function () { boot(false); });
 
   function boot() {
@@ -1673,13 +1823,248 @@ window.LIFETIME_STATS = {"cpi":{"1913":9.9,"1914":10.0,"1915":10.1,"1916":10.9,"
       show(v.year, null, false);
       if (window.location.hash) { var t = document.querySelector(window.location.hash); if (t) t.scrollIntoView(); }
     } else {
-      results.hidden = true; document.body.classList.remove("has-results");
+      results.hidden = true; $("splash").hidden = true; document.body.classList.remove("has-results");
     }
   }
   fillDayOptions(null, 0, "");
   if (DATA && window.LIFETIME_EVENTS_META) {
     $("last-year").textContent = MAX;
   }
+
+  // ---------- Lifetime highlights splash ----------
+  // Curated "fun & interesting" picks, in priority order. Every entry must match an existing
+  // event title in LIFETIME_EVENTS for that year; unmatched entries are skipped, never invented.
+  var SPLASH_PICKS = [
+    [1969,"Moon landing"],[1977,"'Star Wars'"],[1989,"Berlin Wall falls"],[2007,"iPhone"],[1991,"Web goes public"],
+    [1981,"MTV launches"],[1964,"Beatlemania"],[1955,"Disneyland opens"],[1982,"'E.T.'"],[1969,"Woodstock"],
+    [2004,"Facebook launched"],[1996,"Dolly the sheep"],[2016,"Pokémon Go"],[1980,"Miracle on Ice"],[1959,"Barbie debuts"],
+    [1979,"Sony Walkman"],[2005,"YouTube founded"],[1995,"'Toy Story'"],[1975,"'Saturday Night Live'"],[1990,"Hubble launched"],
+    [1957,"Sputnik"],[2022,"ChatGPT launches"],[1984,"Apple Macintosh"],[1966,"'Star Trek' premieres"],[2012,"Curiosity lands on Mars"],
+    [1903,"Wright brothers fly"],[1997,"Harry Potter"],[1987,"'The Simpsons' debut"],[2001,"Wikipedia and the iPod"],[1972,"Pong"],
+    [1958,"Hula hoop craze"],[1928,"Mickey Mouse"],[1994,"'Friends' premieres"],[1971,"Walt Disney World"],[2006,"Twitter launches"],
+    [1985,"Live Aid"],[1969,"'Sesame Street'"],[1993,"'Jurassic Park'"],[1976,"Apple founded"],[2019,"Black hole image"],
+    [1950,"'Peanuts' debuts"],[1992,"Dream Team"],[2008,"Phelps wins eight golds"],[1975,"'Jaws'"],[1982,"'Thriller'"],
+    [2006,"Pluto demoted"],[1961,"First human in space"],[1997,"Deep Blue beats Kasparov"],[2015,"Pluto flyby"],[1935,"Monopoly"],
+    [1902,"The teddy bear"],[1973,"First handheld cellphone call"],[2026,"Artemis II"],[2009,"'Avatar'"],[1994,"Amazon founded"],
+    [1998,"Google founded"],[1954,"Elvis's first record"],[1937,"'Snow White'"],[1946,"The bikini"],[1989,"'The Simpsons' and 'Seinfeld'"],
+    [2002,"'American Idol'"],[1976,"U.S. Bicentennial"],[1995,"Windows 95"],[2017,"Great American Eclipse"],[2024,"Total solar eclipse"],
+    [1981,"First Space Shuttle"],[1962,"Glenn orbits Earth"],[2004,"Red Sox break the curse"],[2016,"Cubs win"],[1973,"Battle of the Sexes"],
+    [1927,"Lindbergh flies the Atlantic"],[1953,"Everest summited"],[1967,"First Super Bowl"],[1999,"Women's World Cup"],[1983,"Sally Ride"],
+    [1926,"Winnie-the-Pooh"],[1938,"Superman debuts"],[1975,"Microsoft founded"],[2008,"App Store and Android"],[2010,"iPad and Instagram"],
+    [1992,"First text message"],[2021,"Perseverance lands"],[1976,"Viking lands on Mars"],[1997,"Mars Pathfinder"],[1985,"Titanic found"],
+    [1922,"King Tut's tomb"],[1974,"Terracotta Army"],[1912,"Titanic sinks"],[1931,"Empire State Building"],[1937,"Golden Gate Bridge"],
+    [2022,"Webb's first images"],[2014,"Comet landing"],[1977,"Voyager launches"],[2009,"Miracle on the Hudson"],[2018,"Thai cave rescue"],
+    [1910,"Boy Scouts of America"],[1957,"'The Cat in the Hat'"],[1967,"Summer of Love"],[1978,"'Space Invaders'"],[1979,"ESPN launches"],
+    [1980,"CNN launches"],[1993,"Mosaic browser"],[1989,"World Wide Web proposed"],[1920,"First commercial radio"],[1947,"Transistor invented"],
+    [1971,"Microprocessor"],[1981,"IBM PC"],[1985,"Windows 1.0"],[2003,"iTunes Store"],[2009,"Bitcoin launches"],
+    [1946,"ENIAC unveiled"],[1908,"Ford Model T"],[1977,"Apple II"],[1999,"Napster"],[1991,"'Nevermind'"],
+    [1970,"Beatles break up"],[1977,"'Roots'"],[1951,"'I Love Lucy'"],[1929,"First Academy Awards"],[1939,"New York World's Fair"],
+    [1926,"Route 66"],[1956,"Elvis on TV"],[1964,"Ali takes the title"],[1974,"Rumble in the Jungle"],[1997,"Tiger Woods"],
+    [1954,"Four-minute mile"],[1927,"Ruth hits 60"],[1974,"Aaron's 715th"],[1969,"Miracle Mets"],[1951,"'Shot Heard 'Round the World'"],
+    [1947,"Jackie Robinson"],[1936,"Jesse Owens"],[1984,"Los Angeles Olympics"],[1996,"Atlanta Olympics"],[2012,"London Olympics"],
+    [2024,"Paris Olympics"],[2026,"Spain wins World Cup"],[2022,"Messi's World Cup"],[1976,"Perfect 10"],[1973,"Secretariat"],
+    [1961,"Maris hits 61"],[1998,"Home run chase"],[1911,"First Indianapolis 500"],[1930,"First FIFA World Cup"],[2026,"Milan–Cortina Olympics"],
+    [1955,"Polio vaccine declared safe"],[1953,"DNA double helix"],[1928,"Penicillin discovered"],[1996,"Human Genome Project"],[2012,"Higgs boson"],
+    [2016,"Gravitational waves"],[1978,"First IVF baby"],[1967,"First heart transplant"],[1985,"Ozone hole"],[1905,"Einstein's miracle year"],
+    [1970,"First Earth Day"],[2023,"India lands near Moon's south pole"],[2020,"Crew Dragon"],[1968,"Apollo 8"],[1972,"Last Moon landing"],
+    [1975,"Apollo–Soyuz"],[1983,"Internet adopts TCP/IP"],[1945,"United Nations founded"],[1989,"Berlin Wall falls"],[1990,"Mandela freed"],
+    [2008,"Obama elected"],[1920,"Women win the vote"],[1963,"March on Washington"],[1964,"Civil Rights Act"],[1918,"WWI armistice"],
+    [1945,"WWII ends"],[1991,"Soviet Union dissolves"],[1990,"Germany reunified"],[1987,"'Tear down this wall!'"],[2025,"First American pope"],
+    [1909,"Lincoln penny"],[1924,"First Winter Olympics"],[1914,"Babe Ruth debuts"],[1933,"'King Kong'"],[1939,"Hollywood's golden year"],
+    [1942,"'Casablanca'"],[1946,"'It's a Wonderful Life'"],[1936,"'Gone with the Wind'"],[1925,"'The Great Gatsby'"],[1913,"Moving assembly line"],
+    [1904,"NYC subway opens"],[1916,"National Park Service"],[1927,"Mount Rushmore"],[1956,"Interstate highways"],[1935,"Hoover Dam"],
+    [1911,"Mona Lisa stolen"],[1901,"First Nobel Prizes"],[1930,"Pluto discovered"],[2000,"ISS first crew"],[1998,"ISS construction"],
+    [2021,"James Webb launches"],[2018,"Falcon Heavy"],[1970,"Apollo 13"],[1965,"First U.S. spacewalk"],[1963,"First woman in space"],
+    [2010,"Chilean miners rescued"],[1952,"Elizabeth II"],[1911,"Amundsen reaches South Pole"],[1909,"North Pole claim"],[1928,"Earhart crosses the Atlantic"],
+    [1932,"Earhart's solo flight"],[1926,"Ederle swims the Channel"],[1902,"'A Trip to the Moon'"],[1905,"First nickelodeon"],[1923,"Disney and Time"],
+    [1926,"NBC founded"],[1925,"Grand Ole Opry"],[1917,"First jazz record"],[1924,"'Rhapsody in Blue'"],[1927,"'The Jazz Singer'"],
+    [1943,"'Oklahoma!'"],[1941,"'Citizen Kane'"],[1938,"'War of the Worlds'"],[1952,"'Today' show"],[1977,"Elvis dies"],
+    [1969,"ARPANET"],[2000,"Human genome draft"],[2003,"Human Genome Project completed"],[2017,"Transformer AI"],[1984,"Band Aid"],
+    [1941,"DiMaggio's streak"],[1939,"Lou Gehrig's farewell"],[1956,"Larsen's perfect game"],[2001,"Bonds hits 73"],[1962,"Wilt's 100 points"],
+    [1912,"Jim Thorpe's Olympics"],[1900,"Paris Olympics"],[1966,"England wins World Cup"],[2018,"France wins World Cup"],[2019,"U.S. women's World Cup"],
+    [1950,"U.S. upsets England"],[1971,"Fight of the Century"],[1968,"Olympic protest"],[1903,"First World Series"],[1959,"Alaska and Hawaii"],
+    [2004,"Same-sex marriage"],[2015,"Same-sex marriage nationwide"],[1972,"Title IX"],[1933,"First woman in the Cabinet"],[1981,"Sandra Day O'Connor"],
+    [1916,"First woman in Congress"],[2007,"Speaker Pelosi"],[1971,"Voting age lowered"],[1965,"Voting Rights Act"],[1935,"Social Security Act"],
+    [1965,"Medicare and Medicaid"],[1921,"First Miss America"],[1901,"Transatlantic radio"],[1919,"Nonstop Atlantic flight"],[1947,"Sound barrier broken"],
+    [1958,"NASA created"],[1958,"Integrated circuit"],[1926,"First liquid-fueled rocket"],[1936,"Turing machines"],[1951,"UNIVAC I"],
+    [1950,"First credit card"],[1962,"First Walmart"],[1999,"Euro launched"],[2002,"Euro cash"],[2020,"COVID vaccines"],
+    [1980,"Smallpox eradicated"],[1921,"Insulin discovered"],[1954,"Polio vaccine trials"],[1944,"GI Bill"],[1906,"Pure Food and Drug Act"],
+    [1909,"NAACP founded"],[1954,"Brown v. Board"],[1955,"Montgomery Bus Boycott"],[1967,"Loving v. Virginia"],[1948,"Military desegregated"],
+    [1948,"Human rights declaration"],[1976,"Carter elected"],[1960,"JFK elected"],[1932,"FDR elected"],[1914,"Panama Canal opens"],
+    [1929,"Vatican City"],[2013,"Pope Francis"],[1953,"Coronation"],[1994,"Mandela elected"],[1979,"Sony Walkman"]
+  ];
+  function findEvent(y, title) {
+    var evs = DATA[y] || [];
+    for (var i = 0; i < evs.length; i++) if (evs[i][1] === title) return evs[i];
+    return null;
+  }
+  function splashMoments(birth, want) {
+    var cands = [], seen = {};
+    SPLASH_PICKS.forEach(function (p, i) {
+      var key = p[0] + "|" + p[1];
+      if (p[0] < birth || p[0] > MAX || seen[key]) return;
+      var e = findEvent(p[0], p[1]);
+      if (!e) return;
+      seen[key] = true;
+      cands.push({ y: p[0], cat: e[0], title: e[1], desc: e[2], pri: i });
+    });
+    var span = MAX - birth + 1, picked = [], used = {};
+    var buckets = Math.min(want, span);
+    for (var b = 0; b < buckets; b++) {
+      var lo = birth + Math.floor(b * span / buckets), hi = birth + Math.floor((b + 1) * span / buckets) - 1;
+      var best = null;
+      cands.forEach(function (c) {
+        if (used[c.y + "|" + c.title] || c.y < lo || c.y > hi) return;
+        if (!best || c.pri < best.pri) best = c;
+      });
+      if (best) { picked.push(best); used[best.y + "|" + best.title] = true; }
+    }
+    cands.forEach(function (c) {
+      if (picked.length >= want || used[c.y + "|" + c.title]) return;
+      picked.push(c); used[c.y + "|" + c.title] = true;
+    });
+    if (picked.length < want) {
+      var fun = { cult: 1, sport: 1, space: 1, tech: 1, sci: 1 };
+      for (var y = birth; y <= MAX && picked.length < want; y++) {
+        (DATA[y] || []).forEach(function (e) {
+          if (picked.length >= want || !fun[e[0]] || used[y + "|" + e[1]]) return;
+          if (/dies|killed|assassin|shooting|disaster|crash|fire\b/i.test(e[1])) return;
+          picked.push({ y: y, cat: e[0], title: e[1], desc: e[2] }); used[y + "|" + e[1]] = true;
+        });
+      }
+    }
+    picked.sort(function (a, b) { return a.y - b.y || (a.pri || 0) - (b.pri || 0); });
+    return picked.slice(0, want);
+  }
+  function daysBetween(a, b) {
+    return Math.round((Date.UTC(b.y, b.m - 1, b.d) - Date.UTC(a.y, a.m - 1, a.d)) / 864e5);
+  }
+  function countSeries(birth, key) {
+    var n = 0;
+    for (var y = birth; y <= MAX; y++) {
+      var s = STATS.years[y];
+      if (!s || !s[key]) continue;
+      if (key === "ws" && s.ws.none) continue;
+      n++;
+    }
+    return n;
+  }
+  function priceAt(key, y) {
+    var s = STATS.years[y];
+    if (!s || !s[key] || s[key].thin) return null;
+    var o = s[key];
+    if (key === "stamp") return { v: mainRate(o, +y) / 100, partial: !!o.partial };
+    return { v: o.v, partial: !!o.partial, unit: o.unit };
+  }
+  function latestPrice(key) {
+    for (var y = MAX; y >= MIN; y--) { var p = priceAt(key, y); if (p) return { y: y, p: p }; }
+    return null;
+  }
+  var PRICE_ITEMS = [
+    ["gas", "Gallon of gas"], ["stamp", "First-class stamp"], ["bread", "Loaf of bread"],
+    ["ticket", "Movie ticket"], ["car", "Average new car"], ["eggs", "Dozen eggs"], ["home", "Median new home"]
+  ];
+  function fmtPrice(v) { return v < 1 ? cents(Math.round(v * 100)) : money(v, v < 100 ? 2 : 0); }
+
+  function renderSplash(birth) {
+    var splash = $("splash");
+    if (!splash) return;
+    var years = MAX - birth + 1, born = currentDate;
+    var title = $("splash-title"), sub = $("splash-sub");
+    if (born) {
+      var wd = WEEKDAYS[weekdayIndex(born.y, born.m, born.d)];
+      title.textContent = "You were born on a " + wd + ", " + formatMDY(born.y, born.m, born.d) + ".";
+      var days = daysBetween(born, todayYMD());
+      var age = exactAge(born);
+      sub.textContent = (age === 0 ? "You're not yet a year old" : "You're " + age + (age === 1 ? " year" : " years") + " old today") +
+        " · " + days.toLocaleString("en-US") + " days of history so far. Here are some of the highlights.";
+    } else {
+      title.textContent = years === 1 ? "Welcome to the world! Here's your first year." : "Look what the world did since " + birth + "!";
+      sub.textContent = years === 1 ? "Here are some highlights from this year." :
+        "You've lived through " + years + " years of history. Here are some of the highlights.";
+    }
+
+    // Big numbers
+    var nums = $("splash-nums"); nums.innerHTML = "";
+    var tiles = [[years, years === 1 ? "year of history" : "years of history"],
+                 [countPresidents(birth), "U.S. presidents"],
+                 [countSeries(birth, "ws"), "World Series"],
+                 [countSeries(birth, "sb"), "Super Bowls"]];
+    if (!tiles[3][0]) { var tot = 0; for (var yy = birth; yy <= MAX; yy++) tot += (DATA[yy] || []).length; tiles[3] = [tot, "major events"]; }
+    var singular = { "years of history": "year of history", "U.S. presidents": "U.S. president", "World Series": "World Series", "Super Bowls": "Super Bowl", "major events": "major event" };
+    tiles.forEach(function (t, i) {
+      var d = el("div", "splash-num"); d.style.animationDelay = (0.08 * i + 0.1) + "s";
+      d.appendChild(el("b", null, Number(t[0]).toLocaleString("en-US")));
+      d.appendChild(el("span", null, Number(t[0]) === 1 && singular[t[1]] ? singular[t[1]] : t[1]));
+      nums.appendChild(d);
+    });
+
+    // Moments
+    var ml = $("splash-moments"); ml.innerHTML = "";
+    var moments = splashMoments(birth, 6);
+    moments.forEach(function (m, i) {
+      var li = el("li", "splash-moment"); li.style.animationDelay = (0.06 * i + 0.25) + "s";
+      li.appendChild(el("span", "splash-myear", String(m.y)));
+      var t = el("span", "splash-mtitle", m.title.replace(/'([^']*)'/g, "\u2018$1\u2019"));
+      var dot = el("i", "splash-mdot"); dot.style.background = (CATS[m.cat] || {}).color || "#999"; dot.title = (CATS[m.cat] || {}).label || "";
+      li.appendChild(dot); li.appendChild(t);
+      ml.appendChild(li);
+    });
+    if (!moments.length) ml.appendChild(el("li", "splash-moment", "See the timeline below for this year's events."));
+
+    // Then & now prices
+    var pl = $("splash-prices"); pl.innerHTML = "";
+    var chosen = [];
+    PRICE_ITEMS.forEach(function (it) { if (chosen.length < 4 && priceAt(it[0], birth)) chosen.push(it); });
+    chosen.sort(function (a, b) { return PRICE_ITEMS.indexOf(a) - PRICE_ITEMS.indexOf(b); });
+    chosen.forEach(function (it) {
+      var then = priceAt(it[0], birth), now = latestPrice(it[0]);
+      var row = el("div", "splash-price");
+      row.appendChild(el("span", "splash-plabel", it[1]));
+      var vals = el("span", "splash-pvals");
+      var a = el("span", "splash-pthen");
+      a.appendChild(el("small", null, String(birth)));
+      a.appendChild(el("b", null, then ? (then.partial ? "≈ " : "") + fmtPrice(then.v) : "—"));
+      var arrow = el("span", "splash-parrow", "→"); arrow.setAttribute("aria-hidden", "true");
+      var c = el("span", "splash-pnow");
+      c.appendChild(el("small", null, now ? String(now.y) : ""));
+      c.appendChild(el("b", null, now ? (now.p.partial ? "≈ " : "") + fmtPrice(now.p.v) : "—"));
+      vals.appendChild(a); vals.appendChild(arrow); vals.appendChild(c);
+      row.appendChild(vals);
+      pl.appendChild(row);
+    });
+    $("splash-price-note").textContent = "Prices as paid then and now, not adjusted for inflation.";
+
+    // The year you were born
+    var s = STATS.years[birth] || {};
+    var bl = $("splash-born"); bl.innerHTML = "";
+    function bornRow(label, value) {
+      var r = el("div", "splash-brow" + (value == null ? " missing" : ""));
+      r.appendChild(el("dt", null, label));
+      r.appendChild(el("dd", null, value == null ? "—" : value));
+      bl.appendChild(r);
+    }
+    bornRow("No. 1 TV show", s.tv ? s.tv.show : null);
+    bornRow("Top song", s.song ? "\u201c" + s.song.title + "\u201d — " + s.song.artist : null);
+    bornRow("Top movie", s.movie ? s.movie.title : null);
+    bornRow("Top baby names", s.names ? s.names.girl + " & " + s.names.boy : null);
+    bornRow("Toy, gadget or fad", s.fad ? s.fad.label : null);
+    bornRow("World Series", s.ws ? (s.ws.none ? (s.ws.why === "strike" ? "Canceled (players' strike)" : "Not played") : s.ws.w) : null);
+    $("splash-born-h").textContent = "In " + birth + ", the year you were born";
+
+    splash.hidden = false;
+  }
+
+  function scrollToFullHistory() {
+    var t = $("full-history");
+    if (!t) return;
+    t.scrollIntoView({ behavior: "smooth", block: "start" });
+    try { t.focus({ preventScroll: true }); } catch (e) { /* older browsers */ }
+  }
+  $("splash-scroll").addEventListener("click", scrollToFullHistory);
+  $("splash-change").addEventListener("click", function () { $("reset-btn").click(); });
+  $("splash-share").addEventListener("click", function () { $("share-btn").click(); });
+
   boot();
 })();
 
