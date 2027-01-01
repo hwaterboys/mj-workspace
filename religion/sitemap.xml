@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url>
 <loc>https://mjworkspace.com/religion/</loc>
-<lastmod>2026-12-31</lastmod>
+<lastmod>2027-01-01</lastmod>
 <changefreq>daily</changefreq>
 <priority>1</priority>
 </url>
@@ -18,7 +18,7 @@
 </url>
 <url>
 <loc>https://mjworkspace.com/religion/blog/</loc>
-<lastmod>2026-12-31</lastmod>
+<lastmod>2027-01-01</lastmod>
 <changefreq>daily</changefreq>
 <priority>0.9</priority>
 </url>
@@ -141,6 +141,12 @@
 <loc>https://mjworkspace.com/religion/blog/religion/taoism-confucianism/</loc>
 <changefreq>weekly</changefreq>
 <priority>0.5</priority>
+</url>
+<url>
+<loc>https://mjworkspace.com/religion/blog/hospitality-welcoming-the-guest-as-god/</loc>
+<lastmod>2027-01-01</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
 </url>
 <url>
 <loc>https://mjworkspace.com/religion/blog/beatitudes-a-bridge-between-faiths/</loc>
@@ -403,6 +409,11 @@
 <priority>0.4</priority>
 </url>
 <url>
+<loc>https://mjworkspace.com/religion/blog/tag/compassion/</loc>
+<changefreq>weekly</changefreq>
+<priority>0.4</priority>
+</url>
+<url>
 <loc>https://mjworkspace.com/religion/blog/tag/forgiveness/</loc>
 <changefreq>weekly</changefreq>
 <priority>0.4</priority>
@@ -428,12 +439,17 @@
 <priority>0.4</priority>
 </url>
 <url>
-<loc>https://mjworkspace.com/religion/blog/tag/compassion/</loc>
+<loc>https://mjworkspace.com/religion/blog/tag/hospitality/</loc>
 <changefreq>weekly</changefreq>
 <priority>0.4</priority>
 </url>
 <url>
 <loc>https://mjworkspace.com/religion/blog/tag/humility/</loc>
+<changefreq>weekly</changefreq>
+<priority>0.4</priority>
+</url>
+<url>
+<loc>https://mjworkspace.com/religion/blog/tag/service/</loc>
 <changefreq>weekly</changefreq>
 <priority>0.4</priority>
 </url>
@@ -459,11 +475,6 @@
 </url>
 <url>
 <loc>https://mjworkspace.com/religion/blog/tag/hope/</loc>
-<changefreq>weekly</changefreq>
-<priority>0.4</priority>
-</url>
-<url>
-<loc>https://mjworkspace.com/religion/blog/tag/hospitality/</loc>
 <changefreq>weekly</changefreq>
 <priority>0.4</priority>
 </url>
@@ -514,11 +525,6 @@
 </url>
 <url>
 <loc>https://mjworkspace.com/religion/blog/tag/scripture/</loc>
-<changefreq>weekly</changefreq>
-<priority>0.4</priority>
-</url>
-<url>
-<loc>https://mjworkspace.com/religion/blog/tag/service/</loc>
 <changefreq>weekly</changefreq>
 <priority>0.4</priority>
 </url>
